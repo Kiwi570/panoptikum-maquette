@@ -1,0 +1,508 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "accueil-salza-1280.webp",
+      "poids": 72317,
+      "sujet": {
+        "x": 600,
+        "y": 239,
+        "l": 600,
+        "h": 391
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 202,
+          "l": 480,
+          "h": 258
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "compagnie",
+      "langue": "fr",
+      "fichier": "assets/partage/compagnie-fr.jpg",
+      "gabarit": "droite",
+      "image": "compagnie-flipper-1280.webp",
+      "poids": 76650,
+      "sujet": {
+        "x": 600,
+        "y": 104,
+        "l": 600,
+        "h": 526
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "fr",
+      "fichier": "assets/partage/contact-fr.jpg",
+      "gabarit": "droite",
+      "image": "troupe-canape-1200.webp",
+      "poids": 81744,
+      "sujet": {
+        "x": 849,
+        "y": 135,
+        "l": 345,
+        "h": 495
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "blauwkus",
+      "langue": "fr",
+      "fichier": "assets/partage/blauwkus-fr.jpg",
+      "gabarit": "droite",
+      "image": "blauwkus-bleu-1280.webp",
+      "poids": 48589,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 607
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "gdogd",
+      "langue": "fr",
+      "fichier": "assets/partage/gdogd-fr.jpg",
+      "gabarit": "droite",
+      "image": "gdogd-gonflables-1280.webp",
+      "poids": 74435,
+      "sujet": {
+        "x": 822,
+        "y": 0,
+        "l": 160,
+        "h": 210
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "hamlet-froid",
+      "langue": "fr",
+      "fichier": "assets/partage/hamlet-froid-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/hamlet-givre-1280.webp",
+      "poids": 86384,
+      "sujet": {
+        "x": 738,
+        "y": 143,
+        "l": 325,
+        "h": 343
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "mr-fragile",
+      "langue": "fr",
+      "fichier": "assets/partage/mr-fragile-fr.jpg",
+      "gabarit": "droite",
+      "image": "fragile-scene-1280.webp",
+      "poids": 65327,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "munchausen",
+      "langue": "fr",
+      "fichier": "assets/partage/munchausen-fr.jpg",
+      "gabarit": "droite",
+      "image": "munchausen-trio-1280.webp",
+      "poids": 55590,
+      "sujet": {
+        "x": 665,
+        "y": 41,
+        "l": 468,
+        "h": 589
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 58,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "salza",
+      "langue": "fr",
+      "fichier": "assets/partage/salza-fr.jpg",
+      "gabarit": "droite",
+      "image": "salza-creature-1280.webp",
+      "poids": 50089,
+      "sujet": {
+        "x": 776,
+        "y": 0,
+        "l": 246,
+        "h": 325
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "the-king",
+      "langue": "fr",
+      "fichier": "assets/partage/the-king-fr.jpg",
+      "gabarit": "droite",
+      "image": "king-visage-1280.webp",
+      "poids": 44432,
+      "sujet": {
+        "x": 690,
+        "y": 0,
+        "l": 510,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 82,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "une-nuit-sans-sommeil",
+      "langue": "fr",
+      "fichier": "assets/partage/une-nuit-sans-sommeil-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/nuit-lumiere-1280.webp",
+      "poids": 45815,
+      "sujet": {
+        "x": 787,
+        "y": 0,
+        "l": 236,
+        "h": 401
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "spectacles",
+      "langue": "fr",
+      "fichier": "assets/partage/spectacles-fr.jpg",
+      "gabarit": "droite",
+      "image": "salza-creature-1280.webp",
+      "poids": 52738,
+      "sujet": {
+        "x": 776,
+        "y": 0,
+        "l": 246,
+        "h": 325
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "stages",
+      "langue": "fr",
+      "fichier": "assets/partage/stages-fr.jpg",
+      "gabarit": "droite",
+      "image": "stage-geste-1280.webp",
+      "poids": 59286,
+      "sujet": {
+        "x": 600,
+        "y": 5,
+        "l": 600,
+        "h": 625
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

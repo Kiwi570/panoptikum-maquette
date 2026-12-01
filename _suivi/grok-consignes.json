@@ -1,0 +1,60 @@
+{
+  "client": "panoptikum",
+  "activite": "spectacle",
+  "direction": null,
+  "date": "2026-12-01T15:54:09.193Z",
+  "images": [
+    {
+      "nom": "hamlet-givre",
+      "fichier": "hamlet-givre.jpg",
+      "page": "hamlet-froid",
+      "emplacement": "ouverture de la fiche Hamlet Froid",
+      "role": "ouverture",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "texture",
+      "pieges": [],
+      "consigne": "Extreme close-up of delicate frost crystals spreading across a dark pane of old glass at night, fern-like ice patterns lit by a single cold blue-white light from the side, deep black background, crisp details in the centre fading to soft blur at the edges, nothing else in the frame. Landscape composition, aspect ratio 3:2, generous empty space on the left third of the frame for a title. Cinematic night-event photography, mysterious, poetic and slightly eerie mood, palette of deep stage black, warm charcoal, bone white and a single touch of mouth red, a single narrow theatrical spotlight from above with deep falloff into black, tactile worn black stage floor, old velvet, raw wood and frosted glass, set in a small black-box theatre on a late winter night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "nuit-lumiere",
+      "fichier": "nuit-lumiere.jpg",
+      "page": "une-nuit-sans-sommeil",
+      "emplacement": "ouverture de la fiche Une nuit sans sommeil",
+      "role": "ouverture",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "texture",
+      "pieges": [],
+      "consigne": "Soft abstract shapes of projected light floating on a black wall: translucent amber, pale blue and rose discs and drifting cell-like blobs made by light passing through old glass lenses, gently overlapping like slow dreamy weather, very dark surroundings, dreamy and hypnotic, no projector, no equipment and no person in the frame. Landscape composition, aspect ratio 3:2, generous empty space on the left third of the frame for a title. Cinematic night-event photography, mysterious, poetic and slightly eerie mood, palette of deep stage black, warm charcoal, bone white and a single touch of mouth red, a single narrow theatrical spotlight from above with deep falloff into black, tactile worn black stage floor, old velvet, raw wood and frosted glass, set in a small black-box theatre on a late winter night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "page-404",
+      "fichier": "page-404.jpg",
+      "page": "404",
+      "emplacement": "page introuvable",
+      "role": "404",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "An empty small black puppet theatre stage after the show, a simple wooden marionette control cross hanging alone in mid-air from the darkness above, its loose strings dangling down to the bare floor, a single pool of fading warm light on the boards, faint haze, nobody, no puppet. Landscape composition, aspect ratio 3:2, generous empty space on the left third of the frame for a title. Cinematic night-event photography, mysterious, poetic and slightly eerie mood, palette of deep stage black, warm charcoal, bone white and a single touch of mouth red, a single narrow theatrical spotlight from above with deep falloff into black, tactile worn black stage floor, old velvet, raw wood and frosted glass, set in a small black-box theatre on a late winter night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "rideau-velours",
+      "fichier": "rideau-velours.jpg",
+      "page": "toutes les pages",
+      "emplacement": "matière du rideau de transition entre les pages",
+      "role": "section-fond",
+      "format": "2:3",
+      "grok": "784×1168",
+      "priorite": "Facultative",
+      "gabarit": "texture",
+      "pieges": [],
+      "consigne": "Close-up of heavy black theatre curtain velvet hanging in long vertical folds, a faint warm light grazing the folds from the side, rich deep blacks with subtle dark red undertones, soft texture, no stage, no person, abstract full-frame texture. Vertical composition, aspect ratio 2:3, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, mysterious, poetic and slightly eerie mood, palette of deep stage black, warm charcoal, bone white and a single touch of mouth red, a single narrow theatrical spotlight from above with deep falloff into black, tactile worn black stage floor, old velvet, raw wood and frosted glass, set in a small black-box theatre on a late winter night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

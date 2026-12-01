@@ -1,0 +1,490 @@
+# Rapport d’audit
+
+Projet : `panoptikum-maquette` · 01/12/2026 18:57:07 · 2 min · 14 page(s) · audit complet (étapes : mesures, ecran)
+
+## Résumé
+
+- Statut : **INCOMPLET : 433 contrôle(s) requis n’ont pas tourné (voir « Non lancé ») ; ne vaut pas pour une livraison**
+- Passe : `20261201-175446-complet-partiel` · version ?v=1
+- Échecs : **0**
+- À regarder : **1**
+- Non lancé : **433**
+- Contrôles passés : mesures (115)
+
+## Passes de cette version (?v=1)
+
+Chaque passe garde son rapport dans `_audit/passes/` : une relance ciblée ne fait pas disparaître la preuve d’une passe plus large.
+
+| Passe | Niveau | Pages | Étapes | Échecs | À regarder | Non lancé | Statut |
+|---|---|---|---|---:|---:|---:|---|
+| 20261201-161937-rapide-cible | rapide | /spectacles,/spectacles/salza,/spectacles/hamlet-froid,/compagnie,/stages,/contact | toutes | 73 | 23 | 1 | échecs |
+| 20261201-164009-standard | standard | toutes | toutes | 39 | 50 | 1 | échecs |
+| 20261201-171028-standard | standard | toutes | toutes | 2 | 41 | 1 | échecs |
+| 20261201-174043-standard-cible | standard | /stages,/spectacles/munchausen,/spectacles/une-nuit-sans-sommeil,/ | toutes | 1 | 21 | 1 | échecs |
+| **20261201-175446-complet-partiel** (celle-ci) | complet | toutes | mesures, ecran | 0 | 1 | 433 | INCOMPLET |
+
+## Échecs
+
+Aucun.
+
+## À regarder
+
+### section sans visuel (1)
+
+- **section sans visuel** — `/` — main#contenu > section.mots:nth-of-type(3) « Le ton de la compagnie GRINÇANT · DÉCALÉ · GROTESQ » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 375×667 normal, 320×568 normal, 320×568 sansWebgl, 375×667 sansWebgl, 390×844 sansWebgl)_
+
+## Non lancé
+
+- **mesures /compagnie 1920×1080 sansWebgl** : browserContext.close: Protocol error (Target.disposeBrowserContext): Failed to find context with id E14FEEC5698E43F4EEB56EB0377622A1
+- **mesures /contact 390×844 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 844×390 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 768×1024 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1024×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1000×560 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1280×720 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1366×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1440×900 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1728×1000 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1920×1080 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 2560×1440 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 320×568 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 320×568 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 375×667 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 375×667 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 390×844 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 390×844 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 844×390 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 844×390 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 768×1024 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 768×1024 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1024×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1024×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1000×560 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1000×560 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1280×720 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1280×720 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1366×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1366×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1440×900 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1440×900 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1728×1000 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1728×1000 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1920×1080 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 1920×1080 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 2560×1440 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /contact 2560×1440 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 320×568 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 375×667 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 390×844 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 844×390 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 768×1024 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1024×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1000×560 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1280×720 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1366×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1440×900 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1728×1000 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1920×1080 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 2560×1440 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 320×568 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 320×568 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 375×667 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 375×667 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 390×844 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 390×844 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 844×390 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 844×390 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 768×1024 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 768×1024 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1024×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1024×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1000×560 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1000×560 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1280×720 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1280×720 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1366×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1366×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1440×900 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1440×900 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1728×1000 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1728×1000 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1920×1080 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 1920×1080 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 2560×1440 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles 2560×1440 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 320×568 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 375×667 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 390×844 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 844×390 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 768×1024 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1024×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1000×560 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1280×720 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1366×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1440×900 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1728×1000 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1920×1080 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 2560×1440 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 320×568 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 320×568 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 375×667 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 375×667 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 390×844 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 390×844 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 844×390 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 844×390 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 768×1024 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 768×1024 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1024×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1024×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1000×560 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1000×560 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1280×720 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1280×720 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1366×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1366×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1440×900 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1440×900 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1728×1000 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1728×1000 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1920×1080 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 1920×1080 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 2560×1440 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/blauwkus 2560×1440 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 320×568 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 375×667 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 390×844 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 844×390 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 768×1024 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1024×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1000×560 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1280×720 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1366×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1440×900 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1728×1000 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1920×1080 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 2560×1440 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 320×568 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 320×568 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 375×667 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 375×667 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 390×844 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 390×844 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 844×390 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 844×390 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 768×1024 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 768×1024 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1024×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1024×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1000×560 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1000×560 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1280×720 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1280×720 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1366×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1366×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1440×900 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1440×900 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1728×1000 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1728×1000 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1920×1080 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 1920×1080 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 2560×1440 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/gdogd 2560×1440 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 320×568 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 375×667 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 390×844 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 844×390 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 768×1024 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1024×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1000×560 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1280×720 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1366×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1440×900 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1728×1000 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1920×1080 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 2560×1440 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 320×568 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 320×568 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 375×667 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 375×667 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 390×844 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 390×844 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 844×390 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 844×390 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 768×1024 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 768×1024 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1024×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1024×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1000×560 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1000×560 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1280×720 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1280×720 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1366×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1366×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1440×900 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1440×900 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1728×1000 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1728×1000 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1920×1080 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 1920×1080 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 2560×1440 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/hamlet-froid 2560×1440 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 320×568 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 375×667 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 390×844 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 844×390 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 768×1024 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1024×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1000×560 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1280×720 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1366×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1440×900 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1728×1000 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1920×1080 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 2560×1440 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 320×568 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 320×568 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 375×667 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 375×667 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 390×844 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 390×844 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 844×390 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 844×390 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 768×1024 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 768×1024 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1024×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1024×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1000×560 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1000×560 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1280×720 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1280×720 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1366×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1366×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1440×900 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1440×900 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1728×1000 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1728×1000 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1920×1080 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 1920×1080 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 2560×1440 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/mr-fragile 2560×1440 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 320×568 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 375×667 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 390×844 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 844×390 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 768×1024 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1024×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1000×560 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1280×720 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1366×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1440×900 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1728×1000 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1920×1080 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 2560×1440 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 320×568 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 320×568 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 375×667 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 375×667 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 390×844 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 390×844 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 844×390 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 844×390 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 768×1024 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 768×1024 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1024×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1024×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1000×560 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1000×560 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1280×720 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1280×720 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1366×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1366×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1440×900 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1440×900 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1728×1000 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1728×1000 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1920×1080 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 1920×1080 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 2560×1440 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/munchausen 2560×1440 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 320×568 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 375×667 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 390×844 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 844×390 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 768×1024 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1024×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1000×560 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1280×720 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1366×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1440×900 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1728×1000 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1920×1080 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 2560×1440 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 320×568 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 320×568 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 375×667 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 375×667 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 390×844 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 390×844 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 844×390 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 844×390 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 768×1024 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 768×1024 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1024×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1024×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1000×560 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1000×560 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1280×720 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1280×720 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1366×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1366×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1440×900 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1440×900 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1728×1000 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1728×1000 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1920×1080 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 1920×1080 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 2560×1440 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/salza 2560×1440 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 320×568 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 375×667 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 390×844 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 844×390 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 768×1024 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1024×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1000×560 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1280×720 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1366×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1440×900 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1728×1000 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1920×1080 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 2560×1440 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 320×568 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 320×568 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 375×667 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 375×667 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 390×844 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 390×844 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 844×390 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 844×390 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 768×1024 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 768×1024 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1024×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1024×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1000×560 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1000×560 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1280×720 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1280×720 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1366×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1366×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1440×900 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1440×900 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1728×1000 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1728×1000 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1920×1080 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 1920×1080 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 2560×1440 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/the-king 2560×1440 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 320×568 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 375×667 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 390×844 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 844×390 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 768×1024 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1024×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1000×560 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1280×720 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1366×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1440×900 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1728×1000 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1920×1080 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 2560×1440 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 320×568 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 320×568 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 375×667 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 375×667 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 390×844 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 390×844 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 844×390 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 844×390 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 768×1024 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 768×1024 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1024×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1024×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1000×560 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1000×560 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1280×720 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1280×720 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1366×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1366×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1440×900 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1440×900 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1728×1000 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1728×1000 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1920×1080 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 1920×1080 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 2560×1440 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /spectacles/une-nuit-sans-sommeil 2560×1440 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 320×568 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 375×667 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 390×844 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 844×390 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 768×1024 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1024×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1000×560 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1280×720 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1366×768 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1440×900 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1728×1000 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1920×1080 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 2560×1440 normal** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 320×568 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 320×568 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 375×667 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 375×667 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 390×844 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 390×844 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 844×390 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 844×390 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 768×1024 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 768×1024 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1024×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1024×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1000×560 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1000×560 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1280×720 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1280×720 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1366×768 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1366×768 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1440×900 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1440×900 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1728×1000 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1728×1000 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1920×1080 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 1920×1080 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 2560×1440 sansWebgl** : browser.newContext: Target page, context or browser has been closed
+- **mesures /stages 2560×1440 sansJs** : browser.newContext: Target page, context or browser has been closed
+- **mesures /compagnie 2560×1440 sansWebgl** : page.evaluate: Target page, context or browser has been closed
+- **mesures /contact 375×667 normal** : page.evaluate: Target page, context or browser has been closed
+- **mesures /contact 320×568 normal** : page.evaluate: Target page, context or browser has been closed
+- **mesures:balayage** : browser.newContext: Target page, context or browser has been closed
+- **ecran** : browser.newContext: Target page, context or browser has been closed
+
+## Repères
+
+- Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.
+
+## Fichiers
+
+- Captures : `captures/` (téléphone, tablette, ordinateur, écran par écran)
+- Films : `films/` (planches contact de l’ouverture, des transitions, des retours, des ancres et des épinglages ; ⚠ = image signalée)
+- Comparaisons : `comparaisons/`
+- Détail complet : `rapport.json`
+
+
+## Relancer seulement ce qui a échoué
+
+Après correction, si elle ne touche que ces pages (sinon, relancer l’audit standard en entier) :
+
+```
+node _audit/audit.mjs --complet --seulement=fichiers,mesures,ecran
+```

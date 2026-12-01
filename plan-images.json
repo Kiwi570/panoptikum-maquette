@@ -1,0 +1,735 @@
+[
+ {
+  "source": "recu/logo-panoptikum.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Panoptikum Puppets & Theatre",
+  "largeurs": [
+   480,
+   1000
+  ]
+ },
+ {
+  "source": "recu/panoptikum-puppets-theatre-be-2.jpg",
+  "nom": "accueil-salza",
+  "role": "ouverture",
+  "alt": "SALZA : une créature au pelage rose, couchée sur un rocher, sous une lumière unique",
+  "mobile": "1:1",
+  "cadrage": [
+   52,
+   60
+  ],
+  "zone_texte": "bas",
+  "beaute": 5,
+  "page": "accueil"
+ },
+ {
+  "source": "recu/s-z-panoptikum1-4.jpg",
+  "nom": "salza-fils",
+  "role": "section-fond",
+  "alt": "SALZA : deux marionnettistes guident au bout de longs fils de petites créatures roses vers un rocher",
+  "cadrage": [
+   62,
+   55
+  ],
+  "mobile": true,
+  "beaute": 4
+ },
+ {
+  "source": "recu/s-z-panoptikum1-3.jpg",
+  "nom": "salza-creature",
+  "role": "section-fond",
+  "alt": "SALZA : la créature rose étendue, son marionnettiste penché au-dessus d'elle dans le noir",
+  "cadrage": [
+   45,
+   62
+  ],
+  "mobile": true,
+  "source_mobile": "recu/s-z-panoptikum1-5.jpg",
+  "beaute": 5,
+  "page": "salza"
+ },
+ {
+  "source": "recu/s-z-panoptikum1.jpg",
+  "nom": "salza-lampes",
+  "role": "galerie",
+  "alt": "SALZA : deux marionnettistes coiffés de lampes frontales penchés sur un rocher",
+  "cadrage": [
+   40,
+   40
+  ],
+  "beaute": 3,
+  "ratio": "3:2",
+  "largeurs": [
+   800,
+   1200,
+   1600
+  ]
+ },
+ {
+  "source": "recu/s-z-panoptikum1-5.jpg",
+  "nom": "salza-portrait",
+  "role": "portrait",
+  "alt": "SALZA : un marionnettiste à la lampe frontale au-dessus d'une petite créature",
+  "cadrage": [
+   58,
+   30
+  ],
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/diffusion-j-m-distexhe-3.jpg",
+  "nom": "fragile-scene",
+  "role": "section-fond",
+  "alt": "Mr Fragile : deux marionnettistes, un ballon rouge et un cactus dans une lumière bleue",
+  "cadrage": [
+   55,
+   40
+  ],
+  "mobile": true,
+  "source_mobile": "recu/diffusion-j-m-distexhe-6.jpg",
+  "beaute": 4,
+  "page": "mr-fragile"
+ },
+ {
+  "source": "recu/diffusion-j-m-distexhe-4.jpg",
+  "nom": "fragile-orange",
+  "role": "galerie",
+  "alt": "Mr Fragile : le ballon dans une structure de bois, sous une lumière orange",
+  "cadrage": [
+   30,
+   40
+  ],
+  "beaute": 4,
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1000,
+   1300
+  ]
+ },
+ {
+  "source": "recu/diffusion-j-m-distexhe-2.jpg",
+  "nom": "fragile-ballon",
+  "role": "portrait",
+  "alt": "Mr Fragile : le ballon rouge aux grands yeux porté par une marionnettiste",
+  "cadrage": [
+   50,
+   35
+  ],
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/diffusion-j-m-distexhe-7.jpg",
+  "nom": "fragile-duo",
+  "role": "portrait",
+  "alt": "Mr Fragile : les deux marionnettistes donnent vie à un chien en ballons rouges",
+  "cadrage": [
+   50,
+   30
+  ],
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/diffusion-j-m-distexhe.jpg",
+  "nom": "fragile-epines",
+  "role": "galerie",
+  "alt": "Mr Fragile : une marionnettiste seule au milieu d'un décor de piques sous une lumière froide",
+  "cadrage": [
+   60,
+   50
+  ],
+  "beaute": 4,
+  "ratio": "3:2",
+  "largeurs": [
+   800,
+   1200,
+   1600
+  ]
+ },
+ {
+  "source": "recu/mr-fragile-mr-broos.jpg",
+  "nom": "fragile-affiche",
+  "role": "vignette",
+  "alt": "Affiche illustrée de Mr Fragile : un homme au cactus en pot et au chapeau",
+  "ratio": "3:4",
+  "beaute": 4
+ },
+ {
+  "source": "recu/seule-scene-alex-geraci.jpg",
+  "nom": "blauwkus-bleu",
+  "role": "section-fond",
+  "alt": "Blauwkus : Alexandra Geraci, tête baissée sous un pull bleu, deux petits yeux au bout des manches",
+  "cadrage": [
+   50,
+   50
+  ],
+  "mobile": true,
+  "source_mobile": "recu/seule-scene-alex-geraci-5.png",
+  "beaute": 5,
+  "page": "blauwkus"
+ },
+ {
+  "source": "recu/seule-scene-alex-geraci-5.png",
+  "nom": "blauwkus-fourrure",
+  "role": "portrait",
+  "alt": "Blauwkus : des mains posent une petite boule de fourrure sur le sol noir",
+  "cadrage": [
+   50,
+   45
+  ],
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/seule-scene-alex-geraci-4.png",
+  "nom": "blauwkus-mains",
+  "role": "galerie",
+  "alt": "Blauwkus : deux mains aux ongles rouges posées à plat sur une table sombre",
+  "cadrage": [
+   50,
+   30
+  ],
+  "beaute": 4,
+  "ratio": "3:2",
+  "largeurs": [
+   800,
+   1200,
+   1600
+  ]
+ },
+ {
+  "source": "recu/seule-scene-alex-geraci-6.png",
+  "nom": "blauwkus-lumiere",
+  "role": "portrait",
+  "alt": "Blauwkus : un visage éclairé par en dessous d'une lumière verte",
+  "cadrage": [
+   52,
+   46
+  ],
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/seule-scene-alex-geraci-3.png",
+  "nom": "blauwkus-table",
+  "role": "galerie",
+  "alt": "Blauwkus : une table seule au milieu du plateau, sous les projecteurs",
+  "cadrage": [
+   50,
+   58
+  ],
+  "beaute": 3,
+  "ratio": "3:2",
+  "largeurs": [
+   800,
+   1200,
+   1600
+  ]
+ },
+ {
+  "source": "recu/g-o-g.jpg",
+  "nom": "gdogd-gonflables",
+  "role": "section-fond",
+  "alt": "GDOGD : un chat gonflable géant, un chien gonflable et une petite marionnette, en noir et blanc",
+  "cadrage": [
+   50,
+   40
+  ],
+  "mobile": true,
+  "source_mobile": "recu/g-o-g-2.jpg",
+  "beaute": 4,
+  "page": "gdogd"
+ },
+ {
+  "source": "recu/g-o-g-2.jpg",
+  "nom": "gdogd-chien",
+  "role": "portrait",
+  "alt": "GDOGD : le comédien assis derrière un chien gonflable, une marionnette sur les épaules",
+  "cadrage": [
+   46,
+   45
+  ],
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/g-o-g-5.jpg",
+  "nom": "gdogd-duo",
+  "role": "galerie",
+  "alt": "GDOGD : une marionnette en costume et le comédien, côte à côte derrière une table rouge",
+  "cadrage": [
+   61,
+   35
+  ],
+  "beaute": 3,
+  "ratio": "3:2",
+  "largeurs": [
+   800,
+   1200,
+   1600
+  ]
+ },
+ {
+  "source": "recu/g-o-g-3.jpg",
+  "nom": "gdogd-rue",
+  "role": "galerie",
+  "alt": "GDOGD : le comédien et sa marionnette sous une tente bleue, en plein air",
+  "cadrage": [
+   58,
+   40
+  ],
+  "beaute": 3,
+  "ratio": "3:2",
+  "largeurs": [
+   800,
+   1200,
+   1600
+  ]
+ },
+ {
+  "source": "recu/18-29-novembre-2014-3.jpg",
+  "nom": "king-visage",
+  "role": "section-fond",
+  "alt": "The King : une tête de marionnette au crâne chauve, à côté du visage du comédien",
+  "cadrage": [
+   70,
+   45
+  ],
+  "mobile": true,
+  "source_mobile": "recu/king.jpg",
+  "beaute": 5,
+  "page": "the-king"
+ },
+ {
+  "source": "recu/18-29-novembre-2014.jpg",
+  "nom": "king-tete",
+  "role": "portrait",
+  "alt": "The King : tête de marionnette aux yeux bleus écarquillés",
+  "cadrage": [
+   50,
+   45
+  ],
+  "beaute": 5,
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/18-29-novembre-2014-7.jpg",
+  "nom": "king-couronne",
+  "role": "portrait",
+  "alt": "The King : une couronne dorée posée sur un velours rouge",
+  "cadrage": [
+   50,
+   64
+  ],
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/18-29-novembre-2014-2.jpg",
+  "nom": "king-barbe",
+  "role": "galerie",
+  "alt": "The King : le comédien penché sur une marionnette à longue barbe",
+  "cadrage": [
+   43,
+   40
+  ],
+  "beaute": 4,
+  "ratio": "3:2",
+  "largeurs": [
+   800,
+   1200,
+   1600
+  ]
+ },
+ {
+  "source": "recu/18-29-novembre-2014-4.jpg",
+  "nom": "king-rouge",
+  "role": "galerie",
+  "alt": "The King : le comédien entre deux têtes de marionnettes, dans une lumière rouge",
+  "cadrage": [
+   56,
+   30
+  ],
+  "beaute": 4,
+  "ratio": "3:2",
+  "largeurs": [
+   800,
+   1200,
+   1600
+  ]
+ },
+ {
+  "source": "recu/18-29-novembre-2014-6.jpg",
+  "nom": "troupe-canape",
+  "role": "galerie",
+  "alt": "Les comédiens et leurs marionnettes assis ensemble sur un canapé, en noir et blanc",
+  "cadrage": [
+   60,
+   50
+  ],
+  "beaute": 4,
+  "ratio": "3:2",
+  "largeurs": [
+   800,
+   1200,
+   1600
+  ]
+ },
+ {
+  "source": "recu/king.jpg",
+  "nom": "king-roi",
+  "role": "portrait",
+  "alt": "The King : la marionnette du roi, visage dans l'ombre",
+  "cadrage": [
+   48,
+   22
+  ],
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/comedie-musicale-marionnettique-6.jpg",
+  "nom": "munchausen-trio",
+  "role": "section-fond",
+  "alt": "Ainsi parla Münchausen : le baron tend une tête de marionnette, une comédienne surgit devant lui",
+  "cadrage": [
+   45,
+   35
+  ],
+  "mobile": true,
+  "beaute": 4,
+  "page": "munchausen"
+ },
+ {
+  "source": "recu/comedie-musicale-marionnettique.jpg",
+  "nom": "munchausen-baron",
+  "role": "portrait",
+  "alt": "Ainsi parla Münchausen : le baron au chapeau à plumes brandit une tête de marionnette",
+  "cadrage": [
+   45,
+   40
+  ],
+  "ratio": "4:5",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/comedie-musicale-marionnettique-3.jpg",
+  "nom": "munchausen-cabaret",
+  "role": "galerie",
+  "alt": "Ainsi parla Münchausen : les trois comédiens, bras levés, sur la scène du cabaret",
+  "cadrage": [
+   50,
+   35
+  ],
+  "beaute": 3,
+  "ratio": "3:2",
+  "largeurs": [
+   800,
+   1200,
+   1600
+  ]
+ },
+ {
+  "source": "recu/comedie-musicale-marionnettique-4.jpg",
+  "nom": "munchausen-bulles",
+  "role": "galerie",
+  "alt": "Ainsi parla Münchausen : un comédien assis devant un grand miroir rond, entouré de bulles",
+  "cadrage": [
+   51,
+   65
+  ],
+  "beaute": 3,
+  "ratio": "3:2",
+  "largeurs": [
+   800,
+   1200,
+   1600
+  ]
+ },
+ {
+  "source": "recu/maxresdefault.jpg",
+  "nom": "hamlet-video",
+  "role": "vignette",
+  "alt": "Hamlet Froid : image de la vidéo, deux marionnettes sur scène",
+  "cadrage": [
+   36,
+   40
+  ],
+  "beaute": 2
+ },
+ {
+  "source": "recu/nuit-sans-sommeil.jpg",
+  "nom": "nuit-mains",
+  "role": "vignette",
+  "alt": "Une nuit sans sommeil : deux mains projetées en ombre dans un disque de lumière",
+  "cadrage": [
+   51,
+   48
+  ],
+  "beaute": 3
+ },
+ {
+  "source": "recu/panoptikum-puppets-theatre-diffusion.jpg",
+  "nom": "compagnie-flipper",
+  "role": "section-fond",
+  "alt": "L'équipe en tournage devant un flipper, avec une marionnette barbue, en noir et blanc",
+  "cadrage": [
+   63,
+   42
+  ],
+  "mobile": true,
+  "beaute": 4,
+  "page": "compagnie"
+ },
+ {
+  "source": "recu/propos-panoptikum-puppets-theatre.jpg",
+  "nom": "tete-jaune",
+  "role": "galerie",
+  "alt": "Une tête de marionnette jaune aux yeux fatigués, posée au sol contre un mur de briques",
+  "cadrage": [
+   67,
+   43
+  ],
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   900
+  ]
+ },
+ {
+  "source": "recu/collaborations-2.jpg",
+  "nom": "collab-ombres",
+  "role": "galerie",
+  "alt": "Deux marionnettistes dans l'ombre au-dessus de deux petites marionnettes aux cheveux blancs",
+  "cadrage": [
+   30,
+   60
+  ],
+  "beaute": 4,
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1000,
+   1300
+  ]
+ },
+ {
+  "source": "recu/grand-mere-est-aventuriere.jpg",
+  "nom": "collab-grand-mere",
+  "role": "galerie",
+  "alt": "Ma grand-mère est une aventurière : des marionnettes au-dessus d'un manipulateur, en noir et blanc",
+  "cadrage": [
+   41,
+   50
+  ],
+  "beaute": 3,
+  "ratio": "16:10",
+  "largeurs": [
+   640,
+   1000,
+   1300
+  ]
+ },
+ {
+  "source": "recu/collaborations.jpg",
+  "nom": "collab-radio",
+  "role": "galerie",
+  "alt": "Une interprète assise à une table blanche dans un faisceau de lumière, en noir et blanc",
+  "cadrage": [
+   44,
+   41
+  ],
+  "beaute": 3,
+  "ratio": "3:2",
+  "largeurs": [
+   800,
+   1200,
+   1600
+  ]
+ },
+ {
+  "source": "recu/stages-formations-6.jpg",
+  "nom": "stage-geste",
+  "role": "section-fond",
+  "alt": "Stage : deux élèves apprennent à faire vivre une marionnette assise au sol, en noir et blanc",
+  "cadrage": [
+   54,
+   40
+  ],
+  "mobile": true,
+  "beaute": 4,
+  "page": "stages"
+ },
+ {
+  "source": "recu/stages-formations-11.jpg",
+  "nom": "stage-trio",
+  "role": "galerie",
+  "alt": "Stage : trois participants manipulent ensemble une marionnette en veste",
+  "cadrage": [
+   45,
+   45
+  ],
+  "beaute": 4,
+  "ratio": "16:10",
+  "largeurs": [
+   640,
+   1000,
+   1300
+  ]
+ },
+ {
+  "source": "recu/stages-formations-10.jpg",
+  "nom": "stage-sol",
+  "role": "galerie",
+  "alt": "Stage : deux participants accroupis animent une marionnette contre un mur gris",
+  "cadrage": [
+   57,
+   52
+  ],
+  "beaute": 3,
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   900
+  ]
+ },
+ {
+  "source": "recu/stages-formations-2.jpg",
+  "nom": "stage-salle",
+  "role": "galerie",
+  "alt": "Stage : un participant et une marionnette assise, une comédienne observe",
+  "cadrage": [
+   52,
+   47
+  ],
+  "beaute": 3,
+  "ratio": "3:4",
+  "largeurs": [
+   640,
+   900
+  ]
+ },
+ {
+  "source": "recu/stages-formations-5.jpg",
+  "nom": "stage-tete",
+  "role": "vignette",
+  "alt": "Stage : une tête de marionnette ridée tenue dans l'ombre",
+  "cadrage": [
+   69,
+   40
+  ],
+  "beaute": 3
+ },
+ {
+  "source": "recu/contact.jpg",
+  "nom": "dessin-cri",
+  "role": "vignette",
+  "alt": "Dessin : un personnage aux bras levés, la bouche rouge grande ouverte",
+  "ratio": "5:4",
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/hamlet-givre.jpg",
+  "nom": "grok/hamlet-givre",
+  "role": "ouverture",
+  "page": "hamlet-froid",
+  "emplacement": "ouverture de la fiche Hamlet Froid",
+  "priorite": "Indispensable",
+  "gabarit": "texture",
+  "consigne_scene": "Extreme close-up of delicate frost crystals spreading across a dark pane of old glass at night, fern-like ice patterns lit by a single cold blue-white light from the side, deep black background, crisp details in the centre fading to soft blur at the edges, nothing else in the frame",
+  "alt": "Givre sur une vitre sombre, illustration de l'ouverture de Hamlet Froid",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/nuit-lumiere.jpg",
+  "nom": "grok/nuit-lumiere",
+  "role": "ouverture",
+  "page": "une-nuit-sans-sommeil",
+  "emplacement": "ouverture de la fiche Une nuit sans sommeil",
+  "priorite": "Indispensable",
+  "gabarit": "texture",
+  "consigne_scene": "Soft abstract shapes of projected light floating on a black wall: translucent amber, pale blue and rose discs and drifting cell-like blobs made by light passing through old glass lenses, gently overlapping like slow dreamy weather, very dark surroundings, dreamy and hypnotic, no projector, no equipment and no person in the frame",
+  "alt": "Formes de lumière colorée flottant sur un mur noir, illustration de l'ouverture d'Une nuit sans sommeil",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/page-404.jpg",
+  "nom": "grok/page-404",
+  "role": "404",
+  "page": "404",
+  "emplacement": "page introuvable",
+  "priorite": "Conseillée",
+  "consigne_scene": "An empty small black puppet theatre stage after the show, a simple wooden marionette control cross hanging alone in mid-air from the darkness above, its loose strings dangling down to the bare floor, a single pool of fading warm light on the boards, faint haze, nobody, no puppet",
+  "alt": "Une croix de marionnette vide, suspendue au-dessus d'une scène déserte",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/rideau-velours.jpg",
+  "nom": "grok/rideau-velours",
+  "role": "section-fond",
+  "page": "toutes les pages",
+  "emplacement": "matière du rideau de transition entre les pages",
+  "priorite": "Facultative",
+  "gabarit": "texture",
+  "consigne_scene": "Close-up of heavy black theatre curtain velvet hanging in long vertical folds, a faint warm light grazing the folds from the side, rich deep blacks with subtle dark red undertones, soft texture, no stage, no person, abstract full-frame texture",
+  "alt": "",
+  "ratio": "2:3",
+  "beaute": 4
+ }
+]

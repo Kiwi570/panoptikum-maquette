@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panoptikum : trois directions</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+@font-face{font-family:"Bricolage";src:url(f/bricolage.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(f/instrument-sans.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Big Shoulders";src:url(f/bigshoulders.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(f/instrument-serif-i.woff2) format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:"Gloock";src:url(f/gloock.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Manrope";src:url(f/manrope.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Archivo";src:url(f/archivo.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{background:#2a2624;color:#eee;font:15px/1.5 "Instrument Sans",system-ui,sans-serif;padding:28px 20px 60px}
+header{max-width:1400px;margin:0 auto 22px}
+header h1{font:700 20px/1.2 "Instrument Sans",sans-serif;letter-spacing:.01em}
+header p{color:#bdb6ae;margin-top:4px;max-width:70ch}
+.grille{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media (max-width:1050px){.grille{grid-template-columns:minmax(0,1fr)}}
+.dir{border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.scene{position:relative;padding:22px 22px 26px;min-height:420px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.scene img.fond{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scene>*{position:relative}
+.lettre{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px;opacity:.85}
+.logo{width:min(100%,330px);height:auto;margin-bottom:16px}
+.fiche{padding:20px 22px 24px;display:grid;gap:16px}
+.fiche h3{font:600 12px/1.2 "Instrument Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.7;margin-bottom:6px}
+.pal{display:flex;gap:8px;flex-wrap:wrap}
+.pal div{flex:1 1 70px;border-radius:8px;padding:34px 8px 8px;font-size:11.5px;line-height:1.3}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.photos img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;display:block}
+.fiche p{font-size:14.5px}
+.fiche ul{padding-left:18px;font-size:14px}
+.btn{display:inline-block;padding:11px 18px;border-radius:999px;font-weight:600;font-size:14px;margin-top:14px}
+.reco{display:inline-block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border-radius:999px;margin-left:8px;vertical-align:middle}
+
+/* A */
+.a{background:#121010;color:#F3EEE7}
+.a .scene{min-height:460px}
+.a .scene img.fond{object-position:50% 40%;filter:brightness(.78)}
+.a .scene::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,16,16,.1),rgba(18,16,16,.2) 40%,rgba(18,16,16,.92))}
+.a .scene>*{z-index:1}
+.a .titre{font-family:"Bricolage";font-weight:800;font-stretch:75%;text-transform:uppercase;font-size:clamp(40px,4.4vw,60px);line-height:.92;letter-spacing:-.01em}
+.a .titre em{font-style:normal;color:#E8553F}
+.a .fil{position:absolute;top:0;width:1px;background:linear-gradient(#F3EEE7aa,#F3EEE733);z-index:1}
+.a .fiche{background:#1E1A18}
+.a .btn{background:#C9362A;color:#fff}
+.a .reco{background:#C9362A;color:#fff}
+
+/* B */
+.b{background:#F1E9DA;color:#1A1615}
+.b .scene{background:#F1E9DA;justify-content:space-between;gap:16px}
+.b .affiche{display:grid;grid-template-columns:1.1fr .9fr;gap:10px;align-items:end}
+.b .affiche img{width:100%;aspect-ratio:3/4;object-fit:cover;border:6px solid #fff;box-shadow:0 8px 24px #0002}
+.b .affiche img:first-child{transform:rotate(-2.5deg)}
+.b .affiche img:last-child{transform:rotate(3deg);aspect-ratio:4/5}
+.b .numero{font:900 13px/1 "Big Shoulders";letter-spacing:.18em;color:#B23422}
+.b .titre{font-family:"Big Shoulders";font-weight:900;text-transform:uppercase;font-size:clamp(44px,4.8vw,66px);line-height:.88}
+.b .titre em{font-family:"Instrument Serif";font-style:italic;font-weight:400;text-transform:none;color:#B23422;font-size:.92em}
+.b .fiche{background:#E4D8C3;font-family:"Archivo",sans-serif}
+.b .btn{background:#C83A26;color:#fff}
+
+/* C */
+.c{background:#E7E2D9;color:#141212}
+.c .scene{padding:0;min-height:460px;display:grid;grid-template-rows:1fr auto}
+.c .duo{display:grid;grid-template-columns:1fr 1fr;min-height:300px}
+.c .duo img{width:100%;height:100%;object-fit:cover;display:block}
+.c .bas{padding:20px 22px 24px}
+.c .titre{font-family:"Gloock";font-size:clamp(38px,4vw,54px);line-height:1}
+.c .titre em{font-style:normal;color:#2B4BD8}
+.c .fiche{background:#141212;color:#EDE8E0;font-family:"Manrope",sans-serif}
+.c .btn{background:#2B4BD8;color:#fff}
+.note{max-width:1400px;margin:22px auto 0;color:#bdb6ae;font-size:13.5px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Panoptikum Puppets &amp; Theatre : trois directions</h1>
+  <p>Palettes, typographies et premières images tirées des vraies photos de la compagnie. Le lettrage dessiné du logo est gardé dans les trois.</p>
+</header>
+<div class="grille">
+
+  <article class="dir a">
+    <div class="scene">
+      <img class="fond" src="i/panoptikum-puppets-theatre-be-2.jpg" alt="">
+      <span class="fil" style="left:22%;height:38%"></span><span class="fil" style="left:61%;height:26%"></span>
+      <p class="lettre">A · Les fils <span class="reco">Recommandé</span></p>
+      <img class="logo" src="i/logo-blanc.png" alt="Panoptikum Puppets &amp; Theatre">
+      <p class="titre">Des marionnettes <em>grinçantes</em> et poétiques</p>
+      <span><a class="btn">Programmer un spectacle</a></span>
+    </div>
+    <div class="fiche">
+      <div><h3>Palette</h3><div class="pal">
+        <div style="background:#121010;outline:1px solid #ffffff22">Noir de scène<br>#121010</div>
+        <div style="background:#1E1A18;outline:1px solid #ffffff22">Charbon<br>#1E1A18</div>
+        <div style="background:#EFE8DD;color:#1A1615">Papier<br>#EFE8DD</div>
+        <div style="background:#C9362A;color:#fff">Rouge bouche<br>#C9362A · 5,2:1</div>
+      </div></div>
+      <div><h3>Typographies</h3><p><b style="font-family:Bricolage;font-weight:800;font-stretch:75%;text-transform:uppercase;font-size:22px">Bricolage Grotesque</b> pour les titres, très grands, en capitales étroites · Instrument Sans pour le texte · le lettrage du logo comme signature</p></div>
+      <div class="photos"><img src="i/18-29-novembre-2014-3.jpg" alt=""><img src="i/diffusion-j-m-distexhe-4.jpg" alt=""><img src="i/s-z-panoptikum1-3.jpg" alt=""></div>
+      <div><h3>L'idée</h3><p>Les fils de la marionnette. À l'ouverture, les lettres du logo descendent au bout de leurs fils sur le noir de scène et rebondissent avant que le rideau s'ouvre sur la créature rose de SALZA. Ensuite, des titres et des photos suspendus se balancent selon la vitesse du défilement, puis se posent.</p></div>
+      <div><h3>Accueil</h3><ul><li>Ouverture plein cadre sur SALZA</li><li>Démarche de la compagnie</li><li>Répertoire : 9 spectacles filtrés par public</li><li>SALZA qui s'ouvre en plein écran</li><li>Mr Fragile et son ballon rouge qui monte</li><li>Presse : Le Soir et la RTBF</li><li>Tournée : carte des lieux joués</li><li>Stages, sur fond papier</li><li>Collaborations</li><li>Appel aux programmateurs</li></ul></div>
+      <div><h3>Animations</h3><p>Rideau en voile de transition, fils qui se balancent, ballon de Mr Fragile, croix de manipulation en curseur (avec une souris), photos révélées et parallaxe.</p><p style="opacity:.7;margin-top:6px">Niveau visé : Les Plus Hautes Eaux, Laure Polin.</p></div>
+    </div>
+  </article>
+
+  <article class="dir b">
+    <div class="scene">
+      <p class="lettre">B · Le Panoptikum, affiche de foire</p>
+      <div class="affiche"><img src="i/mr-fragile-mr-broos.jpg" alt=""><img src="i/propos-panoptikum-puppets-theatre.jpg" alt=""></div>
+      <div>
+        <img class="logo" src="i/logo-encre.png" alt="Panoptikum Puppets &amp; Theatre" style="width:min(100%,280px)">
+        <p class="numero">CURIOSITÉ N° 1 À 9</p>
+        <p class="titre">Le théâtre des <em>curiosités</em></p>
+        <span><a class="btn">Programmer un spectacle</a></span>
+      </div>
+    </div>
+    <div class="fiche">
+      <div><h3>Palette</h3><div class="pal">
+        <div style="background:#F1E9DA;outline:1px solid #0002">Papier d'affiche<br>#F1E9DA</div>
+        <div style="background:#E4D8C3;outline:1px solid #0002">Carton<br>#E4D8C3</div>
+        <div style="background:#1A1615;color:#F1E9DA">Encre<br>#1A1615</div>
+        <div style="background:#C83A26;color:#fff">Vermillon<br>#C83A26 · 5,1:1</div>
+      </div></div>
+      <div><h3>Typographies</h3><p><b style="font-family:'Big Shoulders';font-weight:900;text-transform:uppercase;font-size:22px">Big Shoulders Display</b> pour les titres, à la façon des lettres en bois des affiches de foire · <i style="font-family:'Instrument Serif';font-size:19px">Instrument Serif italique</i> pour le mot mis en valeur · Archivo pour le texte</p></div>
+      <div class="photos"><img src="i/g-o-g-6.jpg" alt=""><img src="i/18-29-novembre-2014.jpg" alt=""><img src="i/18-29-novembre-2014-3.jpg" alt=""></div>
+      <div><h3>L'idée</h3><p>Un Panoptikum est un cabinet de curiosités de foire. Chaque spectacle y devient un « numéro » présenté sur une affiche. Les photos apparaissent par une fenêtre découpée dans l'affiche, et les affiches penchées se recollent à plat au défilement.</p></div>
+      <div><h3>Accueil</h3><ul><li>Ouverture : affiche qui se colle</li><li>Les 9 numéros en affiches</li><li>Spectacle à la une</li><li>Presse sur des billets</li><li>Tournée, stages et contact</li></ul></div>
+      <div><h3>Animations</h3><p>Affiches qui se collent, voile qui glisse comme un lé de papier, fenêtres découpées qui s'ouvrent, billets qui se détachent.</p><p style="opacity:.7;margin-top:6px">Niveau visé : Nolanis, Château Haut Piquat.</p></div>
+    </div>
+  </article>
+
+  <article class="dir c">
+    <div class="scene">
+      <div class="duo"><img src="i/18-29-novembre-2014-2.jpg" alt="" style="object-position:30% 50%"><img src="i/seule-scene-alex-geraci.jpg" alt=""></div>
+      <div class="bas">
+        <p class="lettre">C · L'acteur et la marionnette</p>
+        <img class="logo" src="i/logo-encre.png" alt="Panoptikum Puppets &amp; Theatre" style="width:min(100%,280px)">
+        <p class="titre">Qui manipule <em>qui</em>&nbsp;?</p>
+        <span><a class="btn">Programmer un spectacle</a></span>
+      </div>
+    </div>
+    <div class="fiche">
+      <div><h3>Palette</h3><div class="pal">
+        <div style="background:#E7E2D9;color:#141212">Plâtre<br>#E7E2D9</div>
+        <div style="background:#141212;outline:1px solid #ffffff22">Noir<br>#141212</div>
+        <div style="background:#2B4BD8;color:#fff">Bleu Blauwkus<br>#2B4BD8 · 6,8:1</div>
+      </div></div>
+      <div><h3>Typographies</h3><p><b style="font-family:Gloock;font-weight:400;font-size:22px">Gloock</b> pour les titres, un serif au dessin bizarre · Manrope pour le texte</p></div>
+      <div class="photos"><img src="i/stages-formations-7.jpg" alt=""><img src="i/18-29-novembre-2014-3.jpg" alt=""><img src="i/s-z-panoptikum1-3.jpg" alt=""></div>
+      <div><h3>L'idée</h3><p>Le duo, cœur du travail de la compagnie. Chaque section met face à face un visage d'acteur et une tête de marionnette. Au défilement, les deux moitiés glissent et changent de place.</p></div>
+      <div><h3>Accueil</h3><ul><li>Ouverture en écran partagé</li><li>Démarche</li><li>Répertoire</li><li>Stages, mis en avant</li><li>Tournée, presse et contact</li></ul></div>
+      <div><h3>Animations</h3><p>Écrans partagés qui s'échangent, voile en vague, regards qui suivent la souris, chiffres et titres révélés.</p><p style="opacity:.7;margin-top:6px">Niveau visé : À pas de chien, Agence AE.</p></div>
+    </div>
+  </article>
+</div>
+<p class="note">Toutes les dates du site actuel sont passées : elles seront montrées comme une tournée passée (carte des lieux joués), jamais comme des dates à venir. Programmateurs : contact diffusion de J-M Distexhe.</p>
+</body>
+</html>

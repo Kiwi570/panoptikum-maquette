@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stage L&#39;Acteur et la Marionnette : Panoptikum Puppets &amp; Theatre</title>
+<meta name="description" content="Un stage pour apprivoiser la marionnette : la tenir, lui donner voix, travailler le mouvement, le regard, l&#39;espace et le temps. Avec Jean-Michel Distexhe.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://panoptikum-maquette.vercel.app/stages">
+<style>:root{--fond:#121010;--texte:#F3EEE7;--voile-fond:#140f0f;--ouverture-fond:#0b0a0a;--menu-fond:#121010}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#121010">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panoptikum Puppets &amp; Theatre">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Stage L&#39;Acteur et la Marionnette : Panoptikum Puppets &amp; Theatre">
+<meta property="og:description" content="Un stage pour apprivoiser la marionnette : la tenir, lui donner voix, travailler le mouvement, le regard, l&#39;espace et le temps. Avec Jean-Michel Distexhe.">
+<meta property="og:url" content="https://panoptikum-maquette.vercel.app/stages">
+<meta property="og:image" content="https://panoptikum-maquette.vercel.app/assets/partage/stages-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Stage L&#39;Acteur et la Marionnette">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"PerformingGroup","name":"Panoptikum Puppets & Theatre","url":"https://panoptikum-maquette.vercel.app/","foundingDate":"2012","telephone":"+32496468444","email":"jeanmidi@hotmail.com","address":{"@type":"PostalAddress","streetAddress":"13 rue Alfred Orban","postalCode":"1190","addressLocality":"Bruxelles","addressCountry":"BE"},"description":"Compagnie bruxelloise de marionnettes et de théâtre d'objet, au ton grinçant, décalé, grotesque et poétique, pour un public adulte, adolescent et familial.","sameAs":["https://www.facebook.com/PanoptikumPuppetsTheatre/","https://www.instagram.com/panoptikumpuppets_and_theatre/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" data-gouttiere="#140f0f" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-480.webp" alt="" width="480" height="49"><span data-voile-libelle>Stages</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="intro-poursuite"></span>
+  <div class="intro-pantin">
+    <span class="intro-fil intro-fil--g" data-audit-ignorer></span><span class="intro-fil intro-fil--d" data-audit-ignorer></span>
+    <img class="ouverture-logo" src="/assets/images/logo-1000.webp" alt="" width="1000" height="101" data-ouverture-objet>
+  </div>
+  <p class="ouverture-ligne">Marionnettes et théâtre d&#39;objet</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Panoptikum Puppets &amp; Theatre, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo-480.webp" alt="" width="480" height="49">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/spectacles" data-libelle="Spectacles">Spectacles</a></li><li><a href="/compagnie" data-libelle="La compagnie">La compagnie</a></li><li><a href="/stages" data-libelle="Stages" aria-current="page">Stages</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#programmer" data-libelle="Contact">Programmer</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/spectacles" class="menu-lien" data-libelle="Spectacles">Spectacles</a></li><li style="--i:2"><a href="/compagnie" class="menu-lien" data-libelle="La compagnie">La compagnie</a></li><li style="--i:3"><a href="/stages" class="menu-lien" data-libelle="Stages" aria-current="page">Stages</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+32496468444">Appeler +32 496 46 84 44</a></p>
+  <img class="menu-logo" src="/assets/images/logo-480.webp" alt="" width="480" height="49">
+</div>
+<main id="contenu" tabindex="-1">
+<section class="scinde" id="debut">
+  <div class="scinde-texte">
+    <p class="surtitre" data-anime="gsap">Stage</p>
+    <h1 class="titre-geant scinde-titre"><span class="ligne-masque"><span class="hero-ligne">L&#39;Acteur et la</span></span><span class="ligne-masque"><span class="hero-ligne mot-rouge">Marionnette</span></span></h1>
+    <p class="chapo masque-ecran-bas" data-anime="gsap">Apprivoiser la marionnette, la tenir, placer le marionnettiste en scène, lui donner une voix. Un stage mené par Jean-Michel Distexhe.</p>
+    <p class="scinde-actions" data-anime="gsap"><a class="bouton" href="#prevenu" data-action-principale data-survol="magnetique">Être prévenu du prochain stage</a><span class="hero-info" data-info-cle>Dates et tarifs donnés sur demande</span></p>
+  </div>
+  <div class="scinde-pendu suspendu" data-effet="fils" data-fils-force="0.8">
+    <span class="fil fil--g " aria-hidden="true" data-audit-ignorer></span><span class="fil fil--d " aria-hidden="true" data-audit-ignorer></span>
+    <figure class="media scinde-media" data-fx="parallaxe" data-fx-force="6" data-iris-centre style="--cadrage:54% 40%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/stage-geste-mobile-640.webp 640w, /assets/images/stage-geste-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 40vw">
+    <img src="/assets/images/stage-geste-1280.webp" srcset="/assets/images/stage-geste-640.webp 640w, /assets/images/stage-geste-1280.webp 1280w, /assets/images/stage-geste-1920.webp 1920w, /assets/images/stage-geste-2560.webp 2560w" sizes="(max-width: 760px) 100vw, 40vw" alt="Stage : deux élèves apprennent à faire vivre une marionnette assise au sol, en noir et blanc" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="pourqui conteneur" id="pour-qui">
+  <h2 class="titre-section" data-anime="lignes">Pour qui</h2>
+  <ul class="pourqui-liste" data-anime="cascade">
+    <li>Comédiens professionnels</li><li>Intervenants pédagogues</li><li>Fabricants de marionnettes</li><li>Toute personne intéressée par la manipulation et qui a une expérience de la scène</li>
+  </ul>
+</section>
+<section class="axes" id="axes">
+  <div class="conteneur">
+    <h2 class="titre-section" data-anime="lignes">Ce qu&#39;on travaille</h2>
+    <ul class="axes-liste"><li class="suspendu axe" data-grille="fil" data-effet="fils" data-fils-force="1.0" style="--long:30px"><span class="fil fil--g " aria-hidden="true" data-audit-ignorer></span><span class="fil fil--d " aria-hidden="true" data-audit-ignorer></span><span>Apprivoiser la marionnette</span></li><li class="suspendu axe" data-grille="fil" data-effet="fils" data-fils-force="1.3" style="--long:70px"><span class="fil fil--g " aria-hidden="true" data-audit-ignorer></span><span class="fil fil--d " aria-hidden="true" data-audit-ignorer></span><span>La tenir</span></li><li class="suspendu axe" data-grille="fil" data-effet="fils" data-fils-force="1.6" style="--long:46px"><span class="fil fil--g " aria-hidden="true" data-audit-ignorer></span><span class="fil fil--d " aria-hidden="true" data-audit-ignorer></span><span>Placer le marionnettiste sur scène</span></li><li class="suspendu axe" data-grille="fil" data-effet="fils" data-fils-force="1.0" style="--long:84px"><span class="fil fil--g " aria-hidden="true" data-audit-ignorer></span><span class="fil fil--d " aria-hidden="true" data-audit-ignorer></span><span>Lui donner une voix</span></li><li class="suspendu axe" data-grille="fil" data-effet="fils" data-fils-force="1.3" style="--long:38px"><span class="fil fil--g " aria-hidden="true" data-audit-ignorer></span><span class="fil fil--d " aria-hidden="true" data-audit-ignorer></span><span>Le mouvement et le regard</span></li><li class="suspendu axe" data-grille="fil" data-effet="fils" data-fils-force="1.6" style="--long:60px"><span class="fil fil--g " aria-hidden="true" data-audit-ignorer></span><span class="fil fil--d " aria-hidden="true" data-audit-ignorer></span><span>L&#39;espace et le temps</span></li></ul>
+  </div>
+</section>
+<section class="methode conteneur" id="methode">
+  <div class="methode-texte">
+    <h2 class="titre-section" data-anime="lignes">La méthode</h2>
+    <p data-anime>Observer et expérimenter les techniques de manipulation. Des exercices révélateurs, de l&#39;improvisation sous contraintes. Écouter la marionnette, et apprendre à « désincarner » les personnages.</p>
+    <p class="citation-courte" data-anime>La marionnette, une « suraction » du théâtre.</p>
+    <p class="note" data-anime>La compagnie fournit ses marionnettes. Vous pouvez aussi venir avec la vôtre.</p>
+  </div>
+  <div class="methode-images">
+    <figure class="media methode-media-1" data-anime="rideau" style="--cadrage:57% 52%">
+  <picture>
+    <img src="/assets/images/stage-sol-900.webp" srcset="/assets/images/stage-sol-640.webp 640w, /assets/images/stage-sol-900.webp 900w" sizes="(max-width: 760px) 100vw, 40vw" alt="Stage : deux participants accroupis animent une marionnette contre un mur gris" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <figure class="media methode-media-2" data-fx="parallaxe" style="--cadrage:52% 47%">
+  <picture>
+    <img src="/assets/images/stage-salle-900.webp" srcset="/assets/images/stage-salle-640.webp 640w, /assets/images/stage-salle-900.webp 900w" sizes="(max-width: 760px) 100vw, 30vw" alt="Stage : un participant et une marionnette assise, une comédienne observe" width="900" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="intervenant papier" id="intervenant">
+  <div class="conteneur intervenant-grille">
+    <div>
+      <h2 class="titre-section" data-anime="lignes">L&#39;intervenant</h2>
+      <p data-anime>Jean-Michel Distexhe, cofondateur de Panoptikum Puppets &amp; Theatre en 2012, formé par Neville Tranter. Il enseigne au CRB (Conservatoire royal de Bruxelles) et à ARTS² à Mons.</p>
+      <p data-anime><a href="/compagnie" class="lien-fleche" data-libelle="La compagnie">La compagnie</a></p>
+    </div>
+    <figure class="media intervenant-media" data-fx="zoom" style="--cadrage:69% 40%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/stage-tete-800.webp" srcset="/assets/images/stage-tete-640.webp 640w, /assets/images/stage-tete-800.webp 800w" sizes="(max-width: 760px) 100vw, 35vw" alt="Stage : une tête de marionnette ridée tenue dans l’ombre" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="formulaire-section conteneur" id="prevenu">
+  <div class="formulaire-intro">
+    <h2 class="titre-section" data-anime="lignes">Être prévenu du prochain stage</h2>
+    <p data-anime>Les dates, la durée, le lieu et le tarif du prochain stage ne sont pas encore publiés. Laissez vos coordonnées : la compagnie vous écrira dès qu&#39;ils seront fixés.</p>
+  </div>
+  <form data-formulaire class="formulaire" action="#" novalidate>
+    <div class="champ"><label for="s-nom">Nom</label><input id="s-nom" name="nom" autocomplete="name" required></div>
+    <div class="champ"><label for="s-email">E-mail</label><input id="s-email" name="email" type="email" autocomplete="email" required></div>
+    <div class="champ"><label for="s-profil">Vous êtes</label>
+      <select id="s-profil" name="profil"><option value="comedien">Comédien ou comédienne</option><option value="pedagogue">Pédagogue</option><option value="fabricant">Fabricant ou fabricante de marionnettes</option><option value="autre">Autre</option></select></div>
+    <div class="champ"><label for="s-message">Un mot sur votre parcours (facultatif)</label><textarea id="s-message" name="message" rows="4"></textarea></div>
+    <p class="mention-donnees">Vos coordonnées servent seulement à vous prévenir du prochain stage. Politique de confidentialité : à compléter.</p>
+    <button type="submit" class="bouton">Être prévenu</button>
+    <p data-message-envoi role="status" tabindex="-1" hidden></p>
+  </form>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-480.webp" alt="Panoptikum Puppets &amp; Theatre" width="480" height="49" loading="lazy">
+      <p>Marionnettes et théâtre d&#39;objet · Bruxelles, depuis 2012</p>
+    </div>
+    <div>
+      <p class="pied-titre">Diffusion</p>
+      <p>Jean-Michel Distexhe<br><a href="tel:+32496468444">+32 496 46 84 44</a><br><a href="mailto:jeanmidi@hotmail.com">jeanmidi@hotmail.com</a></p>
+      <p class="pied-titre">Adresse</p>
+      <p>13 rue Alfred Orban, 1190 Bruxelles</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/spectacles" data-libelle="Spectacles">Spectacles</a></li><li><a href="/compagnie" data-libelle="La compagnie">La compagnie</a></li><li><a href="/stages" data-libelle="Stages" aria-current="page">Stages</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre la compagnie</p>
+      <ul><li><a href="https://www.facebook.com/PanoptikumPuppetsTheatre/" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.instagram.com/panoptikumpuppets_and_theatre/" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.youtube.com/playlist?list=PL2Ft5nMq7mQnL71eNokTddwcQ9IGL8Ip_" target="_blank" rel="noopener">YouTube<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette de démonstration : les formulaires sont simulés, rien n&#39;est envoyé.</p><p>© Panoptikum Puppets &amp; Theatre</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+32496468444">Appeler</a>
+  <a class="bouton" href="/contact#programmer" data-libelle="Contact">Programmer</a>
+</div>
+</body>
+</html>

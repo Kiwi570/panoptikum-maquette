@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La compagnie : Panoptikum Puppets &amp; Theatre</title>
+<meta name="description" content="Depuis 2012, la marionnette et l&#39;objet comme genre théâtral. La démarche, Jean-Michel Distexhe, les complices et les collaborations de la compagnie.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://panoptikum-maquette.vercel.app/compagnie">
+<style>:root{--fond:#121010;--texte:#F3EEE7;--voile-fond:#140f0f;--ouverture-fond:#0b0a0a;--menu-fond:#121010}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#121010">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panoptikum Puppets &amp; Theatre">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="La compagnie : Panoptikum Puppets &amp; Theatre">
+<meta property="og:description" content="Depuis 2012, la marionnette et l&#39;objet comme genre théâtral. La démarche, Jean-Michel Distexhe, les complices et les collaborations de la compagnie.">
+<meta property="og:url" content="https://panoptikum-maquette.vercel.app/compagnie">
+<meta property="og:image" content="https://panoptikum-maquette.vercel.app/assets/partage/compagnie-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L&#39;équipe de Panoptikum Puppets &amp; Theatre avec une marionnette">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"PerformingGroup","name":"Panoptikum Puppets & Theatre","url":"https://panoptikum-maquette.vercel.app/","foundingDate":"2012","telephone":"+32496468444","email":"jeanmidi@hotmail.com","address":{"@type":"PostalAddress","streetAddress":"13 rue Alfred Orban","postalCode":"1190","addressLocality":"Bruxelles","addressCountry":"BE"},"description":"Compagnie bruxelloise de marionnettes et de théâtre d'objet, au ton grinçant, décalé, grotesque et poétique, pour un public adulte, adolescent et familial.","sameAs":["https://www.facebook.com/PanoptikumPuppetsTheatre/","https://www.instagram.com/panoptikumpuppets_and_theatre/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" data-gouttiere="#140f0f" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-480.webp" alt="" width="480" height="49"><span data-voile-libelle>La compagnie</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="intro-poursuite"></span>
+  <div class="intro-pantin">
+    <span class="intro-fil intro-fil--g" data-audit-ignorer></span><span class="intro-fil intro-fil--d" data-audit-ignorer></span>
+    <img class="ouverture-logo" src="/assets/images/logo-1000.webp" alt="" width="1000" height="101" data-ouverture-objet>
+  </div>
+  <p class="ouverture-ligne">Marionnettes et théâtre d&#39;objet</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Panoptikum Puppets &amp; Theatre, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo-480.webp" alt="" width="480" height="49">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/spectacles" data-libelle="Spectacles">Spectacles</a></li><li><a href="/compagnie" data-libelle="La compagnie" aria-current="page">La compagnie</a></li><li><a href="/stages" data-libelle="Stages">Stages</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#programmer" data-libelle="Contact">Programmer</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/spectacles" class="menu-lien" data-libelle="Spectacles">Spectacles</a></li><li style="--i:2"><a href="/compagnie" class="menu-lien" data-libelle="La compagnie" aria-current="page">La compagnie</a></li><li style="--i:3"><a href="/stages" class="menu-lien" data-libelle="Stages">Stages</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+32496468444">Appeler +32 496 46 84 44</a></p>
+  <img class="menu-logo" src="/assets/images/logo-480.webp" alt="" width="480" height="49">
+</div>
+<main id="contenu" tabindex="-1">
+<section class="compagnie-tete" id="debut">
+  <div class="conteneur compagnie-tete-texte">
+    <h1 class="titre-geant"><span class="ligne-masque"><span class="hero-ligne">La compagnie</span></span></h1>
+    <p class="chapo" data-anime="gsap">Panoptikum Puppets &amp; Theatre est née à Bruxelles en 2012. Depuis, elle explore la marionnette et l&#39;objet comme genre théâtral et comme manière de raconter.</p>
+    <p class="compagnie-actions" data-anime="gsap"><a href="/spectacles" class="bouton" data-libelle="Spectacles" data-action-principale>Voir le répertoire</a><span class="hero-info" data-info-cle>Bruxelles, depuis 2012</span></p>
+  </div>
+  <figure class="media compagnie-bandeau" data-fx="parallaxe" data-fx-force="8" data-iris-centre style="--cadrage:60% 42%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/compagnie-flipper-mobile-640.webp 640w, /assets/images/compagnie-flipper-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/compagnie-flipper-1280.webp" srcset="/assets/images/compagnie-flipper-640.webp 640w, /assets/images/compagnie-flipper-1280.webp 1280w, /assets/images/compagnie-flipper-1920.webp 1920w, /assets/images/compagnie-flipper-2560.webp 2560w" sizes="100vw" alt="L’équipe en tournage devant un flipper, avec une marionnette barbue, en noir et blanc" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+</section>
+<section class="demarche-page conteneur" id="demarche">
+  <h2 class="titre-section" data-anime="lignes">Une démarche</h2>
+  <div class="demarche-colonnes" data-anime="cascade">
+    <p class="chapo">La compagnie travaille les espaces de jeu entre l&#39;acteur et la marionnette : qui manipule qui, qui regarde qui, qui parle pour qui.</p>
+    <p>Ses spectacles s&#39;adressent à un public adulte, adolescent et familial. Le ton est grinçant, décalé, grotesque, et souvent poétique.</p>
+    <p>Pour le jeune public, elle joue avec les enfants plutôt que pour eux, dans des spectacles poétiques, légers et visuels.</p>
+  </div>
+  <figure class="media demarche-page-media" data-anime="rideau" style="--cadrage:30% 60%">
+  <picture>
+    <img src="/assets/images/collab-ombres-1300.webp" srcset="/assets/images/collab-ombres-640.webp 640w, /assets/images/collab-ombres-1000.webp 1000w, /assets/images/collab-ombres-1300.webp 1300w" sizes="(max-width: 760px) 100vw, 60vw" alt="Deux marionnettistes dans l’ombre au-dessus de deux petites marionnettes aux cheveux blancs" width="1300" height="975" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</section>
+<section class="fondateur papier" id="jean-michel-distexhe">
+  <div class="conteneur fondateur-grille">
+    <figure class="media fondateur-media" data-fx="parallaxe" style="--cadrage:56% 30%">
+  <picture>
+    <img src="/assets/images/king-rouge-1600.webp" srcset="/assets/images/king-rouge-800.webp 800w, /assets/images/king-rouge-1200.webp 1200w, /assets/images/king-rouge-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 45vw" alt="Jean-Michel Distexhe entre deux têtes de marionnettes, dans The King" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div>
+      <h2 class="titre-section" data-anime="lignes">Jean-Michel Distexhe</h2>
+      <p data-anime>Cofondateur de la compagnie en 2012, comédien et marionnettiste, formé par Neville Tranter. Il enseigne au CRB (Conservatoire royal de Bruxelles) et à ARTS² à Mons. Parmi ses créations : Hamlet Froid, The King, Ainsi parla Münchausen et GDOGD.</p>
+      <p data-anime><a href="/stages" class="lien-fleche" data-libelle="Stages">Stages</a></p>
+    </div>
+  </div>
+</section>
+<section class="complices conteneur" id="complices">
+  <h2 class="titre-section" data-anime="lignes">Les complices</h2>
+  <p data-anime>Chaque création réunit des artistes d&#39;horizons différents : jazz, cinéma d&#39;animation, art contemporain, sculpture. Les voici, tels qu&#39;ils figurent dans les distributions.</p>
+  <ul class="complices-liste" data-anime="cascade" data-visuel><li>Isabelle De Beir</li><li>Koen Broos</li><li>Alexander Coppenolle</li><li>Monica Varela Couto</li><li>Dominique Dauchy</li><li>Dolorès Delahaut</li><li>Franck Delatour</li><li>Perrine Delers</li><li>Lionel Estève</li><li>Zoë-Louise Estève</li><li>Gaël Genette</li><li>Alexandra Geraci</li><li>Niels Gryspeirt</li><li>Annaelle Impe</li><li>Kenny Lanckriet</li><li>Robin Marsily</li><li>Noémie Marsily</li><li>Léa De Matteo</li><li>Pauline Noudel</li><li>Noza</li><li>Stan Reekmans</li><li>Carl Roosens</li><li>Tom Saeys</li><li>Jérôme Thomas</li><li>Marco Zagaglia</li></ul>
+</section>
+<section class="collaborations conteneur" id="collaborations">
+  <div class="collab-tete">
+    <h2 class="titre-section" data-anime="lignes">Collaborations</h2>
+    <p data-anime>La compagnie prête aussi son regard et ses mains à d&#39;autres projets.</p>
+  </div>
+  <div class="collab-grille">
+    <article class="collab collab--image">
+      <figure class="media collab-media" data-fx="zoom" style="--cadrage:41% 50%">
+  <picture>
+    <img src="/assets/images/collab-grand-mere-1300.webp" srcset="/assets/images/collab-grand-mere-640.webp 640w, /assets/images/collab-grand-mere-1000.webp 1000w, /assets/images/collab-grand-mere-1300.webp 1300w" sizes="(max-width: 760px) 100vw, 40vw" alt="Ma grand-mère est une aventurière : des marionnettes au-dessus d’un manipulateur" width="1300" height="812" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3>Ma grand-mère est une aventurière</h3><p>Avec Racagnac : entre spectacle de marionnettes et concert multi-instrumental, pop-up géant et praxinoscope, des fantaisies visuelles, sonores et historiques.</p>
+    </article>
+    <div class="collab-pendus">
+      <article class="collab suspendu"><span class="fil fil--g " aria-hidden="true" data-audit-ignorer></span><span class="fil fil--d " aria-hidden="true" data-audit-ignorer></span><h3>Théâtre du Ratinet</h3><p>Théâtre de marionnettes à gaine, pour les petits enfants et les grands adultes.</p></article>
+      <article class="collab suspendu"><span class="fil fil--g " aria-hidden="true" data-audit-ignorer></span><span class="fil fil--d " aria-hidden="true" data-audit-ignorer></span><h3>Radio Michel</h3><p>Avec Viktor French. Regard extérieur : Jean-Michel Distexhe.</p></article>
+    </div>
+  </div>
+</section>
+<section class="appel" id="appel">
+  <figure class="media appel-media" data-fx="zoom" style="--cadrage:60% 50%">
+  <picture>
+    <img src="/assets/images/troupe-canape-1600.webp" srcset="/assets/images/troupe-canape-800.webp 800w, /assets/images/troupe-canape-1200.webp 1200w, /assets/images/troupe-canape-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" alt="Les comédiens et leurs marionnettes assis ensemble sur un canapé, en noir et blanc" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div class="appel-texte">
+    <h2 class="titre-section" data-anime="lignes">Travailler ensemble ?</h2>
+    <p data-anime>Une programmation, une coproduction, un regard extérieur : écrivez ou appelez.</p>
+    <p class="appel-tel" data-anime><a href="tel:+32496468444">+32 496 46 84 44</a></p>
+    <p class="appel-actions" data-anime><a href="/contact#programmer" class="bouton" data-libelle="Contact" data-survol="magnetique">Contacter la compagnie</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-480.webp" alt="Panoptikum Puppets &amp; Theatre" width="480" height="49" loading="lazy">
+      <p>Marionnettes et théâtre d&#39;objet · Bruxelles, depuis 2012</p>
+    </div>
+    <div>
+      <p class="pied-titre">Diffusion</p>
+      <p>Jean-Michel Distexhe<br><a href="tel:+32496468444">+32 496 46 84 44</a><br><a href="mailto:jeanmidi@hotmail.com">jeanmidi@hotmail.com</a></p>
+      <p class="pied-titre">Adresse</p>
+      <p>13 rue Alfred Orban, 1190 Bruxelles</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/spectacles" data-libelle="Spectacles">Spectacles</a></li><li><a href="/compagnie" data-libelle="La compagnie" aria-current="page">La compagnie</a></li><li><a href="/stages" data-libelle="Stages">Stages</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre la compagnie</p>
+      <ul><li><a href="https://www.facebook.com/PanoptikumPuppetsTheatre/" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.instagram.com/panoptikumpuppets_and_theatre/" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.youtube.com/playlist?list=PL2Ft5nMq7mQnL71eNokTddwcQ9IGL8Ip_" target="_blank" rel="noopener">YouTube<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette de démonstration : les formulaires sont simulés, rien n&#39;est envoyé.</p><p>© Panoptikum Puppets &amp; Theatre</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+32496468444">Appeler</a>
+  <a class="bouton" href="/contact#programmer" data-libelle="Contact">Programmer</a>
+</div>
+</body>
+</html>

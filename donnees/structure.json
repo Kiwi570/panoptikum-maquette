@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "PerformingGroup",
+  "name": "Panoptikum Puppets & Theatre",
+  "url": "https://panoptikum-maquette.vercel.app/",
+  "foundingDate": "2012",
+  "telephone": "+32496468444",
+  "email": "jeanmidi@hotmail.com",
+  "address": { "@type": "PostalAddress", "streetAddress": "13 rue Alfred Orban", "postalCode": "1190", "addressLocality": "Bruxelles", "addressCountry": "BE" },
+  "description": "Compagnie bruxelloise de marionnettes et de théâtre d'objet, au ton grinçant, décalé, grotesque et poétique, pour un public adulte, adolescent et familial.",
+  "sameAs": ["https://www.facebook.com/PanoptikumPuppetsTheatre/", "https://www.instagram.com/panoptikumpuppets_and_theatre/"]
+}

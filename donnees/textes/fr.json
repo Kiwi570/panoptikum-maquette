@@ -1,0 +1,369 @@
+{
+ "commun": {
+  "navigation": "Navigation principale",
+  "menu": "Menu",
+  "fermer": "Fermer",
+  "langueAutre": "Autre langue",
+  "actionEntete": "Programmer",
+  "appeler": "Appeler",
+  "sommaire": "Sommaire",
+  "retourHaut": "Retour en haut",
+  "maquette": "Maquette de démonstration : les formulaires sont simulés, rien n'est envoyé.",
+  "evitement": "Aller au contenu",
+  "mentionIa": "Illustration générée",
+  "pause": "Pause",
+  "lecture": "Lecture",
+  "introLigne": "Marionnettes et théâtre d'objet",
+  "logo": "Panoptikum Puppets & Theatre, accueil",
+  "suivre": "Suivre la compagnie",
+  "nouvelOnglet": "(nouvel onglet)",
+  "legal": "Mentions légales et politique de confidentialité : à compléter",
+  "diffusion": "Diffusion",
+  "adresse": "Adresse",
+  "programmer": "Programmer un spectacle",
+  "voirRepertoire": "Voir le répertoire",
+  "decouvrir": "Découvrir le spectacle",
+  "joue": "Joué",
+  "teaser": "Voir le teaser",
+  "spectacleSuivant": "Spectacle suivant",
+  "tousSpectacles": "Tous les spectacles"
+ },
+ "pages": {
+  "accueil": {
+   "titre": "Panoptikum Puppets & Theatre : marionnettes et théâtre d'objet, Bruxelles",
+   "description": "Compagnie bruxelloise de marionnettes et de théâtre d'objet depuis 2012 : des spectacles grinçants, décalés, grotesques et poétiques pour adultes, adolescents et familles.",
+   "nav": "Accueil",
+   "partageAlt": "Panoptikum Puppets & Theatre : la créature rose de SALZA sous un projecteur",
+   "accroche": "Des marionnettes grinçantes et poétiques"
+  },
+  "spectacles": {
+   "titre": "Spectacles et tournée : Panoptikum Puppets & Theatre",
+   "description": "Le répertoire de la compagnie : SALZA, Mr Fragile, Blauwkus, GDOGD, The King, Ainsi parla Münchausen, Hamlet Froid, Une nuit sans sommeil. Et la carte des lieux où elle a joué.",
+   "nav": "Spectacles",
+   "partageAlt": "Le répertoire de Panoptikum Puppets & Theatre",
+   "accroche": "Le répertoire"
+  },
+  "compagnie": {
+   "titre": "La compagnie : Panoptikum Puppets & Theatre",
+   "description": "Depuis 2012, la marionnette et l'objet comme genre théâtral. La démarche, Jean-Michel Distexhe, les complices et les collaborations de la compagnie.",
+   "nav": "La compagnie",
+   "partageAlt": "L'équipe de Panoptikum Puppets & Theatre avec une marionnette",
+   "accroche": "La compagnie"
+  },
+  "stages": {
+   "titre": "Stage L'Acteur et la Marionnette : Panoptikum Puppets & Theatre",
+   "description": "Un stage pour apprivoiser la marionnette : la tenir, lui donner voix, travailler le mouvement, le regard, l'espace et le temps. Avec Jean-Michel Distexhe.",
+   "nav": "Stages",
+   "partageAlt": "Stage L'Acteur et la Marionnette",
+   "accroche": "L'Acteur et la Marionnette"
+  },
+  "contact": {
+   "titre": "Contact et diffusion : Panoptikum Puppets & Theatre",
+   "description": "Programmer un spectacle, recevoir un dossier ou une fiche technique : contact diffusion, Jean-Michel Distexhe, +32 496 46 84 44.",
+   "nav": "Contact",
+   "partageAlt": "Contact diffusion de Panoptikum Puppets & Theatre",
+   "accroche": "Programmer un spectacle"
+  },
+  "salza": {
+   "titre": "SALZA : théâtre d'animation sonore, Panoptikum",
+   "description": "SALZA, théâtre d'animation sonore, drôle et cruel. Tout public dès 8 ans, 40 minutes.",
+   "nav": "SALZA",
+   "partageAlt": "SALZA, la créature rose",
+   "accroche": "SALZA"
+  },
+  "mr-fragile": {
+   "titre": "Mr Fragile : théâtre musical et marionnettes, Panoptikum",
+   "description": "Mr Fragile, pièce de théâtre musicale avec marionnettes, de 3 à 7 ans et en famille, environ 40 minutes.",
+   "nav": "Mr Fragile",
+   "partageAlt": "Mr Fragile, le ballon rouge",
+   "accroche": "Mr Fragile"
+  },
+  "blauwkus": {
+   "titre": "Blauwkus : seule en scène, Panoptikum",
+   "description": "Blauwkus, seule en scène d'Alexandra Geraci : théâtre d'animation et de contemplation en sept tableaux. Tout public, 50 minutes.",
+   "nav": "Blauwkus",
+   "partageAlt": "Blauwkus, sous la lumière bleue",
+   "accroche": "Blauwkus"
+  },
+  "gdogd": {
+   "titre": "GDOGD : court drame avec marionnettes, Panoptikum",
+   "description": "GDOGD : le dernier chien au monde, son maître, et une consolation. Court drame avec marionnettes, 31 minutes.",
+   "nav": "GDOGD",
+   "partageAlt": "GDOGD, les gonflables",
+   "accroche": "GDOGD"
+  },
+  "the-king": {
+   "titre": "The King : un comédien et dix marionnettes, Panoptikum",
+   "description": "The King : Léopold II retranché dans sa tour. Thriller historique, escapade burlesque, tragédie grotesque, pour un comédien et dix marionnettes.",
+   "nav": "The King",
+   "partageAlt": "The King, une tête de marionnette",
+   "accroche": "The King"
+  },
+  "munchausen": {
+   "titre": "Ainsi parla Münchausen : comédie musicale marionnettique, Panoptikum",
+   "description": "Ainsi parla Münchausen : le baron, Nietzsche et la Mort dans un cabaret. Comédie musicale marionnettique et chaotique.",
+   "nav": "Ainsi parla Münchausen",
+   "partageAlt": "Ainsi parla Münchausen, le baron et la Mort",
+   "accroche": "Ainsi parla Münchausen"
+  },
+  "hamlet-froid": {
+   "titre": "Hamlet Froid : Panoptikum Puppets & Theatre",
+   "description": "Hamlet Froid : deux croque-morts, un cercueil et des marionnettes sorties de cages à oiseaux. Adultes et lycéens, 1 h 15.",
+   "nav": "Hamlet Froid",
+   "partageAlt": "Hamlet Froid",
+   "accroche": "Hamlet Froid"
+  },
+  "une-nuit-sans-sommeil": {
+   "titre": "Une nuit sans sommeil : performance sonore et lumineuse, Panoptikum",
+   "description": "Une nuit sans sommeil : projecteurs anciens, verre et piano solo. Une performance de Lionel Estève, Jean-Michel Distexhe et Zoë-Louise Estève.",
+   "nav": "Une nuit sans sommeil",
+   "partageAlt": "Une nuit sans sommeil, formes de lumière",
+   "accroche": "Une nuit sans sommeil"
+  },
+  "404": {
+   "titre": "Page introuvable : Panoptikum Puppets & Theatre",
+   "description": "Cette page n'existe pas ou plus.",
+   "nav": "Page introuvable",
+   "partageAlt": "Page introuvable",
+   "accroche": "Page introuvable"
+  }
+ },
+ "accueil": {
+  "hero": {
+   "titre1": "Des marionnettes",
+   "titre2": "grinçantes",
+   "titre3": "et poétiques",
+   "texte": "Compagnie bruxelloise de marionnettes et de théâtre d'objet, depuis 2012. Pour les adultes, les adolescents et les familles.",
+   "info": "9 spectacles au répertoire"
+  },
+  "demarche": {
+   "surtitre": "Depuis 2012",
+   "titre": "La marionnette comme genre théâtral, pas comme accessoire.",
+   "texte": "Panoptikum explore la marionnette et l'objet comme vecteur de récit, et les espaces de jeu entre l'acteur et la marionnette. Le ton est grinçant, décalé, grotesque, souvent poétique.",
+   "p1t": "Des artistes d'ailleurs",
+   "p1": "Chaque création réunit des gens du jazz, du cinéma d'animation, de l'art contemporain ou de la sculpture.",
+   "p2t": "Avec les enfants",
+   "p2": "Pour le jeune public, la compagnie joue avec les enfants plutôt que pour eux : des spectacles poétiques, légers et visuels.",
+   "etiquette": "Bruxelles, Forest",
+   "lien": "La compagnie"
+  },
+  "mots": {
+   "m1": "Grinçant",
+   "m2": "Décalé",
+   "m3": "Grotesque",
+   "m4": "Poétique",
+   "titre": "Le ton de la compagnie"
+  },
+  "repertoire": {
+   "titre": "Le répertoire",
+   "texte": "Huit spectacles en fiche, de 31 minutes à 1 h 15, du jeune public au théâtre pour adultes.",
+   "aide": "Faites glisser",
+   "blokus": "Forme pour la rue. Voir la vidéo",
+   "region": "Répertoire, défilement horizontal"
+  },
+  "salza": {
+   "g": "Au bout",
+   "d": "des fils",
+   "titre": "SALZA, une rêverie inquiétante, drôle et universelle",
+   "texte": "Tout public dès 8 ans · 40 min · onze rendez-vous de 2021 à 2024, de Bruxelles au Mans."
+  },
+  "fragile": {
+   "surtitre": "Jeune public, de 3 à 7 ans",
+   "titre": "Mr Fragile, un ballon gonflé à bloc",
+   "texte": "Deux marionnettistes, de la musique live et un ballon coloré, très vulnérable. Son parcours est semé de dangers, et le cœur et la tête n'y vont pas toujours dans la même direction.",
+   "flandre": "En Flandre, le spectacle tourne sous le nom de Mr Broos.",
+   "lien": "Découvrir Mr Fragile"
+  },
+  "presse": {
+   "titre": "Ils en ont dit"
+  },
+  "tournee": {
+   "titre": "Ils ont joué là",
+   "texte": "Toutes les dates publiées par la compagnie, de la création de Hamlet Froid en 2011 au Festival mondial de Charleville-Mézières en 2025. Elles sont passées : la suite se prépare avec vous.",
+   "dates": "rendez-vous",
+   "villes": "villes",
+   "pays": "pays",
+   "lien": "Voir toutes les dates",
+   "region": "Carte des lieux où la compagnie a joué, en Belgique, en France et en Suisse"
+  },
+  "stages": {
+   "surtitre": "Stage",
+   "titre": "L'Acteur et la Marionnette",
+   "texte": "Apprivoiser la marionnette, la tenir, lui donner une voix : un stage pour comédiens, pédagogues, fabricants et toute personne qui a déjà une expérience de la scène.",
+   "lien": "Le stage en détail"
+  },
+  "appel": {
+   "titre": "Une scène, une salle, un festival ?",
+   "texte": "Pour programmer un spectacle, recevoir un dossier ou une fiche technique, parlez directement à Jean-Michel Distexhe.",
+   "action": "Programmer un spectacle"
+  }
+ },
+ "spectacles": {
+  "titre": "Le répertoire",
+  "texte": "Du ballon de Mr Fragile au roi de The King, huit spectacles et une forme pour la rue. Chaque fiche donne le public, la durée, l'équipe et les dates déjà jouées.",
+  "filtres": "Filtrer par public",
+  "tous": "Tous",
+  "jeune": "Jeune public",
+  "tout": "Tout public",
+  "adulte": "Adultes et lycéens",
+  "aucun": "Aucun spectacle pour ce public.",
+  "nombre": "{n} spectacles",
+  "blokusTitre": "Blokus (rue)",
+  "blokus": "Forme pour la rue. La compagnie n'a pas encore publié sa présentation : voir la vidéo.",
+  "tournee": {
+   "titre": "La tournée, année par année",
+   "texte": "Toutes les dates publiées par la compagnie. Elles sont passées et marquées comme telles.",
+   "annee": "Année"
+  },
+  "appel": {
+   "titre": "Un spectacle vous fait de l'œil ?",
+   "texte": "Disponibilités, conditions techniques et dossiers : la diffusion répond.",
+   "action": "Programmer un spectacle"
+  }
+ },
+ "fiche": {
+  "public": "Public",
+  "duree": "Durée",
+  "genre": "Genre",
+  "dureeInconnue": "Sur demande",
+  "programmer": "Programmer {titre}",
+  "le": "Le spectacle",
+  "images": "En images",
+  "equipe": "Distribution et équipe",
+  "presse": "Dans la presse",
+  "dates": "Dates jouées",
+  "datesTexte": "Toutes passées. Pour une prochaine date, contactez la diffusion.",
+  "aucuneDate": "Aucune date publiée pour l'instant.",
+  "video": "Le teaser",
+  "videoTexte": "La vidéo s'ouvre sur YouTube, dans un nouvel onglet.",
+  "production": "Production",
+  "soutiens": "Soutiens et partenaires",
+  "technique": "Repères techniques",
+  "documents": "Documents sur demande",
+  "documentsTexte": "Envoyés par la diffusion avec votre demande.",
+  "recevoir": "Recevoir le dossier",
+  "suivant": "Spectacle suivant",
+  "retour": "Tous les spectacles",
+  "etoiles": "trois étoiles",
+  "programmerCourt": "Programmer ce spectacle"
+ },
+ "compagnie": {
+  "titre": "La compagnie",
+  "texte": "Panoptikum Puppets & Theatre est née à Bruxelles en 2012. Depuis, elle explore la marionnette et l'objet comme genre théâtral et comme manière de raconter.",
+  "demarche": {
+   "titre": "Une démarche",
+   "p1": "La compagnie travaille les espaces de jeu entre l'acteur et la marionnette : qui manipule qui, qui regarde qui, qui parle pour qui.",
+   "p2": "Ses spectacles s'adressent à un public adulte, adolescent et familial. Le ton est grinçant, décalé, grotesque, et souvent poétique.",
+   "p3": "Pour le jeune public, elle joue avec les enfants plutôt que pour eux, dans des spectacles poétiques, légers et visuels."
+  },
+  "fondateur": {
+   "titre": "Jean-Michel Distexhe",
+   "texte": "Cofondateur de la compagnie en 2012, comédien et marionnettiste, formé par Neville Tranter. Il enseigne au CRB (Conservatoire royal de Bruxelles) et à ARTS² à Mons. Parmi ses créations : Hamlet Froid, The King, Ainsi parla Münchausen et GDOGD."
+  },
+  "complices": {
+   "titre": "Les complices",
+   "texte": "Chaque création réunit des artistes d'horizons différents : jazz, cinéma d'animation, art contemporain, sculpture. Les voici, tels qu'ils figurent dans les distributions."
+  },
+  "collaborations": {
+   "titre": "Collaborations",
+   "texte": "La compagnie prête aussi son regard et ses mains à d'autres projets.",
+   "c1t": "Ma grand-mère est une aventurière",
+   "c1": "Avec Racagnac : entre spectacle de marionnettes et concert multi-instrumental, pop-up géant et praxinoscope, des fantaisies visuelles, sonores et historiques.",
+   "c2t": "Théâtre du Ratinet",
+   "c2": "Théâtre de marionnettes à gaine, pour les petits enfants et les grands adultes.",
+   "c3t": "Radio Michel",
+   "c3": "Avec Viktor French. Regard extérieur : Jean-Michel Distexhe."
+  },
+  "appel": {
+   "titre": "Travailler ensemble ?",
+   "texte": "Une programmation, une coproduction, un regard extérieur : écrivez ou appelez.",
+   "action": "Contacter la compagnie"
+  }
+ },
+ "stages": {
+  "surtitre": "Stage",
+  "titre1": "L'Acteur et la",
+  "titre2": "Marionnette",
+  "texte": "Apprivoiser la marionnette, la tenir, placer le marionnettiste en scène, lui donner une voix. Un stage mené par Jean-Michel Distexhe.",
+  "info": "Dates et tarifs donnés sur demande",
+  "action": "Être prévenu du prochain stage",
+  "pourqui": {
+   "titre": "Pour qui",
+   "l1": "Comédiens professionnels",
+   "l2": "Intervenants pédagogues",
+   "l3": "Fabricants de marionnettes",
+   "l4": "Toute personne intéressée par la manipulation et qui a une expérience de la scène"
+  },
+  "axes": {
+   "titre": "Ce qu'on travaille",
+   "a1": "Apprivoiser la marionnette",
+   "a2": "La tenir",
+   "a3": "Placer le marionnettiste sur scène",
+   "a4": "Lui donner une voix",
+   "a5": "Le mouvement et le regard",
+   "a6": "L'espace et le temps"
+  },
+  "methode": {
+   "titre": "La méthode",
+   "texte": "Observer et expérimenter les techniques de manipulation. Des exercices révélateurs, de l'improvisation sous contraintes. Écouter la marionnette, et apprendre à « désincarner » les personnages.",
+   "citation": "La marionnette, une « suraction » du théâtre.",
+   "materiel": "La compagnie fournit ses marionnettes. Vous pouvez aussi venir avec la vôtre."
+  },
+  "intervenant": {
+   "titre": "L'intervenant",
+   "texte": "Jean-Michel Distexhe, cofondateur de Panoptikum Puppets & Theatre en 2012, formé par Neville Tranter. Il enseigne au CRB (Conservatoire royal de Bruxelles) et à ARTS² à Mons."
+  },
+  "formulaire": {
+   "titre": "Être prévenu du prochain stage",
+   "texte": "Les dates, la durée, le lieu et le tarif du prochain stage ne sont pas encore publiés. Laissez vos coordonnées : la compagnie vous écrira dès qu'ils seront fixés.",
+   "nom": "Nom",
+   "email": "E-mail",
+   "profil": "Vous êtes",
+   "profil1": "Comédien ou comédienne",
+   "profil2": "Pédagogue",
+   "profil3": "Fabricant ou fabricante de marionnettes",
+   "profil4": "Autre",
+   "message": "Un mot sur votre parcours (facultatif)",
+   "envoyer": "Être prévenu",
+   "donnees": "Vos coordonnées servent seulement à vous prévenir du prochain stage. Politique de confidentialité : à compléter."
+  }
+ },
+ "contact": {
+  "surtitre": "Diffusion",
+  "titre": "Programmer un spectacle",
+  "texte": "Disponibilités, conditions, fiches techniques et dossiers : parlez directement à Jean-Michel Distexhe.",
+  "appeler": "Appeler la diffusion",
+  "ecrire": "E-mail",
+  "adresse": "Adresse",
+  "dessinAlt": "Dessin : un personnage aux bras levés, la bouche rouge grande ouverte",
+  "formulaire": {
+   "titre": "Votre demande",
+   "texte": "Trois questions, et la diffusion vous répond.",
+   "nom": "Nom",
+   "structure": "Lieu, festival ou structure",
+   "email": "E-mail",
+   "tel": "Téléphone (facultatif)",
+   "spectacle": "Spectacle",
+   "spectacleAutre": "Je ne sais pas encore",
+   "demande": "Votre demande",
+   "demande1": "Programmer le spectacle",
+   "demande2": "Recevoir le dossier et la fiche technique",
+   "demande3": "Autre chose",
+   "periode": "Période envisagée (facultatif)",
+   "message": "Message",
+   "envoyer": "Envoyer la demande",
+   "donnees": "Vos données servent seulement à répondre à votre demande. Politique de confidentialité : à compléter."
+  },
+  "lieu": {
+   "titre": "La compagnie",
+   "texte": "Le siège de la compagnie, à Forest.",
+   "carte": "Plan de situation : Forest, au sud de Bruxelles"
+  }
+ },
+ "introuvable": {
+  "titre": "Ici, plus personne au bout des fils",
+  "texte": "Cette page n'existe pas ou plus. La marionnette est partie jouer ailleurs.",
+  "retour": "Revenir au répertoire",
+  "accueil": "Accueil"
+ }
+}

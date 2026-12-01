@@ -1,0 +1,3639 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo-panoptikum.png",
+    "role": "logo",
+    "alt": "Panoptikum Puppets & Theatre",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "4280640cb21df081",
+    "ratio": null,
+    "largeurs": [
+      480,
+      1000
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-480.webp",
+      "logo-1000.webp"
+    ],
+    "poids": {
+      "logo-480.webp": 11496,
+      "logo-1000.webp": 30962
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Panoptikum Puppets & Theatre\", sizes: '240px' })"
+  },
+  "accueil-salza": {
+    "nom": "accueil-salza",
+    "source": "recu/panoptikum-puppets-theatre-be-2.jpg",
+    "role": "ouverture",
+    "alt": "SALZA : une créature au pelage rose, couchée sur un rocher, sous une lumière unique",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "db110aa3ddc2e97d",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "1:1",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 60%"
+    },
+    "cadrage": "52% 60%",
+    "sujet": {
+      "x": 23.3,
+      "y": 38,
+      "l": 60.1,
+      "h": 62
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.73,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.61,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "accueil-salza-640.webp",
+      "accueil-salza-1280.webp",
+      "accueil-salza-1920.webp",
+      "accueil-salza-mobile-640.webp",
+      "accueil-salza-mobile-1080.webp"
+    ],
+    "poids": {
+      "accueil-salza-640.webp": 15464,
+      "accueil-salza-1280.webp": 40520,
+      "accueil-salza-1920.webp": 69272,
+      "accueil-salza-mobile-640.webp": 31758,
+      "accueil-salza-mobile-1080.webp": 61222
+    },
+    "media": "c.media({ nom: 'accueil-salza', alt: \"SALZA : une créature au pelage rose, couchée sur un rocher, sous une lumière unique\", cadrage: '52% 60%', cadrageMobile: '50% 60%', sizes: '100vw', priorite: true })"
+  },
+  "salza-fils": {
+    "nom": "salza-fils",
+    "source": "recu/s-z-panoptikum1-4.jpg",
+    "role": "section-fond",
+    "alt": "SALZA : deux marionnettistes guident au bout de longs fils de petites créatures roses vers un rocher",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "3b60f8527e00c572",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "33% 55%"
+    },
+    "cadrage": "62% 50%",
+    "sujet": {
+      "x": 51.6,
+      "y": 36.9,
+      "l": 35.4,
+      "h": 34.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.87,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.78,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.55,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 172,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1335
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "salza-fils-640.webp",
+      "salza-fils-1280.webp",
+      "salza-fils-1920.webp",
+      "salza-fils-2560.webp",
+      "salza-fils-mobile-640.webp",
+      "salza-fils-mobile-1080.webp"
+    ],
+    "poids": {
+      "salza-fils-640.webp": 10324,
+      "salza-fils-1280.webp": 28904,
+      "salza-fils-1920.webp": 54000,
+      "salza-fils-2560.webp": 79276,
+      "salza-fils-mobile-640.webp": 28814,
+      "salza-fils-mobile-1080.webp": 57612
+    },
+    "media": "c.media({ nom: 'salza-fils', alt: \"SALZA : deux marionnettistes guident au bout de longs fils de petites créatures roses vers un rocher\", cadrage: '62% 50%', cadrageMobile: '33% 55%', sizes: '100vw' })"
+  },
+  "salza-creature": {
+    "nom": "salza-creature",
+    "source": "recu/s-z-panoptikum1-3.jpg",
+    "role": "section-fond",
+    "alt": "SALZA : la créature rose étendue, son marionnettiste penché au-dessus d'elle dans le noir",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "0a86b5396db14975",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 16%"
+    },
+    "cadrage": "45% 74%",
+    "sujet": {
+      "x": 35.7,
+      "y": 0,
+      "l": 22,
+      "h": 51.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.67,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1335
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "salza-creature-640.webp",
+      "salza-creature-1280.webp",
+      "salza-creature-1920.webp",
+      "salza-creature-2560.webp",
+      "salza-creature-mobile-640.webp",
+      "salza-creature-mobile-1080.webp"
+    ],
+    "poids": {
+      "salza-creature-640.webp": 14468,
+      "salza-creature-1280.webp": 41360,
+      "salza-creature-1920.webp": 75438,
+      "salza-creature-2560.webp": 103880,
+      "salza-creature-mobile-640.webp": 21504,
+      "salza-creature-mobile-1080.webp": 48390
+    },
+    "media": "c.media({ nom: 'salza-creature', alt: \"SALZA : la créature rose étendue, son marionnettiste penché au-dessus d'elle dans le noir\", cadrage: '45% 74%', cadrageMobile: '50% 16%', sizes: '100vw' })"
+  },
+  "salza-lampes": {
+    "nom": "salza-lampes",
+    "source": "recu/s-z-panoptikum1.jpg",
+    "role": "galerie",
+    "alt": "SALZA : deux marionnettistes coiffés de lampes frontales penchés sur un rocher",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "6bf161c79534f0b7",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1200,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "40% 40%",
+    "sujet": {
+      "x": 0.2,
+      "y": 6.7,
+      "l": 43.8,
+      "h": 76.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.76,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1335
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "salza-lampes-800.webp",
+      "salza-lampes-1200.webp",
+      "salza-lampes-1600.webp"
+    ],
+    "poids": {
+      "salza-lampes-800.webp": 15310,
+      "salza-lampes-1200.webp": 26630,
+      "salza-lampes-1600.webp": 39712
+    },
+    "media": "c.media({ nom: 'salza-lampes', alt: \"SALZA : deux marionnettistes coiffés de lampes frontales penchés sur un rocher\", cadrage: '40% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "salza-portrait": {
+    "nom": "salza-portrait",
+    "source": "recu/s-z-panoptikum1-5.jpg",
+    "role": "portrait",
+    "alt": "SALZA : un marionnettiste à la lampe frontale au-dessus d'une petite créature",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e0e0839b84f230be",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "58% 34%",
+    "sujet": {
+      "x": 32.6,
+      "y": 0,
+      "l": 51.3,
+      "h": 50.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.79,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.67,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.66,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.5,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1282,
+      "height": 1709,
+      "source": [
+        1282,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "salza-portrait-480.webp",
+      "salza-portrait-800.webp",
+      "salza-portrait-1200.webp"
+    ],
+    "poids": {
+      "salza-portrait-480.webp": 11598,
+      "salza-portrait-800.webp": 24196,
+      "salza-portrait-1200.webp": 44458
+    },
+    "media": "c.media({ nom: 'salza-portrait', alt: \"SALZA : un marionnettiste à la lampe frontale au-dessus d'une petite créature\", cadrage: '58% 34%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "fragile-scene": {
+    "nom": "fragile-scene",
+    "source": "recu/diffusion-j-m-distexhe-3.jpg",
+    "role": "section-fond",
+    "alt": "Mr Fragile : deux marionnettistes, un ballon rouge et un cactus dans une lumière bleue",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "eb9920ada0cb4fde",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 52%"
+    },
+    "cadrage": "55% 47%",
+    "sujet": {
+      "x": 25.8,
+      "y": 0,
+      "l": 58.7,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1817,
+      "height": 1022,
+      "source": [
+        1817,
+        1212
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,41 fois (source de 1817 px après recadrage)"
+    ],
+    "fichiers": [
+      "fragile-scene-640.webp",
+      "fragile-scene-1280.webp",
+      "fragile-scene-1920.webp",
+      "fragile-scene-2560.webp",
+      "fragile-scene-mobile-640.webp",
+      "fragile-scene-mobile-1080.webp"
+    ],
+    "poids": {
+      "fragile-scene-640.webp": 23396,
+      "fragile-scene-1280.webp": 69044,
+      "fragile-scene-1920.webp": 145594,
+      "fragile-scene-2560.webp": 234394,
+      "fragile-scene-mobile-640.webp": 28180,
+      "fragile-scene-mobile-1080.webp": 66992
+    },
+    "media": "c.media({ nom: 'fragile-scene', alt: \"Mr Fragile : deux marionnettistes, un ballon rouge et un cactus dans une lumière bleue\", cadrage: '55% 47%', cadrageMobile: '50% 52%', sizes: '100vw' })"
+  },
+  "fragile-orange": {
+    "nom": "fragile-orange",
+    "source": "recu/diffusion-j-m-distexhe-4.jpg",
+    "role": "galerie",
+    "alt": "Mr Fragile : le ballon dans une structure de bois, sous une lumière orange",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4801afda46f7ea16",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1000,
+      1300
+    ],
+    "mobile": null,
+    "cadrage": "34% 40%",
+    "sujet": {
+      "x": 9.9,
+      "y": 25,
+      "l": 18.2,
+      "h": 17.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.63,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.52,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1616,
+      "height": 1212,
+      "source": [
+        1817,
+        1212
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "fragile-orange-640.webp",
+      "fragile-orange-1000.webp",
+      "fragile-orange-1300.webp"
+    ],
+    "poids": {
+      "fragile-orange-640.webp": 25020,
+      "fragile-orange-1000.webp": 49756,
+      "fragile-orange-1300.webp": 74224
+    },
+    "media": "c.media({ nom: 'fragile-orange', alt: \"Mr Fragile : le ballon dans une structure de bois, sous une lumière orange\", cadrage: '34% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "fragile-ballon": {
+    "nom": "fragile-ballon",
+    "source": "recu/diffusion-j-m-distexhe-2.jpg",
+    "role": "portrait",
+    "alt": "Mr Fragile : le ballon rouge aux grands yeux porté par une marionnettiste",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6bc7ca877eb56c06",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 33%",
+    "sujet": {
+      "x": 21.3,
+      "y": 9.3,
+      "l": 55,
+      "h": 90.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.4,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 107,
+      "width": 1212,
+      "height": 1616,
+      "source": [
+        1212,
+        1817
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1212 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "fragile-ballon-480.webp",
+      "fragile-ballon-800.webp",
+      "fragile-ballon-1200.webp"
+    ],
+    "poids": {
+      "fragile-ballon-480.webp": 16302,
+      "fragile-ballon-800.webp": 35838,
+      "fragile-ballon-1200.webp": 102152
+    },
+    "media": "c.media({ nom: 'fragile-ballon', alt: \"Mr Fragile : le ballon rouge aux grands yeux porté par une marionnettiste\", cadrage: '50% 33%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "fragile-duo": {
+    "nom": "fragile-duo",
+    "source": "recu/diffusion-j-m-distexhe-7.jpg",
+    "role": "portrait",
+    "alt": "Mr Fragile : les deux marionnettistes donnent vie à un chien en ballons rouges",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4a3f398ab2421571",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 34%",
+    "sujet": {
+      "x": 7.5,
+      "y": 0,
+      "l": 89.6,
+      "h": 62.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1212,
+      "height": 1616,
+      "source": [
+        1212,
+        1817
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1212 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "fragile-duo-480.webp",
+      "fragile-duo-800.webp",
+      "fragile-duo-1200.webp"
+    ],
+    "poids": {
+      "fragile-duo-480.webp": 32966,
+      "fragile-duo-800.webp": 65986,
+      "fragile-duo-1200.webp": 114380
+    },
+    "media": "c.media({ nom: 'fragile-duo', alt: \"Mr Fragile : les deux marionnettistes donnent vie à un chien en ballons rouges\", cadrage: '50% 34%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "fragile-epines": {
+    "nom": "fragile-epines",
+    "source": "recu/diffusion-j-m-distexhe.jpg",
+    "role": "galerie",
+    "alt": "Mr Fragile : une marionnettiste seule au milieu d'un décor de piques sous une lumière froide",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b0f78e406ea55112",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1200,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "60% 50%",
+    "sujet": {
+      "x": 59,
+      "y": 39.1,
+      "l": 12,
+      "h": 37.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.69,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.66,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.63,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.59,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 1,
+      "width": 1817,
+      "height": 1211,
+      "source": [
+        1817,
+        1212
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "fragile-epines-800.webp",
+      "fragile-epines-1200.webp",
+      "fragile-epines-1600.webp"
+    ],
+    "poids": {
+      "fragile-epines-800.webp": 21070,
+      "fragile-epines-1200.webp": 38986,
+      "fragile-epines-1600.webp": 62412
+    },
+    "media": "c.media({ nom: 'fragile-epines', alt: \"Mr Fragile : une marionnettiste seule au milieu d'un décor de piques sous une lumière froide\", cadrage: '60% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "fragile-affiche": {
+    "nom": "fragile-affiche",
+    "source": "recu/mr-fragile-mr-broos.jpg",
+    "role": "vignette",
+    "alt": "Affiche illustrée de Mr Fragile : un homme au cactus en pot et au chapeau",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "123070f4df1f0d0f",
+    "ratio": "3:4",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "49% 42%",
+    "sujet": {
+      "x": 5.5,
+      "y": 13.4,
+      "l": 91.2,
+      "h": 81.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.47,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1430,
+      "height": 1907,
+      "source": [
+        1430,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "fragile-affiche-640.webp",
+      "fragile-affiche-800.webp"
+    ],
+    "poids": {
+      "fragile-affiche-640.webp": 79274,
+      "fragile-affiche-800.webp": 144288
+    },
+    "media": "c.media({ nom: 'fragile-affiche', alt: \"Affiche illustrée de Mr Fragile : un homme au cactus en pot et au chapeau\", cadrage: '49% 42%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+  },
+  "blauwkus-bleu": {
+    "nom": "blauwkus-bleu",
+    "source": "recu/seule-scene-alex-geraci.jpg",
+    "role": "section-fond",
+    "alt": "Blauwkus : Alexandra Geraci, tête baissée sous un pull bleu, deux petits yeux au bout des manches",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "a2d867a0a0ebd891",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 26%"
+    },
+    "cadrage": "50% 53%",
+    "sujet": {
+      "x": 2.6,
+      "y": 0,
+      "l": 97,
+      "h": 96.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.65,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.51,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 156,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "blauwkus-bleu-640.webp",
+      "blauwkus-bleu-1280.webp",
+      "blauwkus-bleu-1920.webp",
+      "blauwkus-bleu-2560.webp",
+      "blauwkus-bleu-mobile-640.webp",
+      "blauwkus-bleu-mobile-1080.webp"
+    ],
+    "poids": {
+      "blauwkus-bleu-640.webp": 13830,
+      "blauwkus-bleu-1280.webp": 40614,
+      "blauwkus-bleu-1920.webp": 74128,
+      "blauwkus-bleu-2560.webp": 106448,
+      "blauwkus-bleu-mobile-640.webp": 55152,
+      "blauwkus-bleu-mobile-1080.webp": 130454
+    },
+    "media": "c.media({ nom: 'blauwkus-bleu', alt: \"Blauwkus : Alexandra Geraci, tête baissée sous un pull bleu, deux petits yeux au bout des manches\", cadrage: '50% 53%', cadrageMobile: '50% 26%', sizes: '100vw' })"
+  },
+  "blauwkus-fourrure": {
+    "nom": "blauwkus-fourrure",
+    "source": "recu/seule-scene-alex-geraci-5.png",
+    "role": "portrait",
+    "alt": "Blauwkus : des mains posent une petite boule de fourrure sur le sol noir",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d78f91dfa52e75fd",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 31.7,
+      "y": 11,
+      "l": 35.9,
+      "h": 35.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.81,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.77,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.61,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.56,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "blauwkus-fourrure-480.webp",
+      "blauwkus-fourrure-800.webp",
+      "blauwkus-fourrure-1200.webp"
+    ],
+    "poids": {
+      "blauwkus-fourrure-480.webp": 20924,
+      "blauwkus-fourrure-800.webp": 51314,
+      "blauwkus-fourrure-1200.webp": 103652
+    },
+    "media": "c.media({ nom: 'blauwkus-fourrure', alt: \"Blauwkus : des mains posent une petite boule de fourrure sur le sol noir\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "blauwkus-mains": {
+    "nom": "blauwkus-mains",
+    "source": "recu/seule-scene-alex-geraci-4.png",
+    "role": "galerie",
+    "alt": "Blauwkus : deux mains aux ongles rouges posées à plat sur une table sombre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c07d6928a4841d04",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1200,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 34%",
+    "sujet": {
+      "x": 17.9,
+      "y": 0,
+      "l": 64.6,
+      "h": 72.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.8,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.55,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.52,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "blauwkus-mains-800.webp",
+      "blauwkus-mains-1200.webp",
+      "blauwkus-mains-1600.webp"
+    ],
+    "poids": {
+      "blauwkus-mains-800.webp": 12356,
+      "blauwkus-mains-1200.webp": 24454,
+      "blauwkus-mains-1600.webp": 39970
+    },
+    "media": "c.media({ nom: 'blauwkus-mains', alt: \"Blauwkus : deux mains aux ongles rouges posées à plat sur une table sombre\", cadrage: '50% 34%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "blauwkus-lumiere": {
+    "nom": "blauwkus-lumiere",
+    "source": "recu/seule-scene-alex-geraci-6.png",
+    "role": "portrait",
+    "alt": "Blauwkus : un visage éclairé par en dessous d'une lumière verte",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1d4f398de502c2e3",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "52% 46%",
+    "sujet": {
+      "x": 42.4,
+      "y": 37.9,
+      "l": 20,
+      "h": 19.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.9,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.87,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.79,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "blauwkus-lumiere-480.webp",
+      "blauwkus-lumiere-800.webp",
+      "blauwkus-lumiere-1200.webp"
+    ],
+    "poids": {
+      "blauwkus-lumiere-480.webp": 6838,
+      "blauwkus-lumiere-800.webp": 13672,
+      "blauwkus-lumiere-1200.webp": 24758
+    },
+    "media": "c.media({ nom: 'blauwkus-lumiere', alt: \"Blauwkus : un visage éclairé par en dessous d'une lumière verte\", cadrage: '52% 46%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "blauwkus-table": {
+    "nom": "blauwkus-table",
+    "source": "recu/seule-scene-alex-geraci-3.png",
+    "role": "galerie",
+    "alt": "Blauwkus : une table seule au milieu du plateau, sous les projecteurs",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "563a67af56de7514",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1200,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 53%",
+    "sujet": {
+      "x": 41.2,
+      "y": 42,
+      "l": 16.2,
+      "h": 21.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.79,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.66,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.63,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 167,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "blauwkus-table-800.webp",
+      "blauwkus-table-1200.webp",
+      "blauwkus-table-1600.webp"
+    ],
+    "poids": {
+      "blauwkus-table-800.webp": 14248,
+      "blauwkus-table-1200.webp": 25926,
+      "blauwkus-table-1600.webp": 44460
+    },
+    "media": "c.media({ nom: 'blauwkus-table', alt: \"Blauwkus : une table seule au milieu du plateau, sous les projecteurs\", cadrage: '50% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "gdogd-gonflables": {
+    "nom": "gdogd-gonflables",
+    "source": "recu/g-o-g.jpg",
+    "role": "section-fond",
+    "alt": "GDOGD : un chat gonflable géant, un chien gonflable et une petite marionnette, en noir et blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "429cddf081087d01",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 45%"
+    },
+    "cadrage": "50% 47%",
+    "sujet": {
+      "x": 44.9,
+      "y": 0,
+      "l": 14.3,
+      "h": 33.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.35,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "gdogd-gonflables-640.webp",
+      "gdogd-gonflables-1280.webp",
+      "gdogd-gonflables-1920.webp",
+      "gdogd-gonflables-2560.webp",
+      "gdogd-gonflables-mobile-640.webp",
+      "gdogd-gonflables-mobile-1080.webp"
+    ],
+    "poids": {
+      "gdogd-gonflables-640.webp": 22750,
+      "gdogd-gonflables-1280.webp": 68518,
+      "gdogd-gonflables-1920.webp": 117272,
+      "gdogd-gonflables-2560.webp": 154134,
+      "gdogd-gonflables-mobile-640.webp": 29612,
+      "gdogd-gonflables-mobile-1080.webp": 55122
+    },
+    "media": "c.media({ nom: 'gdogd-gonflables', alt: \"GDOGD : un chat gonflable géant, un chien gonflable et une petite marionnette, en noir et blanc\", cadrage: '50% 47%', cadrageMobile: '50% 45%', sizes: '100vw' })"
+  },
+  "gdogd-chien": {
+    "nom": "gdogd-chien",
+    "source": "recu/g-o-g-2.jpg",
+    "role": "portrait",
+    "alt": "GDOGD : le comédien assis derrière un chien gonflable, une marionnette sur les épaules",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "eeb433d998b01b7e",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "46% 45%",
+    "sujet": {
+      "x": 20.1,
+      "y": 23,
+      "l": 52.4,
+      "h": 51.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.89,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gdogd-chien-480.webp",
+      "gdogd-chien-800.webp",
+      "gdogd-chien-1200.webp"
+    ],
+    "poids": {
+      "gdogd-chien-480.webp": 15148,
+      "gdogd-chien-800.webp": 30232,
+      "gdogd-chien-1200.webp": 48834
+    },
+    "media": "c.media({ nom: 'gdogd-chien', alt: \"GDOGD : le comédien assis derrière un chien gonflable, une marionnette sur les épaules\", cadrage: '46% 45%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "gdogd-duo": {
+    "nom": "gdogd-duo",
+    "source": "recu/g-o-g-5.jpg",
+    "role": "galerie",
+    "alt": "GDOGD : une marionnette en costume et le comédien, côte à côte derrière une table rouge",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "859b1c7c6a38cf69",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1200,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "61% 34%",
+    "sujet": {
+      "x": 41.9,
+      "y": 2.6,
+      "l": 37.7,
+      "h": 97.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.74,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 23,
+      "width": 1545,
+      "height": 1030,
+      "source": [
+        1545,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gdogd-duo-800.webp",
+      "gdogd-duo-1200.webp",
+      "gdogd-duo-1600.webp"
+    ],
+    "poids": {
+      "gdogd-duo-800.webp": 27646,
+      "gdogd-duo-1200.webp": 45694,
+      "gdogd-duo-1600.webp": 64324
+    },
+    "media": "c.media({ nom: 'gdogd-duo', alt: \"GDOGD : une marionnette en costume et le comédien, côte à côte derrière une table rouge\", cadrage: '61% 34%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "gdogd-rue": {
+    "nom": "gdogd-rue",
+    "source": "recu/g-o-g-3.jpg",
+    "role": "galerie",
+    "alt": "GDOGD : le comédien et sa marionnette sous une tente bleue, en plein air",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "91aaacec7a12beff",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1200,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "56% 40%",
+    "sujet": {
+      "x": 36.2,
+      "y": 6.8,
+      "l": 40.5,
+      "h": 93
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 84,
+      "top": 0,
+      "width": 1916,
+      "height": 1277,
+      "source": [
+        2000,
+        1277
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gdogd-rue-800.webp",
+      "gdogd-rue-1200.webp",
+      "gdogd-rue-1600.webp"
+    ],
+    "poids": {
+      "gdogd-rue-800.webp": 68294,
+      "gdogd-rue-1200.webp": 125804,
+      "gdogd-rue-1600.webp": 200906
+    },
+    "media": "c.media({ nom: 'gdogd-rue', alt: \"GDOGD : le comédien et sa marionnette sous une tente bleue, en plein air\", cadrage: '56% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "king-visage": {
+    "nom": "king-visage",
+    "source": "recu/18-29-novembre-2014-3.jpg",
+    "role": "section-fond",
+    "alt": "The King : une tête de marionnette au crâne chauve, à côté du visage du comédien",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "d6cd1c3ff5133fb6",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 21%"
+    },
+    "cadrage": "70% 50%",
+    "sujet": {
+      "x": 54.5,
+      "y": 0,
+      "l": 45.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.63,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 37,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "king-visage-640.webp",
+      "king-visage-1280.webp",
+      "king-visage-1920.webp",
+      "king-visage-2560.webp",
+      "king-visage-mobile-640.webp",
+      "king-visage-mobile-1080.webp"
+    ],
+    "poids": {
+      "king-visage-640.webp": 14108,
+      "king-visage-1280.webp": 36370,
+      "king-visage-1920.webp": 66194,
+      "king-visage-2560.webp": 90824,
+      "king-visage-mobile-640.webp": 16342,
+      "king-visage-mobile-1080.webp": 35838
+    },
+    "media": "c.media({ nom: 'king-visage', alt: \"The King : une tête de marionnette au crâne chauve, à côté du visage du comédien\", cadrage: '70% 50%', cadrageMobile: '50% 21%', sizes: '100vw' })"
+  },
+  "king-tete": {
+    "nom": "king-tete",
+    "source": "recu/18-29-novembre-2014.jpg",
+    "role": "portrait",
+    "alt": "The King : tête de marionnette aux yeux bleus écarquillés",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "ed63430763f389ac",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 43%",
+    "sujet": {
+      "x": 7.3,
+      "y": 5.4,
+      "l": 86.2,
+      "h": 84.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 51,
+      "width": 1222,
+      "height": 1629,
+      "source": [
+        1222,
+        1680
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1222 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "king-tete-480.webp",
+      "king-tete-800.webp",
+      "king-tete-1200.webp"
+    ],
+    "poids": {
+      "king-tete-480.webp": 18122,
+      "king-tete-800.webp": 34992,
+      "king-tete-1200.webp": 59818
+    },
+    "media": "c.media({ nom: 'king-tete', alt: \"The King : tête de marionnette aux yeux bleus écarquillés\", cadrage: '50% 43%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "king-couronne": {
+    "nom": "king-couronne",
+    "source": "recu/18-29-novembre-2014-7.jpg",
+    "role": "portrait",
+    "alt": "The King : une couronne dorée posée sur un velours rouge",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6e0e66e3dbd6b7f0",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 60%",
+    "sujet": {
+      "x": 28.5,
+      "y": 36.9,
+      "l": 43.9,
+      "h": 51.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.85,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.74,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.61,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.53,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 209,
+      "width": 1343,
+      "height": 1791,
+      "source": [
+        1343,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "king-couronne-480.webp",
+      "king-couronne-800.webp",
+      "king-couronne-1200.webp"
+    ],
+    "poids": {
+      "king-couronne-480.webp": 18140,
+      "king-couronne-800.webp": 41054,
+      "king-couronne-1200.webp": 74922
+    },
+    "media": "c.media({ nom: 'king-couronne', alt: \"The King : une couronne dorée posée sur un velours rouge\", cadrage: '50% 60%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "king-barbe": {
+    "nom": "king-barbe",
+    "source": "recu/18-29-novembre-2014-2.jpg",
+    "role": "galerie",
+    "alt": "The King : le comédien penché sur une marionnette à longue barbe",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "fbeb65afb793ea05",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1200,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "43% 40%",
+    "sujet": {
+      "x": 42,
+      "y": 4.6,
+      "l": 27.3,
+      "h": 86.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.4,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "king-barbe-800.webp",
+      "king-barbe-1200.webp",
+      "king-barbe-1600.webp"
+    ],
+    "poids": {
+      "king-barbe-800.webp": 33162,
+      "king-barbe-1200.webp": 57550,
+      "king-barbe-1600.webp": 87030
+    },
+    "media": "c.media({ nom: 'king-barbe', alt: \"The King : le comédien penché sur une marionnette à longue barbe\", cadrage: '43% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "king-rouge": {
+    "nom": "king-rouge",
+    "source": "recu/18-29-novembre-2014-4.jpg",
+    "role": "galerie",
+    "alt": "The King : le comédien entre deux têtes de marionnettes, dans une lumière rouge",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "583fcefac26a61dd",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1200,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "56% 30%",
+    "sujet": {
+      "x": 33.9,
+      "y": 0,
+      "l": 44.2,
+      "h": 70.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "king-rouge-800.webp",
+      "king-rouge-1200.webp",
+      "king-rouge-1600.webp"
+    ],
+    "poids": {
+      "king-rouge-800.webp": 48430,
+      "king-rouge-1200.webp": 82338,
+      "king-rouge-1600.webp": 116616
+    },
+    "media": "c.media({ nom: 'king-rouge', alt: \"The King : le comédien entre deux têtes de marionnettes, dans une lumière rouge\", cadrage: '56% 30%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "troupe-canape": {
+    "nom": "troupe-canape",
+    "source": "recu/18-29-novembre-2014-6.jpg",
+    "role": "galerie",
+    "alt": "Les comédiens et leurs marionnettes assis ensemble sur un canapé, en noir et blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "83959589d5c07318",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1200,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "60% 44%",
+    "sujet": {
+      "x": 62.9,
+      "y": 21.4,
+      "l": 36.5,
+      "h": 78.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 166,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "troupe-canape-800.webp",
+      "troupe-canape-1200.webp",
+      "troupe-canape-1600.webp"
+    ],
+    "poids": {
+      "troupe-canape-800.webp": 62632,
+      "troupe-canape-1200.webp": 125142,
+      "troupe-canape-1600.webp": 195776
+    },
+    "media": "c.media({ nom: 'troupe-canape', alt: \"Les comédiens et leurs marionnettes assis ensemble sur un canapé, en noir et blanc\", cadrage: '60% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "king-roi": {
+    "nom": "king-roi",
+    "source": "recu/king.jpg",
+    "role": "portrait",
+    "alt": "The King : la marionnette du roi, visage dans l'ombre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4fbf0a07851df4ad",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "48% 25%",
+    "sujet": {
+      "x": 32.4,
+      "y": 11.5,
+      "l": 30.9,
+      "h": 24.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.97,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.91,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.68,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.53,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1343,
+      "height": 1791,
+      "source": [
+        1343,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "king-roi-480.webp",
+      "king-roi-800.webp",
+      "king-roi-1200.webp"
+    ],
+    "poids": {
+      "king-roi-480.webp": 8652,
+      "king-roi-800.webp": 17642,
+      "king-roi-1200.webp": 32490
+    },
+    "media": "c.media({ nom: 'king-roi', alt: \"The King : la marionnette du roi, visage dans l'ombre\", cadrage: '48% 25%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "munchausen-trio": {
+    "nom": "munchausen-trio",
+    "source": "recu/comedie-musicale-marionnettique-6.jpg",
+    "role": "section-fond",
+    "alt": "Ainsi parla Münchausen : le baron tend une tête de marionnette, une comédienne surgit devant lui",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "febf3dd482297f05",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 35%"
+    },
+    "cadrage": "45% 40%",
+    "sujet": {
+      "x": 26.2,
+      "y": 6.5,
+      "l": 41.8,
+      "h": 93.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.68,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.38,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 20,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1330
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "munchausen-trio-640.webp",
+      "munchausen-trio-1280.webp",
+      "munchausen-trio-1920.webp",
+      "munchausen-trio-2560.webp",
+      "munchausen-trio-mobile-640.webp",
+      "munchausen-trio-mobile-1080.webp"
+    ],
+    "poids": {
+      "munchausen-trio-640.webp": 10988,
+      "munchausen-trio-1280.webp": 29368,
+      "munchausen-trio-1920.webp": 52644,
+      "munchausen-trio-2560.webp": 76346,
+      "munchausen-trio-mobile-640.webp": 62032,
+      "munchausen-trio-mobile-1080.webp": 112072
+    },
+    "media": "c.media({ nom: 'munchausen-trio', alt: \"Ainsi parla Münchausen : le baron tend une tête de marionnette, une comédienne surgit devant lui\", cadrage: '45% 40%', cadrageMobile: '50% 35%', sizes: '100vw' })"
+  },
+  "munchausen-baron": {
+    "nom": "munchausen-baron",
+    "source": "recu/comedie-musicale-marionnettique.jpg",
+    "role": "portrait",
+    "alt": "Ainsi parla Münchausen : le baron au chapeau à plumes brandit une tête de marionnette",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d6964a615b9382ad",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 18.4,
+      "y": 19.5,
+      "l": 70.5,
+      "h": 80.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.73,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.68,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.51,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.47,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 368,
+      "top": 0,
+      "width": 1064,
+      "height": 1330,
+      "source": [
+        2000,
+        1330
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,13 fois (source de 1064 px après recadrage)"
+    ],
+    "fichiers": [
+      "munchausen-baron-480.webp",
+      "munchausen-baron-800.webp",
+      "munchausen-baron-1200.webp"
+    ],
+    "poids": {
+      "munchausen-baron-480.webp": 24824,
+      "munchausen-baron-800.webp": 51988,
+      "munchausen-baron-1200.webp": 84754
+    },
+    "media": "c.media({ nom: 'munchausen-baron', alt: \"Ainsi parla Münchausen : le baron au chapeau à plumes brandit une tête de marionnette\", cadrage: '50% 40%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "munchausen-cabaret": {
+    "nom": "munchausen-cabaret",
+    "source": "recu/comedie-musicale-marionnettique-3.jpg",
+    "role": "galerie",
+    "alt": "Ainsi parla Münchausen : les trois comédiens, bras levés, sur la scène du cabaret",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7e9d15c105cdd888",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1200,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 35%",
+    "sujet": {
+      "x": 25,
+      "y": 17.6,
+      "l": 50.5,
+      "h": 34.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.74,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.68,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.52,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 3,
+      "top": 0,
+      "width": 1995,
+      "height": 1330,
+      "source": [
+        2000,
+        1330
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "munchausen-cabaret-800.webp",
+      "munchausen-cabaret-1200.webp",
+      "munchausen-cabaret-1600.webp"
+    ],
+    "poids": {
+      "munchausen-cabaret-800.webp": 19338,
+      "munchausen-cabaret-1200.webp": 35080,
+      "munchausen-cabaret-1600.webp": 58386
+    },
+    "media": "c.media({ nom: 'munchausen-cabaret', alt: \"Ainsi parla Münchausen : les trois comédiens, bras levés, sur la scène du cabaret\", cadrage: '50% 35%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "munchausen-bulles": {
+    "nom": "munchausen-bulles",
+    "source": "recu/comedie-musicale-marionnettique-4.jpg",
+    "role": "galerie",
+    "alt": "Ainsi parla Münchausen : un comédien assis devant un grand miroir rond, entouré de bulles",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "078e5cd56596077a",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1200,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "51% 65%",
+    "sujet": {
+      "x": 25.2,
+      "y": 55.3,
+      "l": 33.1,
+      "h": 44.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.9,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.79,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.76,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 5,
+      "top": 0,
+      "width": 1995,
+      "height": 1330,
+      "source": [
+        2000,
+        1330
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "munchausen-bulles-800.webp",
+      "munchausen-bulles-1200.webp",
+      "munchausen-bulles-1600.webp"
+    ],
+    "poids": {
+      "munchausen-bulles-800.webp": 22156,
+      "munchausen-bulles-1200.webp": 42500,
+      "munchausen-bulles-1600.webp": 66264
+    },
+    "media": "c.media({ nom: 'munchausen-bulles', alt: \"Ainsi parla Münchausen : un comédien assis devant un grand miroir rond, entouré de bulles\", cadrage: '51% 65%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "hamlet-video": {
+    "nom": "hamlet-video",
+    "source": "recu/maxresdefault.jpg",
+    "role": "vignette",
+    "alt": "Hamlet Froid : image de la vidéo, deux marionnettes sur scène",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "bd3efce42e8ee629",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "48% 40%",
+    "sujet": {
+      "x": 0.1,
+      "y": 0.1,
+      "l": 63.6,
+      "h": 95.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 768,
+      "height": 576,
+      "source": [
+        1024,
+        576
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1024 px de large",
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "hamlet-video-640.webp",
+      "hamlet-video-800.webp"
+    ],
+    "poids": {
+      "hamlet-video-640.webp": 15412,
+      "hamlet-video-800.webp": 19980
+    },
+    "media": "c.media({ nom: 'hamlet-video', alt: \"Hamlet Froid : image de la vidéo, deux marionnettes sur scène\", cadrage: '48% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "nuit-mains": {
+    "nom": "nuit-mains",
+    "source": "recu/nuit-sans-sommeil.jpg",
+    "role": "vignette",
+    "alt": "Une nuit sans sommeil : deux mains projetées en ombre dans un disque de lumière",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "44c236b061e11be0",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 16.9,
+      "y": 6.1,
+      "l": 69.3,
+      "h": 89
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 35,
+      "top": 0,
+      "width": 561,
+      "height": 421,
+      "source": [
+        619,
+        421
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "619 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 561 px après recadrage)"
+    ],
+    "fichiers": [
+      "nuit-mains-640.webp",
+      "nuit-mains-800.webp"
+    ],
+    "poids": {
+      "nuit-mains-640.webp": 8914,
+      "nuit-mains-800.webp": 11304
+    },
+    "media": "c.media({ nom: 'nuit-mains', alt: \"Une nuit sans sommeil : deux mains projetées en ombre dans un disque de lumière\", cadrage: '50% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "compagnie-flipper": {
+    "nom": "compagnie-flipper",
+    "source": "recu/panoptikum-puppets-theatre-diffusion.jpg",
+    "role": "section-fond",
+    "alt": "L'équipe en tournage devant un flipper, avec une marionnette barbue, en noir et blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6037bdc8d71122ac",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 42%"
+    },
+    "cadrage": "63% 50%",
+    "sujet": {
+      "x": 25.8,
+      "y": 16.5,
+      "l": 74.2,
+      "h": 83.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 68,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "compagnie-flipper-640.webp",
+      "compagnie-flipper-1280.webp",
+      "compagnie-flipper-1920.webp",
+      "compagnie-flipper-2560.webp",
+      "compagnie-flipper-mobile-640.webp",
+      "compagnie-flipper-mobile-1080.webp"
+    ],
+    "poids": {
+      "compagnie-flipper-640.webp": 46552,
+      "compagnie-flipper-1280.webp": 137594,
+      "compagnie-flipper-1920.webp": 245880,
+      "compagnie-flipper-2560.webp": 264788,
+      "compagnie-flipper-mobile-640.webp": 73782,
+      "compagnie-flipper-mobile-1080.webp": 140972
+    },
+    "media": "c.media({ nom: 'compagnie-flipper', alt: \"L'équipe en tournage devant un flipper, avec une marionnette barbue, en noir et blanc\", cadrage: '63% 50%', cadrageMobile: '50% 42%', sizes: '100vw' })"
+  },
+  "tete-jaune": {
+    "nom": "tete-jaune",
+    "source": "recu/propos-panoptikum-puppets-theatre.jpg",
+    "role": "galerie",
+    "alt": "Une tête de marionnette jaune aux yeux fatigués, posée au sol contre un mur de briques",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "36dcdc51ea6dac9c",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "50% 43%",
+    "sujet": {
+      "x": 13,
+      "y": 24.8,
+      "l": 81.6,
+      "h": 42.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.63,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 807,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "tete-jaune-640.webp",
+      "tete-jaune-900.webp"
+    ],
+    "poids": {
+      "tete-jaune-640.webp": 33930,
+      "tete-jaune-900.webp": 56036
+    },
+    "media": "c.media({ nom: 'tete-jaune', alt: \"Une tête de marionnette jaune aux yeux fatigués, posée au sol contre un mur de briques\", cadrage: '50% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "collab-ombres": {
+    "nom": "collab-ombres",
+    "source": "recu/collaborations-2.jpg",
+    "role": "galerie",
+    "alt": "Deux marionnettistes dans l'ombre au-dessus de deux petites marionnettes aux cheveux blancs",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "547d0625a060d355",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1000,
+      1300
+    ],
+    "mobile": null,
+    "cadrage": "30% 60%",
+    "sujet": {
+      "x": 0,
+      "y": 0.2,
+      "l": 40.6,
+      "h": 99.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.78,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.67,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "collab-ombres-640.webp",
+      "collab-ombres-1000.webp",
+      "collab-ombres-1300.webp"
+    ],
+    "poids": {
+      "collab-ombres-640.webp": 14158,
+      "collab-ombres-1000.webp": 28918,
+      "collab-ombres-1300.webp": 42510
+    },
+    "media": "c.media({ nom: 'collab-ombres', alt: \"Deux marionnettistes dans l'ombre au-dessus de deux petites marionnettes aux cheveux blancs\", cadrage: '30% 60%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "collab-grand-mere": {
+    "nom": "collab-grand-mere",
+    "source": "recu/grand-mere-est-aventuriere.jpg",
+    "role": "galerie",
+    "alt": "Ma grand-mère est une aventurière : des marionnettes au-dessus d'un manipulateur, en noir et blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ba60d031689c1209",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1000,
+      1300
+    ],
+    "mobile": null,
+    "cadrage": "41% 47%",
+    "sujet": {
+      "x": 0.7,
+      "y": 39.3,
+      "l": 80.8,
+      "h": 60.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 72,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        1329
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "collab-grand-mere-640.webp",
+      "collab-grand-mere-1000.webp",
+      "collab-grand-mere-1300.webp"
+    ],
+    "poids": {
+      "collab-grand-mere-640.webp": 15720,
+      "collab-grand-mere-1000.webp": 28558,
+      "collab-grand-mere-1300.webp": 40580
+    },
+    "media": "c.media({ nom: 'collab-grand-mere', alt: \"Ma grand-mère est une aventurière : des marionnettes au-dessus d'un manipulateur, en noir et blanc\", cadrage: '41% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 10' })"
+  },
+  "collab-radio": {
+    "nom": "collab-radio",
+    "source": "recu/collaborations.jpg",
+    "role": "galerie",
+    "alt": "Une interprète assise à une table blanche dans un faisceau de lumière, en noir et blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "29d77f412b529717",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1200,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "44% 42%",
+    "sujet": {
+      "x": 33.2,
+      "y": 19.2,
+      "l": 21.4,
+      "h": 80.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.8,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.67,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 49,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "collab-radio-800.webp",
+      "collab-radio-1200.webp",
+      "collab-radio-1600.webp"
+    ],
+    "poids": {
+      "collab-radio-800.webp": 13482,
+      "collab-radio-1200.webp": 25208,
+      "collab-radio-1600.webp": 40326
+    },
+    "media": "c.media({ nom: 'collab-radio', alt: \"Une interprète assise à une table blanche dans un faisceau de lumière, en noir et blanc\", cadrage: '44% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "stage-geste": {
+    "nom": "stage-geste",
+    "source": "recu/stages-formations-6.jpg",
+    "role": "section-fond",
+    "alt": "Stage : deux élèves apprennent à faire vivre une marionnette assise au sol, en noir et blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "767b73d52b9069d6",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 40%"
+    },
+    "cadrage": "54% 47%",
+    "sujet": {
+      "x": 21.6,
+      "y": 0.8,
+      "l": 73,
+      "h": 99.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "stage-geste-640.webp",
+      "stage-geste-1280.webp",
+      "stage-geste-1920.webp",
+      "stage-geste-2560.webp",
+      "stage-geste-mobile-640.webp",
+      "stage-geste-mobile-1080.webp"
+    ],
+    "poids": {
+      "stage-geste-640.webp": 15170,
+      "stage-geste-1280.webp": 43848,
+      "stage-geste-1920.webp": 81696,
+      "stage-geste-2560.webp": 110138,
+      "stage-geste-mobile-640.webp": 55608,
+      "stage-geste-mobile-1080.webp": 99498
+    },
+    "media": "c.media({ nom: 'stage-geste', alt: \"Stage : deux élèves apprennent à faire vivre une marionnette assise au sol, en noir et blanc\", cadrage: '54% 47%', cadrageMobile: '50% 40%', sizes: '100vw' })"
+  },
+  "stage-trio": {
+    "nom": "stage-trio",
+    "source": "recu/stages-formations-11.jpg",
+    "role": "galerie",
+    "alt": "Stage : trois participants manipulent ensemble une marionnette en veste",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "fcf4cfe5522128fc",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1000,
+      1300
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 11.2,
+      "y": 21.4,
+      "l": 38.6,
+      "h": 78.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.74,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.34,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "stage-trio-640.webp",
+      "stage-trio-1000.webp",
+      "stage-trio-1300.webp"
+    ],
+    "poids": {
+      "stage-trio-640.webp": 22418,
+      "stage-trio-1000.webp": 43956,
+      "stage-trio-1300.webp": 67284
+    },
+    "media": "c.media({ nom: 'stage-trio', alt: \"Stage : trois participants manipulent ensemble une marionnette en veste\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 10' })"
+  },
+  "stage-sol": {
+    "nom": "stage-sol",
+    "source": "recu/stages-formations-10.jpg",
+    "role": "galerie",
+    "alt": "Stage : deux participants accroupis animent une marionnette contre un mur gris",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "14dad1539c1d5767",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 9.1,
+      "y": 35.7,
+      "l": 80.7,
+      "h": 57.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.91,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.84,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.47,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 690,
+      "top": 0,
+      "width": 900,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "stage-sol-640.webp",
+      "stage-sol-900.webp"
+    ],
+    "poids": {
+      "stage-sol-640.webp": 27778,
+      "stage-sol-900.webp": 49084
+    },
+    "media": "c.media({ nom: 'stage-sol', alt: \"Stage : deux participants accroupis animent une marionnette contre un mur gris\", cadrage: '50% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "stage-salle": {
+    "nom": "stage-salle",
+    "source": "recu/stages-formations-2.jpg",
+    "role": "galerie",
+    "alt": "Stage : un participant et une marionnette assise, une comédienne observe",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "8cb41f4c4da92150",
+    "ratio": "3:4",
+    "largeurs": [
+      640,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "50% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 22.3,
+      "l": 100,
+      "h": 70.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.7,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 540,
+      "top": 0,
+      "width": 1000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "stage-salle-640.webp",
+      "stage-salle-900.webp"
+    ],
+    "poids": {
+      "stage-salle-640.webp": 37550,
+      "stage-salle-900.webp": 72298
+    },
+    "media": "c.media({ nom: 'stage-salle', alt: \"Stage : un participant et une marionnette assise, une comédienne observe\", cadrage: '50% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "stage-tete": {
+    "nom": "stage-tete",
+    "source": "recu/stages-formations-5.jpg",
+    "role": "vignette",
+    "alt": "Stage : une tête de marionnette ridée tenue dans l'ombre",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5b103c13cbc0dffa",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "65% 40%",
+    "sujet": {
+      "x": 37.9,
+      "y": 4.4,
+      "l": 53.7,
+      "h": 76.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.92,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.71,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.63,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.38,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 223,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "stage-tete-640.webp",
+      "stage-tete-800.webp"
+    ],
+    "poids": {
+      "stage-tete-640.webp": 7788,
+      "stage-tete-800.webp": 11282
+    },
+    "media": "c.media({ nom: 'stage-tete', alt: \"Stage : une tête de marionnette ridée tenue dans l'ombre\", cadrage: '65% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "dessin-cri": {
+    "nom": "dessin-cri",
+    "source": "recu/contact.jpg",
+    "role": "vignette",
+    "alt": "Dessin : un personnage aux bras levés, la bouche rouge grande ouverte",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8c7b5d9c7cd51ca2",
+    "ratio": "5:4",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 43.3,
+      "y": 5.5,
+      "l": 52.5,
+      "h": 69
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 6,
+      "top": 0,
+      "width": 1989,
+      "height": 1591,
+      "source": [
+        2000,
+        1591
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "dessin-cri-640.webp",
+      "dessin-cri-800.webp"
+    ],
+    "poids": {
+      "dessin-cri-640.webp": 11972,
+      "dessin-cri-800.webp": 16714
+    },
+    "media": "c.media({ nom: 'dessin-cri', alt: \"Dessin : un personnage aux bras levés, la bouche rouge grande ouverte\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '5 / 4' })"
+  },
+  "grok/hamlet-givre": {
+    "nom": "grok/hamlet-givre",
+    "source": "recu/grok/hamlet-givre.jpg",
+    "role": "ouverture",
+    "alt": "Givre sur une vitre sombre, illustration de l'ouverture de Hamlet Froid",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "b1c0fd1f48b365c8",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 45%"
+    },
+    "cadrage": "68% 45%",
+    "sujet": {
+      "x": 50,
+      "y": 22.7,
+      "l": 34.4,
+      "h": 54.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.95,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.59,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/hamlet-givre-640.webp",
+      "grok/hamlet-givre-1280.webp",
+      "grok/hamlet-givre-1920.webp",
+      "grok/hamlet-givre-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/hamlet-givre-640.webp": 32942,
+      "grok/hamlet-givre-1280.webp": 103656,
+      "grok/hamlet-givre-1920.webp": 167776,
+      "grok/hamlet-givre-mobile-640.webp": 99530
+    },
+    "media": "c.media({ nom: 'grok/hamlet-givre', alt: \"Givre sur une vitre sombre, illustration de l'ouverture de Hamlet Froid\", cadrage: '68% 45%', cadrageMobile: '50% 45%', sizes: '100vw', priorite: true })"
+  },
+  "grok/nuit-lumiere": {
+    "nom": "grok/nuit-lumiere",
+    "source": "recu/grok/nuit-lumiere.jpg",
+    "role": "ouverture",
+    "alt": "Formes de lumière colorée flottant sur un mur noir, illustration de l'ouverture d'Une nuit sans sommeil",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "5294979c274fa267",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 43%"
+    },
+    "cadrage": "69% 43%",
+    "sujet": {
+      "x": 56.3,
+      "y": 0,
+      "l": 25,
+      "h": 63.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.95,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.84,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.69,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.47,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/nuit-lumiere-640.webp",
+      "grok/nuit-lumiere-1280.webp",
+      "grok/nuit-lumiere-1920.webp",
+      "grok/nuit-lumiere-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/nuit-lumiere-640.webp": 8954,
+      "grok/nuit-lumiere-1280.webp": 27790,
+      "grok/nuit-lumiere-1920.webp": 49432,
+      "grok/nuit-lumiere-mobile-640.webp": 24512
+    },
+    "media": "c.media({ nom: 'grok/nuit-lumiere', alt: \"Formes de lumière colorée flottant sur un mur noir, illustration de l'ouverture d'Une nuit sans sommeil\", cadrage: '69% 43%', cadrageMobile: '50% 43%', sizes: '100vw', priorite: true })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "404",
+    "alt": "Une croix de marionnette vide, suspendue au-dessus d'une scène déserte",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "e2b073f28919fb42",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 62%"
+    },
+    "cadrage": "60% 62%",
+    "sujet": {
+      "x": 43.8,
+      "y": 0,
+      "l": 31.3,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.97,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.7,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.62,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.6,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1920.webp",
+      "grok/page-404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 7746,
+      "grok/page-404-1280.webp": 29976,
+      "grok/page-404-1920.webp": 54020,
+      "grok/page-404-mobile-640.webp": 32426
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Une croix de marionnette vide, suspendue au-dessus d'une scène déserte\", cadrage: '60% 62%', cadrageMobile: '50% 62%', sizes: '100vw' })"
+  },
+  "grok/rideau-velours": {
+    "nom": "grok/rideau-velours",
+    "source": "recu/grok/rideau-velours.jpg",
+    "role": "section-fond",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "36705129366db3dd",
+    "ratio": "2:3",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "30% 68%"
+    },
+    "cadrage": "25% 68%",
+    "sujet": {
+      "x": 0,
+      "y": 46.9,
+      "l": 45.5,
+      "h": 50
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.96,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.93,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.44,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1152,
+      "height": 1728,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1920, 2560",
+      "1152 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1152 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/rideau-velours-640.webp",
+      "grok/rideau-velours-1280.webp",
+      "grok/rideau-velours-mobile-640.webp",
+      "grok/rideau-velours-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/rideau-velours-640.webp": 28884,
+      "grok/rideau-velours-1280.webp": 89880,
+      "grok/rideau-velours-mobile-640.webp": 39982,
+      "grok/rideau-velours-mobile-1080.webp": 87676
+    },
+    "media": "c.media({ nom: 'grok/rideau-velours', alt: \"\", cadrage: '25% 68%', cadrageMobile: '30% 68%', sizes: '100vw' })"
+  }
+}

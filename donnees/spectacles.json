@@ -1,0 +1,724 @@
+[
+ {
+  "cle": "salza",
+  "titre": "SALZA",
+  "genre": "Théâtre d'animation sonore, drôle et cruel",
+  "public": "tout",
+  "publicTexte": "Tout public, dès 8 ans",
+  "duree": "40 min",
+  "accroche": "Des souffles, des roches et des créatures au bord de leur perte.",
+  "resume": [
+   "SALZA plonge le public dans une atmosphère de cinéma étrange, faite de souffles, de bruitages, de roches et de créatures au bord de leur perte.",
+   "Forme hybride et autonome, le spectacle parle de survie, de territoire et d'innocence. Il est né de recherches sur la manipulation de cailloux et de marionnettes, menées par un animateur de cinéma, un marionnettiste et un plasticien : une rêverie inquiétante, drôle et universelle."
+  ],
+  "ouverture": "salza-creature",
+  "carte": "salza-portrait",
+  "galerie": [
+   "salza-fils",
+   "accueil-salza",
+   "salza-lampes"
+  ],
+  "equipe": [
+   {
+    "role": "Conception et interprétation",
+    "noms": "Jean-Michel Distexhe, Niels Gryspeirt (ou Maï Ogawa), Carl Roosens"
+   },
+   {
+    "role": "Regard extérieur",
+    "noms": "Dolorès Delahaut"
+   },
+   {
+    "role": "Marionnettes",
+    "noms": "Niels Gryspeirt, Annaelle Impe"
+   },
+   {
+    "role": "Son et lumière",
+    "noms": "Robin Marsily"
+   },
+   {
+    "role": "Teaser",
+    "noms": "Marco Zagaglia"
+   },
+   {
+    "role": "Photos",
+    "noms": "Isabelle De Beir"
+   }
+  ],
+  "production": "Panoptikum Puppets & Theatre",
+  "soutiens": "CC Bruegel, CC Jacques Franck, De Maan (Malines)",
+  "artEtVie": "Spectacle au catalogue Art et Vie de la Fédération Wallonie-Bruxelles (saison 2023-2024).",
+  "documents": [
+   "Fiche technique",
+   "Affiche",
+   "Dossier du spectacle"
+  ],
+  "video": "CupHCVU2Dqk",
+  "presse": [],
+  "dates": [
+   {
+    "debut": "2021-11-16",
+    "texte": "16 au 21 novembre 2021",
+    "lieu": "CC Bruegel",
+    "ville": "Bruxelles"
+   },
+   {
+    "debut": "2022-06-30",
+    "texte": "30 juin 2022",
+    "lieu": "De Maan",
+    "ville": "Malines"
+   },
+   {
+    "debut": "2022-07-01",
+    "texte": "1er juillet 2022",
+    "lieu": "Festival Théâtre à Ittre",
+    "ville": "Ittre"
+   },
+   {
+    "debut": "2023-06-08",
+    "texte": "8 juin 2023",
+    "lieu": "asbl Defo",
+    "ville": "Liège"
+   },
+   {
+    "debut": "2023-06-17",
+    "texte": "17 juin 2023",
+    "lieu": "La Roseraie",
+    "ville": "Bruxelles"
+   },
+   {
+    "debut": "2023-06-24",
+    "texte": "24 et 25 juin 2023",
+    "lieu": "PLOEF (Jette)",
+    "ville": "Bruxelles"
+   },
+   {
+    "debut": "2023-09-18",
+    "texte": "18 septembre 2023",
+    "lieu": "Off du Festival mondial des théâtres de marionnettes",
+    "ville": "Charleville-Mézières"
+   },
+   {
+    "debut": "2023-09-19",
+    "texte": "19 au 23 septembre 2023",
+    "lieu": "Festival mondial des théâtres de marionnettes",
+    "ville": "Charleville-Mézières"
+   },
+   {
+    "debut": "2023-12-16",
+    "texte": "16 décembre 2023",
+    "lieu": "CC Jacques Franck (Print Print Market)",
+    "ville": "Bruxelles"
+   },
+   {
+    "debut": "2024-03-15",
+    "texte": "15 mars 2024",
+    "lieu": "Le Ventre de la Baleine",
+    "ville": "Liège"
+   },
+   {
+    "debut": "2024-04-07",
+    "texte": "7 avril 2024",
+    "lieu": "Festival BienVenus sur Mars",
+    "ville": "Le Mans"
+   }
+  ]
+ },
+ {
+  "cle": "mr-fragile",
+  "titre": "Mr Fragile",
+  "titreAutre": "Mr Broos en Flandre",
+  "genre": "Pièce de théâtre musicale avec marionnettes",
+  "public": "jeune",
+  "publicTexte": "De 3 à 7 ans et en famille",
+  "duree": "40 min environ",
+  "accroche": "Un ballon gonflé à bloc, coloré et très vulnérable.",
+  "resume": [
+   "Deux marionnettistes animent Mr Fragile, un ballon coloré, gonflé à bloc et très vulnérable.",
+   "On suit son parcours de vie, semé de dangers et de défis, où le cœur et la tête ne vont pas toujours dans la même direction. Jusqu'à ce qu'arrive un événement inattendu, à la fois très beau et très dangereux."
+  ],
+  "ouverture": "fragile-scene",
+  "carte": "fragile-ballon",
+  "galerie": [
+   "fragile-orange",
+   "fragile-epines",
+   "fragile-affiche"
+  ],
+  "equipe": [
+   {
+    "role": "Mise en scène",
+    "noms": "Collective"
+   },
+   {
+    "role": "Idée et concept",
+    "noms": "Stan Reekmans"
+   },
+   {
+    "role": "Jeu et marionnettes",
+    "noms": "Monica Varela Couto, Jean-Michel Distexhe"
+   },
+   {
+    "role": "Musique live",
+    "noms": "Stan Reekmans"
+   },
+   {
+    "role": "Coaching ballons",
+    "noms": "Tom Saeys"
+   },
+   {
+    "role": "Lumière",
+    "noms": "Alexander Coppenolle, Kenny Lanckriet"
+   },
+   {
+    "role": "Régie",
+    "noms": "Gaël Genette"
+   },
+   {
+    "role": "Photos",
+    "noms": "Koen Broos"
+   }
+  ],
+  "production": "Coproduction Speelman et Panoptikum P&T",
+  "soutiens": "Corso Berchem, ville d'Anvers",
+  "artEtVie": "Spectacle au catalogue Art et Vie, Spectacles à l'école, de la Fédération Wallonie-Bruxelles (saison 2023-2024).",
+  "documents": [
+   "Fiche technique",
+   "Affiche"
+  ],
+  "video": "9MU4tYLLgMI",
+  "presse": [],
+  "dates": [
+   {
+    "debut": "2024-04-16",
+    "texte": "16 avril 2024 (scolaires)",
+    "lieu": "Crac's, CC de Sambreville",
+    "ville": "Sambreville"
+   },
+   {
+    "debut": "2024-05-15",
+    "texte": "15 mai 2024",
+    "lieu": "La Roseraie",
+    "ville": "Bruxelles"
+   },
+   {
+    "debut": "2024-05-16",
+    "texte": "16 mai 2024 (scolaire)",
+    "lieu": "La Roseraie",
+    "ville": "Bruxelles"
+   },
+   {
+    "debut": "2024-10-12",
+    "texte": "12 et 14 octobre 2024",
+    "lieu": "Foyer culturel de Manage",
+    "ville": "Manage"
+   },
+   {
+    "debut": "2024-10-15",
+    "texte": "15 octobre 2024 (scolaires)",
+    "lieu": "CC de Libramont-Chevigny",
+    "ville": "Libramont"
+   }
+  ]
+ },
+ {
+  "cle": "blauwkus",
+  "titre": "Blauwkus",
+  "genre": "Seule en scène, théâtre d'animation et de contemplation",
+  "public": "tout",
+  "publicTexte": "Tout public",
+  "duree": "50 min",
+  "accroche": "En sept tableaux, ce qui nous anime.",
+  "resume": [
+   "Alexandra Geraci anime, en sept tableaux, ce qui nous anime : la tendresse, la fantaisie et la servitude humaine.",
+   "Entre humour, poésie, objets et marionnettes, Blauwkus explore l'animation par une écriture visuelle, sensorielle et absurde. Un tableau vivant, étrange et surprenant, né d'une forme courte créée pour un M Cabaret en 2020."
+  ],
+  "ouverture": "blauwkus-bleu",
+  "carte": "blauwkus-fourrure",
+  "galerie": [
+   "blauwkus-mains",
+   "blauwkus-lumiere",
+   "blauwkus-table"
+  ],
+  "equipe": [
+   {
+    "role": "Interprétation",
+    "noms": "Alexandra Geraci"
+   },
+   {
+    "role": "Idée, concept et musique",
+    "noms": "Alexandra Geraci, Jean-Michel Distexhe"
+   },
+   {
+    "role": "Mise en scène",
+    "noms": "Jean-Michel Distexhe"
+   }
+  ],
+  "production": "Panoptikum Puppets & Theatre",
+  "soutiens": "Les Riches-Claires, CC d'Aiseau-Presles, Up Circus & Performing Arts",
+  "artEtVie": "Spectacle au catalogue Art et Vie de la Fédération Wallonie-Bruxelles (saison 2023-2024).",
+  "documents": [
+   "Fiche technique",
+   "Affiche"
+  ],
+  "video": "",
+  "presse": [],
+  "dates": [
+   {
+    "debut": "2023-05-23",
+    "texte": "23 mai au 3 juin 2023",
+    "lieu": "Les Riches-Claires",
+    "ville": "Bruxelles"
+   }
+  ]
+ },
+ {
+  "cle": "gdogd",
+  "titre": "GDOGD",
+  "genre": "Court drame avec marionnettes",
+  "public": "autre",
+  "publicTexte": "Public : nous consulter",
+  "duree": "31 min",
+  "accroche": "Le dernier chien au monde, son maître, et une consolation.",
+  "resume": [
+   "Trois histoires en une : celle du dernier chien au monde, celle de son maître, et celle d'une consolation.",
+   "La première est déprimante, la deuxième agaçante, la troisième grinçante. Un court drame avec marionnettes, de Jean-Michel Distexhe, joué avec Carl Roosens."
+  ],
+  "ouverture": "gdogd-gonflables",
+  "carte": "gdogd-chien",
+  "galerie": [
+   "gdogd-duo",
+   "gdogd-rue"
+  ],
+  "equipe": [
+   {
+    "role": "Texte",
+    "noms": "Jean-Michel Distexhe"
+   },
+   {
+    "role": "Interprétation",
+    "noms": "Jean-Michel Distexhe, Carl Roosens"
+   },
+   {
+    "role": "Regards extérieurs",
+    "noms": "Dolorès Delahaut, Franck Delatour, Niels Gryspeirt"
+   }
+  ],
+  "production": "Panoptikum Puppets & Theatre",
+  "soutiens": "",
+  "artEtVie": "",
+  "documents": [
+   "Fiche technique"
+  ],
+  "video": "",
+  "presse": [],
+  "dates": [
+   {
+    "debut": "2019-01-01",
+    "texte": "2019",
+    "lieu": "Insifon",
+    "ville": "Bruxelles"
+   },
+   {
+    "debut": "2019-09-01",
+    "texte": "2019",
+    "lieu": "Festival mondial des théâtres de marionnettes",
+    "ville": "Charleville-Mézières"
+   },
+   {
+    "debut": "2021-09-26",
+    "texte": "26 septembre 2021",
+    "lieu": "Centre de la Marionnette",
+    "ville": "Tournai"
+   },
+   {
+    "debut": "2024-08-01",
+    "texte": "Août 2024",
+    "lieu": "Buskers Bern",
+    "ville": "Berne"
+   }
+  ]
+ },
+ {
+  "cle": "the-king",
+  "titre": "The King",
+  "genre": "Pour un comédien et dix marionnettes",
+  "public": "autre",
+  "publicTexte": "Public : nous consulter",
+  "duree": "",
+  "accroche": "Seul en scène ? Mon œil !",
+  "resume": [
+   "Thriller historique, escapade burlesque, tragédie grotesque, huis clos en spirale : The King met en scène Léopold II, roi des Belges de 1865 à 1909, qui fonda en 1885 l'État indépendant du Congo et y mena une exploitation violente jusqu'en 1908.",
+   "Retranché dans sa tour, le roi est hanté par son passé. Son fidèle serviteur, le Petit, l'accompagne, tandis que son fils l'observe. La menace et la folie sont partout. Un comédien, dix marionnettes."
+  ],
+  "ouverture": "king-visage",
+  "carte": "king-tete",
+  "galerie": [
+   "king-barbe",
+   "king-rouge",
+   "king-couronne",
+   "troupe-canape"
+  ],
+  "equipe": [
+   {
+    "role": "Écriture et jeu",
+    "noms": "Jean-Michel Distexhe"
+   },
+   {
+    "role": "Regards extérieurs",
+    "noms": "Franck Delatour, Dolorès Delahaut"
+   },
+   {
+    "role": "Assistante",
+    "noms": "Pauline Noudel"
+   },
+   {
+    "role": "Musique originale",
+    "noms": "Noza"
+   },
+   {
+    "role": "Marionnettes",
+    "noms": "Jérôme Thomas"
+   },
+   {
+    "role": "Croquis des marionnettes",
+    "noms": "Noémie Marsily, Carl Roosens"
+   },
+   {
+    "role": "Affiche",
+    "noms": "Dominique Dauchy, Léa De Matteo"
+   },
+   {
+    "role": "Photo",
+    "noms": "Isabelle De Beir"
+   }
+  ],
+  "production": "Un spectacle du Panoptikum Puppets & Theatre",
+  "soutiens": "Centre culturel de Bièvre, Centre culturel de Hannut, Wallonie-Bruxelles Théâtre/Danse, La Fabrique de Théâtre, Cie Le Tétras-Lyre",
+  "artEtVie": "",
+  "documents": [
+   "Fiche technique",
+   "Affiche"
+  ],
+  "video": "5ivN8CotrtQ",
+  "presse": [
+   {
+    "citation": "Captivante performance que celle de Jean-Michel Distexhe, manipulateur à lui seul d'une dizaine de marionnettes…",
+    "source": "Le Soir, C. Makereel, 20 avril 2016",
+    "etoiles": 3
+   }
+  ],
+  "dates": [
+   {
+    "debut": "2014-11-18",
+    "texte": "18 au 29 novembre 2014",
+    "lieu": "La Samaritaine",
+    "ville": "Bruxelles"
+   },
+   {
+    "debut": "2015-01-30",
+    "texte": "30 janvier 2015",
+    "lieu": "La Fabrique de Théâtre",
+    "ville": "Frameries"
+   },
+   {
+    "debut": "2016-04-13",
+    "texte": "13 au 30 avril 2016",
+    "lieu": "Théâtre des Martyrs",
+    "ville": "Bruxelles"
+   },
+   {
+    "debut": "2019-02-07",
+    "texte": "7 février 2019",
+    "lieu": "Festival Paroles d'Hommes",
+    "ville": "Herve"
+   },
+   {
+    "debut": "2019-03-20",
+    "texte": "20 au 30 mars 2019",
+    "lieu": "CC Bruegel",
+    "ville": "Bruxelles"
+   },
+   {
+    "debut": "2019-04-03",
+    "texte": "3 avril 2019",
+    "lieu": "La Cité Miroir",
+    "ville": "Liège"
+   }
+  ]
+ },
+ {
+  "cle": "munchausen",
+  "titre": "Ainsi parla Münchausen",
+  "genre": "Comédie musicale marionnettique et chaotique",
+  "public": "autre",
+  "publicTexte": "Public : nous consulter",
+  "duree": "",
+  "accroche": "Le baron, Nietzsche et la Mort, dans un cabaret.",
+  "resume": [
+   "Le baron de Münchhausen et Friedrich Nietzsche, alias Fridrichnitch, face à la Mort. Dans un cabaret, la Mort surgit pour emmener le public. Mais le baron raconte ses aventures extravagantes, Nietzsche déroule ses réflexions, et la Mort perd le fil.",
+   "Improbable, musical et irrévérencieux, le spectacle prolonge les recherches de la compagnie sur les espaces de jeu entre l'acteur et la marionnette, après Hamlet Froid et The King."
+  ],
+  "ouverture": "munchausen-trio",
+  "carte": "munchausen-baron",
+  "galerie": [
+   "munchausen-cabaret",
+   "munchausen-bulles"
+  ],
+  "equipe": [
+   {
+    "role": "Jeu",
+    "noms": "Franck Delatour, Perrine Delers, Jean-Michel Distexhe"
+   },
+   {
+    "role": "Texte",
+    "noms": "Franck Delatour"
+   },
+   {
+    "role": "Musiques",
+    "noms": "Franck Delatour, Perrine Delers, Jean-Michel Distexhe"
+   },
+   {
+    "role": "Marionnettes, scénographie et lumière",
+    "noms": "Jérôme Thomas"
+   },
+   {
+    "role": "Mise en scène",
+    "noms": "Collective"
+   },
+   {
+    "role": "Regard extérieur",
+    "noms": "Dolorès Delahaut"
+   }
+  ],
+  "production": "Panoptikum Puppets & Theatre",
+  "soutiens": "",
+  "artEtVie": "",
+  "documents": [
+   "Fiche technique"
+  ],
+  "video": "",
+  "presse": [],
+  "dates": [
+   {
+    "debut": "2017-02-18",
+    "texte": "18 février 2017",
+    "lieu": "Centre culturel de Bièvre",
+    "ville": "Bièvre"
+   },
+   {
+    "debut": "2017-02-21",
+    "texte": "21 février au 4 mars 2017",
+    "lieu": "La Samaritaine",
+    "ville": "Bruxelles"
+   },
+   {
+    "debut": "2017-06-15",
+    "texte": "15 juin 2017",
+    "lieu": "Les Jeudis du Théâtre",
+    "ville": "Beauvechain"
+   },
+   {
+    "debut": "2017-09-16",
+    "texte": "16 au 24 septembre 2017",
+    "lieu": "Festival mondial des théâtres de marionnettes",
+    "ville": "Charleville-Mézières"
+   },
+   {
+    "debut": "2018-01-30",
+    "texte": "30 janvier au 3 février 2018",
+    "lieu": "CC Bruegel (Off Propulse)",
+    "ville": "Bruxelles"
+   }
+  ]
+ },
+ {
+  "cle": "hamlet-froid",
+  "titre": "Hamlet Froid",
+  "genre": "Hamlet raconté par deux croque-morts et des marionnettes",
+  "public": "adulte",
+  "publicTexte": "Adultes et lycéens",
+  "duree": "1 h 15",
+  "accroche": "Deux croque-morts, un cercueil, et le spectre qui les arrête.",
+  "resume": [
+   "Deux croque-morts transportent un cercueil. Le spectre du père d'Hamlet les interrompt et leur demande de raconter l'histoire de son fils.",
+   "Les deux narrateurs la font revivre avec des marionnettes qui sortent de cages à oiseaux. Hamlet lui-même apparaît en marionnette de taille réelle, en décomposition : il sort de son cercueil pour rejouer son destin tragique."
+  ],
+  "ouverture": "grok/hamlet-givre",
+  "carte": "grok/hamlet-givre",
+  "galerie": [],
+  "equipe": [
+   {
+    "role": "Jeu",
+    "noms": "Franck Delatour, Jean-Michel Distexhe, Jérôme Thomas"
+   },
+   {
+    "role": "Adaptation",
+    "noms": "Franck Delatour"
+   },
+   {
+    "role": "Fabrication des marionnettes",
+    "noms": "Jérôme Thomas"
+   },
+   {
+    "role": "Œil extérieur",
+    "noms": "Dolorès Delahaut"
+   },
+   {
+    "role": "Mise en scène",
+    "noms": "Collective"
+   }
+  ],
+  "production": "Panoptikum Puppets & Theatre, en collaboration avec le Centre culturel de Bièvre",
+  "soutiens": "",
+  "artEtVie": "",
+  "technique": [
+   "Salle équipée ou aménagée, noir vivement conseillé",
+   "Espace de jeu minimum : 8 m de mur à mur, 5 m de profondeur, 2,5 m de hauteur",
+   "Jeu au sol possible",
+   "Pas de sonorisation",
+   "Lumière : 2 découpes, 6 PC, 6 circuits"
+  ],
+  "documents": [
+   "Fiche technique"
+  ],
+  "video": "FThpJ4LB-ss",
+  "presse": [
+   {
+    "citation": "C'est un petit bijou… finalement assez culotté… ça marche à crever…",
+    "source": "RTBF, 50° Nord, 28 novembre 2012",
+    "etoiles": 0
+   }
+  ],
+  "dates": [
+   {
+    "debut": "2011-09-15",
+    "texte": "15 au 25 septembre 2011 (création)",
+    "lieu": "Festival mondial des théâtres de marionnettes",
+    "ville": "Charleville-Mézières"
+   },
+   {
+    "debut": "2012-02-21",
+    "texte": "21 février au 4 mars 2012",
+    "lieu": "CC Bruegel",
+    "ville": "Bruxelles"
+   },
+   {
+    "debut": "2012-11-20",
+    "texte": "20 novembre au 1er décembre 2012",
+    "lieu": "La Samaritaine",
+    "ville": "Bruxelles"
+   },
+   {
+    "debut": "2013-01-25",
+    "texte": "25 janvier 2013",
+    "lieu": "Centre de la Marionnette",
+    "ville": "Tournai"
+   },
+   {
+    "debut": "2013-03-22",
+    "texte": "22 mars 2013",
+    "lieu": "Salle Jean Vilar",
+    "ville": "Revin"
+   },
+   {
+    "debut": "2013-03-23",
+    "texte": "23 mars 2013",
+    "lieu": "CC de Jodoigne",
+    "ville": "Jodoigne"
+   },
+   {
+    "debut": "2013-09-20",
+    "texte": "20 au 29 septembre 2013",
+    "lieu": "Festival mondial des théâtres de marionnettes",
+    "ville": "Charleville-Mézières"
+   },
+   {
+    "debut": "2013-10-04",
+    "texte": "4 octobre 2013",
+    "lieu": "CC d'Aubange",
+    "ville": "Aubange"
+   },
+   {
+    "debut": "2013-10-09",
+    "texte": "9 octobre 2013",
+    "lieu": "CC de Leuze-en-Hainaut",
+    "ville": "Leuze-en-Hainaut"
+   },
+   {
+    "debut": "2013-10-11",
+    "texte": "11 octobre 2013",
+    "lieu": "CC de Rochefort",
+    "ville": "Rochefort"
+   },
+   {
+    "debut": "2013-10-12",
+    "texte": "12 et 13 octobre 2013",
+    "lieu": "La Fenêtre",
+    "ville": "Tournai"
+   },
+   {
+    "debut": "2014-01-30",
+    "texte": "30 janvier 2014",
+    "lieu": "Fumay",
+    "ville": "Fumay"
+   },
+   {
+    "debut": "2014-02-14",
+    "texte": "14 et 15 février 2014",
+    "lieu": "CC de Hannut",
+    "ville": "Hannut"
+   },
+   {
+    "debut": "2014-02-21",
+    "texte": "21 février 2014",
+    "lieu": "Vrigne-aux-Bois",
+    "ville": "Vrigne-aux-Bois"
+   },
+   {
+    "debut": "2015-02-12",
+    "texte": "12 février 2015",
+    "lieu": "CC de Braine-le-Comte",
+    "ville": "Braine-le-Comte"
+   }
+  ],
+  "videoImage": "hamlet-video"
+ },
+ {
+  "cle": "une-nuit-sans-sommeil",
+  "titre": "Une nuit sans sommeil",
+  "genre": "Performance sonore et lumineuse",
+  "public": "autre",
+  "publicTexte": "Public : nous consulter",
+  "duree": "",
+  "accroche": "Du « cinéma réduit » plutôt que du cinéma élargi.",
+  "resume": [
+   "Des projecteurs à transparence anciens, équipés de filtres, de lentilles et d'objets en verre, font naître des formes flottantes et somnambules. Elles rappellent aussi bien la division des cellules que les phénomènes météorologiques.",
+   "Une partition pour piano solo d'une vingtaine de minutes, d'inspiration impressionniste (Debussy, Satie), accompagne les images. Le projet regarde du côté de la lanterne magique et des visuels psychédéliques des années 1960. Une performance à trois."
+  ],
+  "ouverture": "grok/nuit-lumiere",
+  "carte": "grok/nuit-lumiere",
+  "galerie": [
+   "nuit-mains"
+  ],
+  "equipe": [
+   {
+    "role": "Conception et projections",
+    "noms": "Lionel Estève"
+   },
+   {
+    "role": "Manipulation",
+    "noms": "Jean-Michel Distexhe"
+   },
+   {
+    "role": "Composition et piano",
+    "noms": "Zoë-Louise Estève"
+   }
+  ],
+  "production": "Présentation signée Empty Gallery",
+  "soutiens": "",
+  "artEtVie": "",
+  "documents": [],
+  "video": "",
+  "presse": [],
+  "dates": []
+ }
+]

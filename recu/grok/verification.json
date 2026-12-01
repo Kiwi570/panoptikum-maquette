@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-01T16:02:51.819Z",
+  "plan": "/home/claude/panoptikum-maquette/plan-images.json",
+  "attendus": 4,
+  "recus": 4,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [],
+  "images": [
+    {
+      "nom": "grok/hamlet-givre",
+      "attendu": "hamlet-givre.jpg",
+      "fichier": "hamlet-givre.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/nuit-lumiere",
+      "attendu": "nuit-lumiere.jpg",
+      "fichier": "nuit-lumiere.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/page-404",
+      "attendu": "page-404.jpg",
+      "fichier": "page-404.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/rideau-velours",
+      "attendu": "rideau-velours.jpg",
+      "fichier": "rideau-velours.jpg",
+      "priorite": "Facultative",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": []
+    }
+  ]
+}

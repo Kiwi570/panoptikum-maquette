@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact et diffusion : Panoptikum Puppets &amp; Theatre</title>
+<meta name="description" content="Programmer un spectacle, recevoir un dossier ou une fiche technique : contact diffusion, Jean-Michel Distexhe, +32 496 46 84 44.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://panoptikum-maquette.vercel.app/contact">
+<style>:root{--fond:#121010;--texte:#F3EEE7;--voile-fond:#140f0f;--ouverture-fond:#0b0a0a;--menu-fond:#121010}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#121010">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panoptikum Puppets &amp; Theatre">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact et diffusion : Panoptikum Puppets &amp; Theatre">
+<meta property="og:description" content="Programmer un spectacle, recevoir un dossier ou une fiche technique : contact diffusion, Jean-Michel Distexhe, +32 496 46 84 44.">
+<meta property="og:url" content="https://panoptikum-maquette.vercel.app/contact">
+<meta property="og:image" content="https://panoptikum-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contact diffusion de Panoptikum Puppets &amp; Theatre">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"PerformingGroup","name":"Panoptikum Puppets & Theatre","url":"https://panoptikum-maquette.vercel.app/","foundingDate":"2012","telephone":"+32496468444","email":"jeanmidi@hotmail.com","address":{"@type":"PostalAddress","streetAddress":"13 rue Alfred Orban","postalCode":"1190","addressLocality":"Bruxelles","addressCountry":"BE"},"description":"Compagnie bruxelloise de marionnettes et de théâtre d'objet, au ton grinçant, décalé, grotesque et poétique, pour un public adulte, adolescent et familial.","sameAs":["https://www.facebook.com/PanoptikumPuppetsTheatre/","https://www.instagram.com/panoptikumpuppets_and_theatre/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" data-gouttiere="#140f0f" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-480.webp" alt="" width="480" height="49"><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="intro-poursuite"></span>
+  <div class="intro-pantin">
+    <span class="intro-fil intro-fil--g" data-audit-ignorer></span><span class="intro-fil intro-fil--d" data-audit-ignorer></span>
+    <img class="ouverture-logo" src="/assets/images/logo-1000.webp" alt="" width="1000" height="101" data-ouverture-objet>
+  </div>
+  <p class="ouverture-ligne">Marionnettes et théâtre d&#39;objet</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Panoptikum Puppets &amp; Theatre, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo-480.webp" alt="" width="480" height="49">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/spectacles" data-libelle="Spectacles">Spectacles</a></li><li><a href="/compagnie" data-libelle="La compagnie">La compagnie</a></li><li><a href="/stages" data-libelle="Stages">Stages</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#programmer" data-libelle="Contact">Programmer</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/spectacles" class="menu-lien" data-libelle="Spectacles">Spectacles</a></li><li style="--i:2"><a href="/compagnie" class="menu-lien" data-libelle="La compagnie">La compagnie</a></li><li style="--i:3"><a href="/stages" class="menu-lien" data-libelle="Stages">Stages</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+32496468444">Appeler +32 496 46 84 44</a></p>
+  <img class="menu-logo" src="/assets/images/logo-480.webp" alt="" width="480" height="49">
+</div>
+<main id="contenu" tabindex="-1">
+<section class="contact-tete" id="debut">
+  <div class="contact-tete-texte">
+    <p class="surtitre" data-anime="gsap">Diffusion</p>
+    <h1 class="titre-geant contact-titre"><span class="ligne-masque"><span class="hero-ligne">Programmer un spectacle</span></span></h1>
+    <p class="chapo masque-ecran-tres-bas" data-anime="gsap">Disponibilités, conditions, fiches techniques et dossiers : parlez directement à Jean-Michel Distexhe.</p>
+    <p class="contact-numero" data-anime="gsap" data-info-cle><a href="tel:+32496468444" data-action-principale>+32 496 46 84 44</a></p>
+    <p class="contact-ligne" data-anime="gsap"><span>Jean-Michel Distexhe</span> · <a href="mailto:jeanmidi@hotmail.com">jeanmidi@hotmail.com</a></p>
+  </div>
+  <div class="contact-dessin suspendu" data-effet="fils" data-fils-force="0.9" data-grille="fil">
+    <figure class="media dessin-media" data-iris-centre style="--cadrage:50% 50%;aspect-ratio:5 / 4">
+  <picture>
+    <img src="/assets/images/dessin-cri-800.webp" srcset="/assets/images/dessin-cri-640.webp 640w, /assets/images/dessin-cri-800.webp 800w" sizes="(max-width: 760px) 70vw, 34vw" alt="Dessin : un personnage aux bras levés, la bouche rouge grande ouverte" width="800" height="640" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="formulaire-section papier" id="programmer">
+  <div class="conteneur formulaire-grille">
+    <div class="formulaire-intro">
+      <h2 class="titre-section" data-anime="lignes">Votre demande</h2>
+      <p data-anime>Trois questions, et la diffusion vous répond.</p>
+      <figure class="media formulaire-media" data-anime="rideau" style="--cadrage:60% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/troupe-canape-1600.webp" srcset="/assets/images/troupe-canape-800.webp 800w, /assets/images/troupe-canape-1200.webp 1200w, /assets/images/troupe-canape-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 35vw" alt="Les comédiens et leurs marionnettes assis ensemble sur un canapé, en noir et blanc" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+    <form data-formulaire class="formulaire" action="#" novalidate>
+      <div class="champs-2">
+        <div class="champ"><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+        <div class="champ"><label for="f-structure">Lieu, festival ou structure</label><input id="f-structure" name="structure" autocomplete="organization" required></div>
+      </div>
+      <div class="champs-2">
+        <div class="champ"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="champ"><label for="f-tel">Téléphone (facultatif)</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="champ"><label for="f-spectacle">Spectacle</label>
+        <select id="f-spectacle" name="spectacle"><option value="salza">SALZA</option><option value="mr-fragile">Mr Fragile</option><option value="blauwkus">Blauwkus</option><option value="gdogd">GDOGD</option><option value="the-king">The King</option><option value="munchausen">Ainsi parla Münchausen</option><option value="hamlet-froid">Hamlet Froid</option><option value="une-nuit-sans-sommeil">Une nuit sans sommeil</option><option value="blokus">Blokus (rue)</option><option value="autre" selected>Je ne sais pas encore</option></select></div>
+      <div class="champ"><label for="f-demande">Votre demande</label>
+        <select id="f-demande" name="demande"><option value="programmer" selected>Programmer le spectacle</option><option value="dossier">Recevoir le dossier et la fiche technique</option><option value="autre">Autre chose</option></select></div>
+      <div class="champ"><label for="f-periode">Période envisagée (facultatif)</label><input id="f-periode" name="periode"></div>
+      <div class="champ"><label for="f-message">Message</label><textarea id="f-message" name="message" rows="5" required></textarea></div>
+      <p class="mention-donnees">Vos données servent seulement à répondre à votre demande. Politique de confidentialité : à compléter.</p>
+      <button type="submit" class="bouton">Envoyer la demande</button>
+      <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+<section class="lieu conteneur" id="lieu">
+  <div>
+    <h2 class="titre-section" data-anime="lignes">La compagnie</h2>
+    <p data-anime>Le siège de la compagnie, à Forest.</p>
+    <p class="lieu-adresse" data-anime>13 rue Alfred Orban, 1190 Bruxelles<br>Belgique</p>
+    <ul class="lieu-reseaux" data-anime="cascade"><li><a href="https://www.facebook.com/PanoptikumPuppetsTheatre/" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.instagram.com/panoptikumpuppets_and_theatre/" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.youtube.com/playlist?list=PL2Ft5nMq7mQnL71eNokTddwcQ9IGL8Ip_" target="_blank" rel="noopener">YouTube<span class="visuellement-cache"> (nouvel onglet)</span></a></li></ul>
+  </div>
+  <svg class="lieu-carte" viewBox="290 -55.5 520 420" role="img" aria-label="Plan de situation : Forest, au sud de Bruxelles" data-visuel data-fx="trace">
+    <path class="lieu-be" d="M536.1 53.3L544.9 57.5L552.5 58.3L556.1 56.6L553.7 46.2L560.1 40.9L566.9 38.3L570.1 42.7L576.5 47.1L581.7 47.4L595.3 35.6L598.1 38L601.3 42.1L601.7 45.4L602.5 48.9L605.3 50.4L616.1 49.8L621.3 43.3L625.7 39.2L628.9 42.1L630.5 49.8L633.3 60.1L646.1 71.6L656.9 74.9L670.1 72.5L675.3 70.4L678.9 72.2L682.1 78.4L689.7 85.2L705.7 90.2L710.9 92.9L714.1 97.6L713.3 104.4L705.7 120.9L704.5 125.9L705.7 127.4L704.1 130.6L694.1 141.6L693.3 145.7L696.5 151.9L699.3 157.2L705.3 159.9L710.9 160.7L721.3 161L732.5 161.3L734.1 164.6L746.5 173.4L750.5 180.5L759.7 187.6L752.1 196.2L753.3 200.3L756.1 204.1L766.1 206.5L771.3 212.1L771.7 221L773.7 235.1L752.9 249.6L746.9 265.2L746.5 268.5L743.3 262.9L739.3 262.9L730.9 260.5L718.5 275L712.9 286.8L709.7 295.6L704.9 302.7L704.1 310.1L704.5 313.3L702.9 317.5L702.9 321.6L709.7 329.9L711.7 334.6L720.1 349.3L717.3 354.9L715.3 360.5L712.9 365L710.1 367.6L701.3 367.3L690.1 369.1L682.5 372.1L678.5 372.1L670.5 364.7L661.7 353.8L655.7 348.4L653.3 343.7L646.1 342L636.1 336.3L628.9 330.4L622.9 326.6L614.5 324.8L607.7 325.1L605.3 315.1L604.5 303.6L598.9 295.9L606.9 265.8L602.1 262.9L596.9 265.2L589.7 272.6L586.1 281.2L584.1 288.5L571.7 295.6L552.1 298.3L530.9 295.6L527.7 293.8L526.5 291.8L526.5 289.1L527.7 285L531.7 280L532.5 272.9L528.5 267L526.1 264.6L527.3 258.7L530.1 251.3L530.5 247.2L516.1 234.2L505.7 231.9L495.3 231.6L487.7 230.1L483.3 230.7L480.1 234.2L476.5 236.9L474.1 233.6L469.7 211.2L466.1 208L452.9 204.1L435.3 202.7L430.5 198.5L427.7 188.5L426.1 176.4L420.1 164.6L417.3 161.6L412.1 156.6L402.5 158.7L391.3 165.5L384.9 167.2L382.1 168.1L373.3 161.3L363.3 151L355.3 140.1L353.3 133.9L355.7 126.5L352.9 120.9L348.5 110.6L347.3 102.6L395.7 74L424.9 59.2L438.9 54.8L442.1 69.6L444.9 74.3L448.1 77.2L452.5 77.8L457.3 74.3L464.5 70.4L475.7 72.2L484.1 75.8L486.9 79.3L492.5 82.8L500.1 83.7L515.7 76.9L530.5 66.9L534.5 59.8L536.1 53.3Z" data-fx-trait/>
+    <circle class="lieu-point" cx="550" cy="147.5" r="9"/><circle class="lieu-onde" cx="550" cy="147.5" r="22"/>
+    <text class="lieu-nom" x="568" y="134.5">Forest, Bruxelles</text>
+  </svg>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-480.webp" alt="Panoptikum Puppets &amp; Theatre" width="480" height="49" loading="lazy">
+      <p>Marionnettes et théâtre d&#39;objet · Bruxelles, depuis 2012</p>
+    </div>
+    <div>
+      <p class="pied-titre">Diffusion</p>
+      <p>Jean-Michel Distexhe<br><a href="tel:+32496468444">+32 496 46 84 44</a><br><a href="mailto:jeanmidi@hotmail.com">jeanmidi@hotmail.com</a></p>
+      <p class="pied-titre">Adresse</p>
+      <p>13 rue Alfred Orban, 1190 Bruxelles</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/spectacles" data-libelle="Spectacles">Spectacles</a></li><li><a href="/compagnie" data-libelle="La compagnie">La compagnie</a></li><li><a href="/stages" data-libelle="Stages">Stages</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre la compagnie</p>
+      <ul><li><a href="https://www.facebook.com/PanoptikumPuppetsTheatre/" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.instagram.com/panoptikumpuppets_and_theatre/" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.youtube.com/playlist?list=PL2Ft5nMq7mQnL71eNokTddwcQ9IGL8Ip_" target="_blank" rel="noopener">YouTube<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette de démonstration : les formulaires sont simulés, rien n&#39;est envoyé.</p><p>© Panoptikum Puppets &amp; Theatre</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+32496468444">Appeler</a>
+  <a class="bouton" href="/contact#programmer" data-libelle="Contact">Programmer</a>
+</div>
+</body>
+</html>

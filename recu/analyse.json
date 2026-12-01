@@ -1,0 +1,5738 @@
+{
+  "dossier": "/Users/paul/Downloads/panoptikum-recu",
+  "date": "2026-12-01T15:44:47.418Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg",
+    "planche-3.jpg",
+    "planche-4.jpg",
+    "planche-5.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [
+    {
+      "garder": "s-z-panoptikum1-4.jpg",
+      "ecarter": "s-z-panoptikum1-2.jpg",
+      "type": "doublon",
+      "distance": 6,
+      "ressemblance": 1
+    }
+  ],
+  "images": [
+    {
+      "fichier": "panoptikum-puppets-theatre-be.jpg",
+      "nom": "panoptikum-puppets-theatre-be",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1074,
+      "ratio": "1.86",
+      "ratio_valeur": 1.862,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 469349,
+      "transparence": false,
+      "sujet": {
+        "x": 25.4,
+        "y": 28.5,
+        "l": 39,
+        "h": 53.7,
+        "source": "corps"
+      },
+      "visages": 3,
+      "cadrage": [
+        71,
+        41
+      ],
+      "cadrage_css": "71% 41%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 79.9,
+        "bruit": 1.04,
+        "compression": 1.11,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "PANOPTiKUM PUPPETS & THEATRE · Accueil · Spectacles · Á propos de PP&T · Stages / formations · Collaborations · Contact",
+        "blocs": 7,
+        "surface": 4.3,
+        "details": [
+          {
+            "texte": "PANOPTiKUM PUPPETS & THEATRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Accueil",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Spectacles",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Á propos de PP&T",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Stages / formations",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Collaborations",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Contact",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "f5a5b1b195d2d261",
+      "drapeaux": [
+        "autre",
+        "3 visages",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "panoptikum-puppets-theatre-be-2.jpg",
+      "nom": "panoptikum-puppets-theatre-be-2",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 202324,
+      "transparence": false,
+      "sujet": {
+        "x": 23.3,
+        "y": 38,
+        "l": 60.1,
+        "h": 62,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        57
+      ],
+      "cadrage_css": "49% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.73,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.61,
+          "ton": "sombre",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.39,
+          "ton": "sombre",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0.6
+        }
+      ],
+      "qualite": {
+        "nettete": 24.1,
+        "bruit": 0.63,
+        "compression": 1.34,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "b070f8686978989b",
+      "drapeaux": [
+        "autre",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "panoptikum-puppets-theatre-be-3.jpg",
+      "nom": "panoptikum-puppets-theatre-be-3",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 173,
+      "ratio": "11.1",
+      "ratio_valeur": 11.098,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 46882,
+      "transparence": false,
+      "sujet": {
+        "x": 17.6,
+        "y": 27.9,
+        "l": 55.9,
+        "h": 36.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        46
+      ],
+      "cadrage_css": "46% 46%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 62.4,
+        "bruit": 0.55,
+        "compression": 1.08,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "PANOPTiKUM PUPPETS & THEATRE",
+        "blocs": 1,
+        "surface": 51.1,
+        "details": [
+          {
+            "texte": "PANOPTiKUM PUPPETS & THEATRE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "10c89cd4c4d0c208",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "contact.jpg",
+      "nom": "contact",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1591,
+      "ratio": "5:4",
+      "ratio_valeur": 1.257,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 120288,
+      "transparence": false,
+      "sujet": {
+        "x": 43.4,
+        "y": 5.5,
+        "l": 52.2,
+        "h": 69,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        48
+      ],
+      "cadrage_css": "60% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        },
+        {
+          "cote": "haut",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        }
+      ],
+      "qualite": {
+        "nettete": 44.9,
+        "bruit": 0.2,
+        "compression": 1.09,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c0e973554f0b368e",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "nuit-sans-sommeil.jpg",
+      "nom": "nuit-sans-sommeil",
+      "drapeau": "autre",
+      "largeur": 619,
+      "hauteur": 421,
+      "ratio": "3:2",
+      "ratio_valeur": 1.47,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 23997,
+      "transparence": false,
+      "sujet": {
+        "x": 21,
+        "y": 6.1,
+        "l": 62.8,
+        "h": 89,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        48
+      ],
+      "cadrage_css": "51% 48%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "sombre",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "sombre",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 59.4,
+        "bruit": 0.32,
+        "compression": 1.18,
+        "faible": true,
+        "raisons": [
+          "619 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "b9b93cdcd4e26132",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "collaborations.jpg",
+      "nom": "collaborations",
+      "drapeau": "portrait",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 180038,
+      "transparence": false,
+      "sujet": {
+        "x": 33.2,
+        "y": 20.3,
+        "l": 21.4,
+        "h": 71.8,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        44,
+        41
+      ],
+      "cadrage_css": "44% 41%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.8,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "droite",
+          "score": 0.67,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.44,
+          "ton": "sombre",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "bas",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 32.6,
+        "bruit": 0.57,
+        "compression": 1.26,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "9020a461f1c9c9c9",
+      "drapeaux": [
+        "portrait",
+        "visage",
+        "calme haut/droite"
+      ]
+    },
+    {
+      "fichier": "collaborations-2.jpg",
+      "nom": "collaborations-2",
+      "drapeau": "portrait",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 174779,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0.2,
+        "l": 40.6,
+        "h": 99.3,
+        "source": "corps"
+      },
+      "visages": 3,
+      "cadrage": [
+        42,
+        46
+      ],
+      "cadrage_css": "42% 46%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.78,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.67,
+          "ton": "sombre",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "sombre",
+          "recouvre_sujet": 0.99
+        }
+      ],
+      "qualite": {
+        "nettete": 19.1,
+        "bruit": 0.29,
+        "compression": 1.28,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "08a8ac8c4849899c",
+      "drapeaux": [
+        "portrait",
+        "3 visages",
+        "calme droite/haut"
+      ]
+    },
+    {
+      "fichier": "grand-mere-est-aventuriere.jpg",
+      "nom": "grand-mere-est-aventuriere",
+      "drapeau": "portrait",
+      "largeur": 2000,
+      "hauteur": 1329,
+      "ratio": "3:2",
+      "ratio_valeur": 1.505,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 173822,
+      "transparence": false,
+      "sujet": {
+        "x": 0.7,
+        "y": 42.4,
+        "l": 80.8,
+        "h": 57.1,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        60
+      ],
+      "cadrage_css": "41% 60%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0.56
+        }
+      ],
+      "qualite": {
+        "nettete": 14.4,
+        "bruit": 0.35,
+        "compression": 1.23,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "8ada1c9cb4c4c4a8",
+      "drapeaux": [
+        "portrait"
+      ]
+    },
+    {
+      "fichier": "theatre-ratinet.jpg",
+      "nom": "theatre-ratinet",
+      "drapeau": "portrait",
+      "largeur": 450,
+      "hauteur": 300,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 65374,
+      "transparence": false,
+      "sujet": {
+        "x": 28.8,
+        "y": 2.6,
+        "l": 39.2,
+        "h": 62.7,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        48,
+        36
+      ],
+      "cadrage_css": "48% 36%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "haut",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        }
+      ],
+      "qualite": {
+        "nettete": 47.8,
+        "bruit": 1.25,
+        "compression": 1.19,
+        "faible": true,
+        "raisons": [
+          "450 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0e2d2b0e153536e6",
+      "drapeaux": [
+        "portrait",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "stages-formations.jpg",
+      "nom": "stages-formations",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 269799,
+      "transparence": false,
+      "sujet": {
+        "x": 0.3,
+        "y": 45.2,
+        "l": 68.8,
+        "h": 54.8,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        43,
+        59
+      ],
+      "cadrage_css": "43% 59%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 36.6,
+        "bruit": 0.65,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "eca8c8c8cac9ecc8",
+      "drapeaux": [
+        "autre",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "stages-formations-2.jpg",
+      "nom": "stages-formations-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 338189,
+      "transparence": false,
+      "sujet": {
+        "x": 9.6,
+        "y": 22.3,
+        "l": 81.3,
+        "h": 70.7,
+        "source": "corps"
+      },
+      "visages": 3,
+      "cadrage": [
+        52,
+        47
+      ],
+      "cadrage_css": "52% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.7,
+          "ton": "sombre",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "sombre",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "sombre",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "bas",
+          "score": 0.04,
+          "ton": "sombre",
+          "recouvre_sujet": 0.65
+        }
+      ],
+      "qualite": {
+        "nettete": 35.5,
+        "bruit": 1.04,
+        "compression": 1.19,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0c4cccc4ccd0f2f6",
+      "drapeaux": [
+        "autre",
+        "3 visages",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "stages-formations-3.jpg",
+      "nom": "stages-formations-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 162740,
+      "transparence": false,
+      "sujet": {
+        "x": 30.8,
+        "y": 61.5,
+        "l": 17.1,
+        "h": 38.5,
+        "source": "corps"
+      },
+      "visages": 3,
+      "cadrage": [
+        56,
+        68
+      ],
+      "cadrage_css": "56% 68%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.9,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "haut",
+          "score": 0.83,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.7,
+          "ton": "sombre",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "droite",
+          "score": 0.63,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 12.8,
+        "bruit": 0.39,
+        "compression": 1.47,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "190b737c78793935",
+      "drapeaux": [
+        "autre",
+        "3 visages",
+        "compression visible",
+        "calme gauche/haut/bas"
+      ]
+    },
+    {
+      "fichier": "stages-formations-4.jpg",
+      "nom": "stages-formations-4",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 184005,
+      "transparence": false,
+      "sujet": {
+        "x": 50,
+        "y": 16.8,
+        "l": 30.9,
+        "h": 81.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        63,
+        41
+      ],
+      "cadrage_css": "63% 41%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.94,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.7,
+          "ton": "sombre",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "haut",
+          "score": 0.61,
+          "ton": "sombre",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "droite",
+          "score": 0.5,
+          "ton": "sombre",
+          "recouvre_sujet": 0.43
+        }
+      ],
+      "qualite": {
+        "nettete": 10.8,
+        "bruit": 0.46,
+        "compression": 1.56,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "2279587a7b73f9f3",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme gauche/bas"
+      ]
+    },
+    {
+      "fichier": "stages-formations-5.jpg",
+      "nom": "stages-formations-5",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 191409,
+      "transparence": false,
+      "sujet": {
+        "x": 44.8,
+        "y": 4.4,
+        "l": 47.7,
+        "h": 76.6,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        69,
+        45
+      ],
+      "cadrage_css": "69% 45%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.92,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.71,
+          "ton": "sombre",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "haut",
+          "score": 0.63,
+          "ton": "sombre",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "droite",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0.62
+        }
+      ],
+      "qualite": {
+        "nettete": 13.2,
+        "bruit": 0.51,
+        "compression": 1.59,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "fb3c6ced797c1975",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "compression visible",
+        "calme gauche/bas"
+      ]
+    },
+    {
+      "fichier": "stages-formations-6.jpg",
+      "nom": "stages-formations-6",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 240738,
+      "transparence": false,
+      "sujet": {
+        "x": 21.6,
+        "y": 0.7,
+        "l": 73,
+        "h": 88.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        36
+      ],
+      "cadrage_css": "54% 36%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.39,
+          "ton": "sombre",
+          "recouvre_sujet": 0.77
+        },
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "bas",
+          "score": 0.03,
+          "ton": "sombre",
+          "recouvre_sujet": 0.5
+        }
+      ],
+      "qualite": {
+        "nettete": 29.1,
+        "bruit": 0.76,
+        "compression": 1.16,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "10717072b39195a5",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "stages-formations-7.jpg",
+      "nom": "stages-formations-7",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 151147,
+      "transparence": false,
+      "sujet": {
+        "x": 53.1,
+        "y": 11.1,
+        "l": 33,
+        "h": 52.9,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        70,
+        39
+      ],
+      "cadrage_css": "70% 39%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.82,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "bas",
+          "score": 0.56,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 18.6,
+        "bruit": 0.45,
+        "compression": 1.5,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "8949ac8c5cd65a19",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "compression visible",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "stages-formations-8.jpg",
+      "nom": "stages-formations-8",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 323361,
+      "transparence": false,
+      "sujet": {
+        "x": 38.1,
+        "y": 43.8,
+        "l": 6.6,
+        "h": 13.1,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        41,
+        49
+      ],
+      "cadrage_css": "41% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.62,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.58,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.01
+        }
+      ],
+      "qualite": {
+        "nettete": 26.4,
+        "bruit": 0.57,
+        "compression": 1.34,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0541c9c197a71701",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "stages-formations-9.jpg",
+      "nom": "stages-formations-9",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 235636,
+      "transparence": false,
+      "sujet": {
+        "x": 18,
+        "y": 38.1,
+        "l": 31.6,
+        "h": 49.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        35,
+        54
+      ],
+      "cadrage_css": "35% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.74,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.62,
+          "ton": "sombre",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "droite",
+          "score": 0.62,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.6,
+          "ton": "sombre",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 11.2,
+        "bruit": 0.71,
+        "compression": 1.48,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "70707878f8fc6411",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "stages-formations-10.jpg",
+      "nom": "stages-formations-10",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 265682,
+      "transparence": false,
+      "sujet": {
+        "x": 38.6,
+        "y": 35.7,
+        "l": 36.3,
+        "h": 57.6,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        57,
+        52
+      ],
+      "cadrage_css": "57% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.91,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.84,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.47,
+          "ton": "moyen",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 18.3,
+        "bruit": 0.66,
+        "compression": 1.39,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e0e0e2e2d8c8c8c6",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "stages-formations-11.jpg",
+      "nom": "stages-formations-11",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 319307,
+      "transparence": false,
+      "sujet": {
+        "x": 10.1,
+        "y": 21.4,
+        "l": 34.7,
+        "h": 78.6,
+        "source": "corps"
+      },
+      "visages": 3,
+      "cadrage": [
+        55,
+        48
+      ],
+      "cadrage_css": "55% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.74,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 23.8,
+        "bruit": 0.83,
+        "compression": 1.26,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c8b24160365e5636",
+      "drapeaux": [
+        "autre",
+        "3 visages",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "propos-panoptikum-puppets-theatre.jpg",
+      "nom": "propos-panoptikum-puppets-theatre",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 308359,
+      "transparence": false,
+      "sujet": {
+        "x": 47.3,
+        "y": 24.8,
+        "l": 43.5,
+        "h": 42.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        67,
+        43
+      ],
+      "cadrage_css": "67% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.45,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.23,
+          "ton": "sombre",
+          "recouvre_sujet": 0.32
+        }
+      ],
+      "qualite": {
+        "nettete": 16.9,
+        "bruit": 0.68,
+        "compression": 1.37,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f3e4fc7ce4e0f0f0",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "18-29-novembre-2014.jpg",
+      "nom": "18-29-novembre-2014",
+      "drapeau": "autre",
+      "largeur": 1222,
+      "hauteur": 1680,
+      "ratio": "0.73",
+      "ratio_valeur": 0.727,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 1020187,
+      "transparence": false,
+      "sujet": {
+        "x": 7.3,
+        "y": 8.3,
+        "l": 86.2,
+        "h": 82.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        47
+      ],
+      "cadrage_css": "51% 47%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "sombre",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "sombre",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 11.7,
+        "bruit": 0.63,
+        "compression": 1.02,
+        "faible": true,
+        "raisons": [
+          "1222 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "71f8fcd8d8dad839",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "nuit-sans-sommeil-2.jpg",
+      "nom": "nuit-sans-sommeil-2",
+      "drapeau": "autre",
+      "largeur": 960,
+      "hauteur": 355,
+      "ratio": "2.7",
+      "ratio_valeur": 2.704,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 24040,
+      "transparence": false,
+      "sujet": {
+        "x": 30.4,
+        "y": 5.7,
+        "l": 67.8,
+        "h": 88.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        40
+      ],
+      "cadrage_css": "51% 40%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.75,
+          "ton": "sombre",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.62,
+          "ton": "sombre",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "droite",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0.84
+        }
+      ],
+      "qualite": {
+        "nettete": 63.7,
+        "bruit": 0.49,
+        "compression": 1.21,
+        "faible": true,
+        "raisons": [
+          "960 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Une Nuit Sans Sommeil · Lionel Estève · Zoë-Louise Estève · Jean-Michel Distexhe · March 23d, 1pm · EMPTY GALLERY",
+        "blocs": 6,
+        "surface": 6.1,
+        "details": [
+          {
+            "texte": "Une Nuit Sans Sommeil",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Lionel Estève",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Zoë-Louise Estève",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Jean-Michel Distexhe",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "March 23d, 1pm",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "EMPTY GALLERY",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "96cc9cbcdc3cac56",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "hamlet-froid-panoptikum1.jpg",
+      "nom": "hamlet-froid-panoptikum1",
+      "drapeau": "autre",
+      "largeur": 1280,
+      "hauteur": 720,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 49191,
+      "transparence": false,
+      "sujet": {
+        "x": 47.6,
+        "y": 15,
+        "l": 14.7,
+        "h": 34.5,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        55,
+        30
+      ],
+      "cadrage_css": "55% 30%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.86,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.85,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.82,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.76,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 3.6,
+        "bruit": 0.15,
+        "compression": 1.54,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "09696a62e0646c32",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "floue",
+        "compression visible",
+        "calme haut/droite/gauche/bas"
+      ]
+    },
+    {
+      "fichier": "maxresdefault.jpg",
+      "nom": "maxresdefault",
+      "drapeau": "autre",
+      "largeur": 1024,
+      "hauteur": 576,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 34274,
+      "transparence": false,
+      "sujet": {
+        "x": 0.1,
+        "y": 0.1,
+        "l": 47.7,
+        "h": 95.4,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        36,
+        25
+      ],
+      "cadrage_css": "36% 25%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.42
+        }
+      ],
+      "qualite": {
+        "nettete": 12,
+        "bruit": 0.27,
+        "compression": 1.67,
+        "faible": true,
+        "raisons": [
+          "1024 px de large",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "91cdd43434f4f47c",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "petite",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "hqdefault.jpg",
+      "nom": "hqdefault",
+      "drapeau": "autre",
+      "largeur": 480,
+      "hauteur": 360,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 19456,
+      "transparence": false,
+      "sujet": {
+        "x": 22.4,
+        "y": 29.6,
+        "l": 27.2,
+        "h": 57.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        57
+      ],
+      "cadrage_css": "43% 57%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "gauche",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.25
+        }
+      ],
+      "qualite": {
+        "nettete": 47.7,
+        "bruit": 0.7,
+        "compression": 1.34,
+        "faible": true,
+        "raisons": [
+          "480 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Het was een mooie verrassing die ik · niet verwacht had in La Samaritaine.",
+        "blocs": 2,
+        "surface": 5,
+        "details": [
+          {
+            "texte": "Het was een mooie verrassing die ik",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "niet verwacht had in La Samaritaine.",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "b0b0b8f2f3e3f39a",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "comedie-musicale-marionnettique.jpg",
+      "nom": "comedie-musicale-marionnettique",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1330,
+      "ratio": "3:2",
+      "ratio_valeur": 1.504,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 214269,
+      "transparence": false,
+      "sujet": {
+        "x": 28.2,
+        "y": 19.5,
+        "l": 37.5,
+        "h": 80.5,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        50,
+        42
+      ],
+      "cadrage_css": "50% 42%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.73,
+          "ton": "sombre",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "gauche",
+          "score": 0.68,
+          "ton": "sombre",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "haut",
+          "score": 0.51,
+          "ton": "sombre",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "bas",
+          "score": 0.47,
+          "ton": "sombre",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 41.4,
+        "bruit": 0.61,
+        "compression": 1.2,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0c725230327a32f0",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme droite/gauche"
+      ]
+    },
+    {
+      "fichier": "comedie-musicale-marionnettique-2.jpg",
+      "nom": "comedie-musicale-marionnettique-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1330,
+      "ratio": "3:2",
+      "ratio_valeur": 1.504,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 206412,
+      "transparence": false,
+      "sujet": {
+        "x": 23.2,
+        "y": 27.7,
+        "l": 63,
+        "h": 72.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        49
+      ],
+      "cadrage_css": "52% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.77,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.67,
+          "ton": "sombre",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "droite",
+          "score": 0.6,
+          "ton": "sombre",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 13.7,
+        "bruit": 0.5,
+        "compression": 1.47,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "5a5a3174706cf668",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "comedie-musicale-marionnettique-3.jpg",
+      "nom": "comedie-musicale-marionnettique-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1330,
+      "ratio": "3:2",
+      "ratio_valeur": 1.504,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 318288,
+      "transparence": false,
+      "sujet": {
+        "x": 25.1,
+        "y": 17.6,
+        "l": 50.4,
+        "h": 34.7,
+        "source": "visage"
+      },
+      "visages": 3,
+      "cadrage": [
+        50,
+        33
+      ],
+      "cadrage_css": "50% 33%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.74,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "bas",
+          "score": 0.68,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.53,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "haut",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0.25
+        }
+      ],
+      "qualite": {
+        "nettete": 19.5,
+        "bruit": 0.85,
+        "compression": 1.36,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "28a4f4c474f4f4fc",
+      "drapeaux": [
+        "autre",
+        "3 visages",
+        "calme gauche/bas"
+      ]
+    },
+    {
+      "fichier": "comedie-musicale-marionnettique-4.jpg",
+      "nom": "comedie-musicale-marionnettique-4",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1330,
+      "ratio": "3:2",
+      "ratio_valeur": 1.504,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 258136,
+      "transparence": false,
+      "sujet": {
+        "x": 25.4,
+        "y": 55.3,
+        "l": 33,
+        "h": 44.5,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        51,
+        69
+      ],
+      "cadrage_css": "51% 69%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.9,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.79,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.76,
+          "ton": "sombre",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "bas",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.33
+        }
+      ],
+      "qualite": {
+        "nettete": 31.4,
+        "bruit": 0.76,
+        "compression": 1.24,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "10523139b07060a0",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme haut/droite/gauche"
+      ]
+    },
+    {
+      "fichier": "comedie-musicale-marionnettique-5.jpg",
+      "nom": "comedie-musicale-marionnettique-5",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1330,
+      "ratio": "3:2",
+      "ratio_valeur": 1.504,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 265175,
+      "transparence": false,
+      "sujet": {
+        "x": 27.4,
+        "y": 25.9,
+        "l": 22,
+        "h": 37.7,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        38,
+        43
+      ],
+      "cadrage_css": "38% 43%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.91,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "droite",
+          "score": 0.84,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.84,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.8,
+          "ton": "sombre",
+          "recouvre_sujet": 0.12
+        }
+      ],
+      "qualite": {
+        "nettete": 14,
+        "bruit": 0.77,
+        "compression": 1.48,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "9148b17160f2f071",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "compression visible",
+        "calme haut/droite/bas/gauche"
+      ]
+    },
+    {
+      "fichier": "comedie-musicale-marionnettique-6.jpg",
+      "nom": "comedie-musicale-marionnettique-6",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1330,
+      "ratio": "3:2",
+      "ratio_valeur": 1.504,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 316137,
+      "transparence": false,
+      "sujet": {
+        "x": 26.2,
+        "y": 7,
+        "l": 41.8,
+        "h": 79.1,
+        "source": "corps"
+      },
+      "visages": 3,
+      "cadrage": [
+        43,
+        41
+      ],
+      "cadrage_css": "43% 41%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.68,
+          "ton": "sombre",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "haut",
+          "score": 0.58,
+          "ton": "sombre",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "gauche",
+          "score": 0.57,
+          "ton": "sombre",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0.25
+        }
+      ],
+      "qualite": {
+        "nettete": 43.4,
+        "bruit": 0.66,
+        "compression": 1.28,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "505249f8b231a89e",
+      "drapeaux": [
+        "autre",
+        "3 visages",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "comedie-musicale-marionnettique-7.jpg",
+      "nom": "comedie-musicale-marionnettique-7",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1330,
+      "ratio": "3:2",
+      "ratio_valeur": 1.504,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 211526,
+      "transparence": false,
+      "sujet": {
+        "x": 33.9,
+        "y": 1.5,
+        "l": 21.2,
+        "h": 77.4,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        47,
+        21
+      ],
+      "cadrage_css": "47% 21%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.85,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.61,
+          "ton": "sombre",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "bas",
+          "score": 0.54,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "haut",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 23.6,
+        "bruit": 0.58,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "b4b0a0a0e4d0e020",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "comedie-musicale-marionnettique-8.jpg",
+      "nom": "comedie-musicale-marionnettique-8",
+      "drapeau": "autre",
+      "largeur": 1250,
+      "hauteur": 851,
+      "ratio": "3:2",
+      "ratio_valeur": 1.469,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 422143,
+      "transparence": false,
+      "sujet": {
+        "x": 23.7,
+        "y": 52.2,
+        "l": 16.7,
+        "h": 44.1,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        32,
+        65
+      ],
+      "cadrage_css": "32% 65%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 91.3,
+        "bruit": 0.77,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "1250 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "André Heurot · © www.ahenrot.net",
+        "blocs": 2,
+        "surface": 0.7,
+        "details": [
+          {
+            "texte": "André Heurot",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "© www.ahenrot.net",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "5d59595d59693131",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "comedie-musicale-marionnettique-9.jpg",
+      "nom": "comedie-musicale-marionnettique-9",
+      "drapeau": "autre",
+      "largeur": 1250,
+      "hauteur": 851,
+      "ratio": "3:2",
+      "ratio_valeur": 1.469,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 378094,
+      "transparence": false,
+      "sujet": {
+        "x": 17.6,
+        "y": 18.6,
+        "l": 78.7,
+        "h": 78.3,
+        "source": "corps"
+      },
+      "visages": 3,
+      "cadrage": [
+        55,
+        41
+      ],
+      "cadrage_css": "55% 41%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "gauche",
+          "score": 0.05,
+          "ton": "sombre",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "sombre",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.71
+        }
+      ],
+      "qualite": {
+        "nettete": 91.6,
+        "bruit": 0.57,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "1250 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "© www.ahenrot.net",
+        "blocs": 1,
+        "surface": 0.2,
+        "details": [
+          {
+            "texte": "© www.ahenrot.net",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "454553564e464765",
+      "drapeaux": [
+        "autre",
+        "3 visages",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "comedie-musicale-marionnettique-10.jpg",
+      "nom": "comedie-musicale-marionnettique-10",
+      "drapeau": "autre",
+      "largeur": 1250,
+      "hauteur": 725,
+      "ratio": "1.72",
+      "ratio_valeur": 1.724,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 494724,
+      "transparence": false,
+      "sujet": {
+        "x": 28.9,
+        "y": 15.8,
+        "l": 47.2,
+        "h": 80.5,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        53,
+        40
+      ],
+      "cadrage_css": "53% 40%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "sombre",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "bas",
+          "score": 0.05,
+          "ton": "sombre",
+          "recouvre_sujet": 0.42
+        }
+      ],
+      "qualite": {
+        "nettete": 91.6,
+        "bruit": 0.97,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1250 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "© www.ahenrot.net",
+        "blocs": 1,
+        "surface": 0.2,
+        "details": [
+          {
+            "texte": "© www.ahenrot.net",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "5d6d6d6965275149",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "comedie-musicale-marionnettique-11.jpg",
+      "nom": "comedie-musicale-marionnettique-11",
+      "drapeau": "autre",
+      "largeur": 1240,
+      "hauteur": 712,
+      "ratio": "16:9",
+      "ratio_valeur": 1.742,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 313472,
+      "transparence": false,
+      "sujet": {
+        "x": 47.1,
+        "y": 26.7,
+        "l": 37.9,
+        "h": 33.4,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        66,
+        42
+      ],
+      "cadrage_css": "66% 42%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.26,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 91.1,
+        "bruit": 0.82,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "1240 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "André Heurot · © www.ahenrot.net",
+        "blocs": 2,
+        "surface": 0.8,
+        "details": [
+          {
+            "texte": "André Heurot",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "© www.ahenrot.net",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "7145456751654d69",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "comedie-musicale-marionnettique-12.jpg",
+      "nom": "comedie-musicale-marionnettique-12",
+      "drapeau": "autre",
+      "largeur": 643,
+      "hauteur": 897,
+      "ratio": "0.72",
+      "ratio_valeur": 0.717,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 288685,
+      "transparence": false,
+      "sujet": {
+        "x": 15.4,
+        "y": 27.5,
+        "l": 70.7,
+        "h": 50,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        46
+      ],
+      "cadrage_css": "50% 46%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "sombre",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "haut",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 67.7,
+        "bruit": 0.65,
+        "compression": 0.92,
+        "faible": true,
+        "raisons": [
+          "643 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "AINSI PARLA MUNCHHAUSEN · www.panoptikumtheatre.com",
+        "blocs": 2,
+        "surface": 6.5,
+        "details": [
+          {
+            "texte": "AINSI PARLA MUNCHHAUSEN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "www.panoptikumtheatre.com",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "8ab279caf2f83168",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "18-29-novembre-2014-2.jpg",
+      "nom": "18-29-novembre-2014-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 291924,
+      "transparence": false,
+      "sujet": {
+        "x": 42,
+        "y": 4.6,
+        "l": 27.3,
+        "h": 86.4,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        43,
+        34
+      ],
+      "cadrage_css": "43% 34%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.39,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "sombre",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 33.9,
+        "bruit": 0.72,
+        "compression": 1.16,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "547069d9e9e992b6",
+      "drapeaux": [
+        "autre",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "18-29-novembre-2014-3.jpg",
+      "nom": "18-29-novembre-2014-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 182817,
+      "transparence": false,
+      "sujet": {
+        "x": 54.5,
+        "y": 0,
+        "l": 45.5,
+        "h": 94.2,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        84,
+        43
+      ],
+      "cadrage_css": "84% 43%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.63,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "sombre",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 0.94
+        }
+      ],
+      "qualite": {
+        "nettete": 18.5,
+        "bruit": 0.54,
+        "compression": 1.21,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "20b2b27272717271",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "18-29-novembre-2014-4.jpg",
+      "nom": "18-29-novembre-2014-4",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 336761,
+      "transparence": false,
+      "sujet": {
+        "x": 33.9,
+        "y": 0,
+        "l": 44.2,
+        "h": 70.7,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        56,
+        28
+      ],
+      "cadrage_css": "56% 28%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "droite",
+          "score": 0.23,
+          "ton": "sombre",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.11
+        }
+      ],
+      "qualite": {
+        "nettete": 23.7,
+        "bruit": 0.46,
+        "compression": 1.21,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "1292909c8c2c9091",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "18-29-novembre-2014-5.jpg",
+      "nom": "18-29-novembre-2014-5",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 162181,
+      "transparence": false,
+      "sujet": {
+        "x": 43.3,
+        "y": 39.9,
+        "l": 22.2,
+        "h": 29.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        49
+      ],
+      "cadrage_css": "54% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.99,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.78,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "gauche",
+          "score": 0.74,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        }
+      ],
+      "qualite": {
+        "nettete": 9.2,
+        "bruit": 0.27,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "3011061839f0e001",
+      "drapeaux": [
+        "autre",
+        "calme haut/droite/gauche"
+      ]
+    },
+    {
+      "fichier": "18-29-novembre-2014-6.jpg",
+      "nom": "18-29-novembre-2014-6",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 572522,
+      "transparence": false,
+      "sujet": {
+        "x": 62.9,
+        "y": 30.1,
+        "l": 36.5,
+        "h": 69.8,
+        "source": "corps"
+      },
+      "visages": 4,
+      "cadrage": [
+        47,
+        47
+      ],
+      "cadrage_css": "47% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.08,
+          "ton": "sombre",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.64
+        }
+      ],
+      "qualite": {
+        "nettete": 28.9,
+        "bruit": 1.14,
+        "compression": 1.19,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c0d8666a95954a5c",
+      "drapeaux": [
+        "autre",
+        "4 visages"
+      ]
+    },
+    {
+      "fichier": "18-29-novembre-2014-7.jpg",
+      "nom": "18-29-novembre-2014-7",
+      "drapeau": "autre",
+      "largeur": 1343,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.672,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 261453,
+      "transparence": false,
+      "sujet": {
+        "x": 28.5,
+        "y": 43.5,
+        "l": 43.9,
+        "h": 46.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        64
+      ],
+      "cadrage_css": "50% 64%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.85,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.74,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.61,
+          "ton": "sombre",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.53,
+          "ton": "sombre",
+          "recouvre_sujet": 0.31
+        }
+      ],
+      "qualite": {
+        "nettete": 22.7,
+        "bruit": 0.57,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "fefce7d9f8e6ab19",
+      "drapeaux": [
+        "autre",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "king.jpg",
+      "nom": "king",
+      "drapeau": "autre",
+      "largeur": 1343,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.672,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 161374,
+      "transparence": false,
+      "sujet": {
+        "x": 32.4,
+        "y": 10.3,
+        "l": 30.9,
+        "h": 22.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        21
+      ],
+      "cadrage_css": "48% 21%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.97,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.91,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "droite",
+          "score": 0.68,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "haut",
+          "score": 0.53,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 6.9,
+        "bruit": 0.35,
+        "compression": 0.88,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "39f9b9785c391004",
+      "drapeaux": [
+        "autre",
+        "calme bas/gauche/droite"
+      ]
+    },
+    {
+      "fichier": "18-29-novembre-2014-8.jpg",
+      "nom": "18-29-novembre-2014-8",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 277137,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 3,
+        "l": 100,
+        "h": 97,
+        "source": "visage"
+      },
+      "visages": 4,
+      "cadrage": [
+        41,
+        61
+      ],
+      "cadrage_css": "41% 61%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "sombre",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 7.2,
+        "bruit": 0.45,
+        "compression": 1.48,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "d16626b66ac9c9f1",
+      "drapeaux": [
+        "autre",
+        "4 visages",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "maxresdefault-2.jpg",
+      "nom": "maxresdefault-2",
+      "drapeau": "autre",
+      "largeur": 1280,
+      "hauteur": 720,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 43217,
+      "transparence": false,
+      "sujet": {
+        "x": 44.7,
+        "y": 4.9,
+        "l": 40.2,
+        "h": 94.4,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        48,
+        39
+      ],
+      "cadrage_css": "48% 39%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.75,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.68,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "bas",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 8.7,
+        "bruit": 0.24,
+        "compression": 1.34,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "32522230787a68e0",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "calme gauche/haut"
+      ]
+    },
+    {
+      "fichier": "18-29-novembre-2014-9.png",
+      "nom": "18-29-novembre-2014-9",
+      "drapeau": "autre",
+      "largeur": 637,
+      "hauteur": 891,
+      "ratio": "0.71",
+      "ratio_valeur": 0.715,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 219282,
+      "transparence": true,
+      "sujet": {
+        "x": 19.6,
+        "y": 9.1,
+        "l": 60.6,
+        "h": 58.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        47
+      ],
+      "cadrage_css": "49% 47%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.7,
+          "ton": "sombre",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "gauche",
+          "score": 0.64,
+          "ton": "sombre",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "haut",
+          "score": 0.56,
+          "ton": "sombre",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "bas",
+          "score": 0.51,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        }
+      ],
+      "qualite": {
+        "nettete": 58.3,
+        "bruit": 0.31,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "637 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "THE KING · Devine où je te dévore · Panoptikum Puppets & Theatre",
+        "blocs": 3,
+        "surface": 6.4,
+        "details": [
+          {
+            "texte": "THE KING",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Devine où je te dévore",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Panoptikum Puppets & Theatre",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "3573614e58697012",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "g-o-g.jpg",
+      "nom": "g-o-g",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 283965,
+      "transparence": false,
+      "sujet": {
+        "x": 44.9,
+        "y": 0,
+        "l": 14.3,
+        "h": 28.1,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        52,
+        9
+      ],
+      "cadrage_css": "52% 9%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.45,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "sombre",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "droite",
+          "score": 0.35,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 40.9,
+        "bruit": 1.13,
+        "compression": 1.15,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "32d9d9e1d9d1b4bc",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "g-o-g-2.jpg",
+      "nom": "g-o-g-2",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 173244,
+      "transparence": false,
+      "sujet": {
+        "x": 20.1,
+        "y": 23,
+        "l": 52.4,
+        "h": 51.6,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        46,
+        45
+      ],
+      "cadrage_css": "46% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.89,
+          "ton": "sombre",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "droite",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "gauche",
+          "score": 0.44,
+          "ton": "sombre",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        }
+      ],
+      "qualite": {
+        "nettete": 28.1,
+        "bruit": 0.36,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "200832b2b3e2d696",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "g-o-g-3.jpg",
+      "nom": "g-o-g-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1277,
+      "ratio": "16:10",
+      "ratio_valeur": 1.566,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 572482,
+      "transparence": false,
+      "sujet": {
+        "x": 38.9,
+        "y": 6.8,
+        "l": 38.8,
+        "h": 93,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        58,
+        35
+      ],
+      "cadrage_css": "58% 35%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "sombre",
+          "recouvre_sujet": 0.41
+        }
+      ],
+      "qualite": {
+        "nettete": 37.4,
+        "bruit": 1.58,
+        "compression": 1.24,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f979323c1c4e66e6",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "g-o-g-4.jpg",
+      "nom": "g-o-g-4",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 24701,
+      "transparence": false,
+      "sujet": {
+        "x": 39.7,
+        "y": 27.9,
+        "l": 20.6,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        42
+      ],
+      "cadrage_css": "50% 42%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 1,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 1,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.99,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 0,
+        "bruit": 0,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0000000000000000",
+      "drapeaux": [
+        "autre",
+        "floue",
+        "calme gauche/droite/bas/haut"
+      ]
+    },
+    {
+      "fichier": "g-o-g-5.jpg",
+      "nom": "g-o-g-5",
+      "drapeau": "autre",
+      "largeur": 1545,
+      "hauteur": 1080,
+      "ratio": "1.43",
+      "ratio_valeur": 1.431,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 215986,
+      "transparence": false,
+      "sujet": {
+        "x": 41.9,
+        "y": 4.6,
+        "l": 37.7,
+        "h": 92.9,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        61,
+        32
+      ],
+      "cadrage_css": "61% 32%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.74,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "sombre",
+          "recouvre_sujet": 0.46
+        }
+      ],
+      "qualite": {
+        "nettete": 12.9,
+        "bruit": 0.44,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c9d95c3c3cc6d2d3",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "g-o-g-6.jpg",
+      "nom": "g-o-g-6",
+      "drapeau": "autre",
+      "largeur": 720,
+      "hauteur": 960,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 444123,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 23.6,
+        "l": 95.8,
+        "h": 76.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        54
+      ],
+      "cadrage_css": "39% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "moyen",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "droite",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.76
+        }
+      ],
+      "qualite": {
+        "nettete": 52.5,
+        "bruit": 0.52,
+        "compression": 1.66,
+        "faible": true,
+        "raisons": [
+          "720 px de large",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "a0c6e32161632213",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "g-o-g-7.jpg",
+      "nom": "g-o-g-7",
+      "drapeau": "autre",
+      "largeur": 822,
+      "hauteur": 832,
+      "ratio": "1:1",
+      "ratio_valeur": 0.988,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 347333,
+      "transparence": false,
+      "sujet": {
+        "x": 37,
+        "y": 2.4,
+        "l": 47.1,
+        "h": 91.5,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        63,
+        27
+      ],
+      "cadrage_css": "63% 27%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.58,
+          "ton": "sombre",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "haut",
+          "score": 0.51,
+          "ton": "sombre",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0.13,
+          "ton": "sombre",
+          "recouvre_sujet": 0.55
+        }
+      ],
+      "qualite": {
+        "nettete": 10.8,
+        "bruit": 0.5,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "822 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "2918b02ccccaeccc",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "maxresdefault-3.jpg",
+      "nom": "maxresdefault-3",
+      "drapeau": "autre",
+      "largeur": 1280,
+      "hauteur": 720,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 24339,
+      "transparence": false,
+      "sujet": {
+        "x": 24.1,
+        "y": 14.4,
+        "l": 42.9,
+        "h": 57.2,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        47,
+        36
+      ],
+      "cadrage_css": "47% 36%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.87,
+          "ton": "sombre",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "gauche",
+          "score": 0.71,
+          "ton": "sombre",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "droite",
+          "score": 0.68,
+          "ton": "sombre",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.58,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 5,
+        "bruit": 0.13,
+        "compression": 2.04,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0333333249ccce41",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "floue",
+        "compression visible",
+        "calme haut/gauche/droite"
+      ]
+    },
+    {
+      "fichier": "seule-scene-alex-geraci.jpg",
+      "nom": "seule-scene-alex-geraci",
+      "drapeau": "oeuvre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 209490,
+      "transparence": false,
+      "sujet": {
+        "x": 2.6,
+        "y": 10.4,
+        "l": 97,
+        "h": 72.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        44
+      ],
+      "cadrage_css": "52% 44%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "sombre",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "gauche",
+          "score": 0.57,
+          "ton": "sombre",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "droite",
+          "score": 0.51,
+          "ton": "sombre",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "haut",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0.68
+        }
+      ],
+      "qualite": {
+        "nettete": 12.9,
+        "bruit": 0.46,
+        "compression": 1.31,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "3068cc8e92c67000",
+      "drapeaux": [
+        "oeuvre",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "b-u-w-k.png",
+      "nom": "b-u-w-k",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 1077440,
+      "transparence": false,
+      "sujet": {
+        "x": 41.4,
+        "y": 49.6,
+        "l": 18,
+        "h": 18,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        50,
+        57
+      ],
+      "cadrage_css": "50% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 1,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.84,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.77,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "sombre",
+          "recouvre_sujet": 0.01
+        }
+      ],
+      "qualite": {
+        "nettete": 8.1,
+        "bruit": 0.24,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "000000046a696940",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme haut/droite/gauche/bas"
+      ]
+    },
+    {
+      "fichier": "seule-scene-alex-geraci-2.png",
+      "nom": "seule-scene-alex-geraci-2",
+      "drapeau": "oeuvre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 897719,
+      "transparence": false,
+      "sujet": {
+        "x": 26.7,
+        "y": 46.7,
+        "l": 13.3,
+        "h": 39.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        61
+      ],
+      "cadrage_css": "37% 61%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 1,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.95,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.8,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "bas",
+          "score": 0.8,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 5.3,
+        "bruit": 0.21,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "008010604a6a6840",
+      "drapeaux": [
+        "oeuvre",
+        "floue",
+        "calme haut/droite/gauche/bas"
+      ]
+    },
+    {
+      "fichier": "seule-scene-alex-geraci-3.png",
+      "nom": "seule-scene-alex-geraci-3",
+      "drapeau": "oeuvre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 3252299,
+      "transparence": false,
+      "sujet": {
+        "x": 41.2,
+        "y": 48.5,
+        "l": 16.2,
+        "h": 19.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        58
+      ],
+      "cadrage_css": "50% 58%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.79,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.66,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.63,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0.01
+        }
+      ],
+      "qualite": {
+        "nettete": 23.8,
+        "bruit": 1.69,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "707144e970b03371",
+      "drapeaux": [
+        "oeuvre",
+        "calme haut/droite"
+      ]
+    },
+    {
+      "fichier": "seule-scene-alex-geraci-4.png",
+      "nom": "seule-scene-alex-geraci-4",
+      "drapeau": "oeuvre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 3215607,
+      "transparence": false,
+      "sujet": {
+        "x": 17.9,
+        "y": 0,
+        "l": 64.6,
+        "h": 64.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        42
+      ],
+      "cadrage_css": "50% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.8,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "haut",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "gauche",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 11.2,
+        "bruit": 0.69,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d4d6544505070307",
+      "drapeaux": [
+        "oeuvre",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "seule-scene-alex-geraci-5.png",
+      "nom": "seule-scene-alex-geraci-5",
+      "drapeau": "oeuvre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 2889698,
+      "transparence": false,
+      "sujet": {
+        "x": 31.7,
+        "y": 11,
+        "l": 35.9,
+        "h": 35.4,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        50,
+        26
+      ],
+      "cadrage_css": "50% 26%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.81,
+          "ton": "sombre",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "droite",
+          "score": 0.77,
+          "ton": "sombre",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "gauche",
+          "score": 0.61,
+          "ton": "sombre",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "bas",
+          "score": 0.56,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 35.9,
+        "bruit": 1.2,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "333269edf0726060",
+      "drapeaux": [
+        "oeuvre",
+        "visage",
+        "calme haut/droite"
+      ]
+    },
+    {
+      "fichier": "seule-scene-alex-geraci-6.png",
+      "nom": "seule-scene-alex-geraci-6",
+      "drapeau": "oeuvre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 1679262,
+      "transparence": false,
+      "sujet": {
+        "x": 42.4,
+        "y": 37.9,
+        "l": 20,
+        "h": 19.7,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        52,
+        46
+      ],
+      "cadrage_css": "52% 46%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 1,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.9,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.87,
+          "ton": "sombre",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "bas",
+          "score": 0.79,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 10.5,
+        "bruit": 0.85,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0000889671f81220",
+      "drapeaux": [
+        "oeuvre",
+        "visage",
+        "calme haut/gauche/droite/bas"
+      ]
+    },
+    {
+      "fichier": "seule-scene-alex-geraci-7.png",
+      "nom": "seule-scene-alex-geraci-7",
+      "drapeau": "oeuvre",
+      "largeur": 1414,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 1212097,
+      "transparence": true,
+      "sujet": {
+        "x": 21,
+        "y": 34.6,
+        "l": 58.9,
+        "h": 25.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        45
+      ],
+      "cadrage_css": "50% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "sombre",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "droite",
+          "score": 0.5,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.01
+        }
+      ],
+      "qualite": {
+        "nettete": 74.8,
+        "bruit": 0.37,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Blauwkus · 23/05 > 03/06/23 · Les Riches Claires · Alexandra Geraci et Jean-Michel Distexhe s'amusent à animer ce · qui nous anime. · (Théâtre d'animation mêlan",
+        "blocs": 13,
+        "surface": 18.3,
+        "details": [
+          {
+            "texte": "Blauwkus",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "23/05 > 03/06/23",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Les Riches Claires",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Alexandra Geraci et Jean-Michel Distexhe s'amusent à animer ce",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "qui nous anime.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "(Théâtre d'animation mêlant objets et marionnettes)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "UNE CRÉATION DE PANOPTIKUM PUPPETS & THÉÂTRE | IDÉE ET CONCEPTION ALEXANDRA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "GERACI ET JEAN-MICHEL DISTEXHE | AVEC ALEXANDRA GERACI | VISUEL © JM DISTEXHE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "CENTRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CULTUREL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AISEAU",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PRESLES",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "98e83068ccb0c484",
+      "drapeaux": [
+        "oeuvre",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "mr-fragile-mr-broos.jpg",
+      "nom": "mr-fragile-mr-broos",
+      "drapeau": "autre",
+      "largeur": 1430,
+      "hauteur": 1920,
+      "ratio": "3:4",
+      "ratio_valeur": 0.745,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 3944346,
+      "transparence": false,
+      "sujet": {
+        "x": 5.5,
+        "y": 13.3,
+        "l": 91.2,
+        "h": 80.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        42
+      ],
+      "cadrage_css": "49% 42%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.47,
+          "ton": "moyen",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.76
+        }
+      ],
+      "qualite": {
+        "nettete": 52,
+        "bruit": 3.67,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c80f372f23674f1f",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "diffusion-j-m-distexhe.jpg",
+      "nom": "diffusion-j-m-distexhe",
+      "drapeau": "autre",
+      "largeur": 1817,
+      "hauteur": 1212,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 1027719,
+      "transparence": false,
+      "sujet": {
+        "x": 59,
+        "y": 39.2,
+        "l": 12,
+        "h": 37.5,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        59,
+        50
+      ],
+      "cadrage_css": "59% 50%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.69,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.66,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.63,
+          "ton": "sombre",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 39,
+        "bruit": 1.09,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "3012f2a878f870e8",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme gauche/haut"
+      ]
+    },
+    {
+      "fichier": "diffusion-j-m-distexhe-2.jpg",
+      "nom": "diffusion-j-m-distexhe-2",
+      "drapeau": "autre",
+      "largeur": 1212,
+      "hauteur": 1817,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 2037118,
+      "transparence": false,
+      "sujet": {
+        "x": 21.3,
+        "y": 14.2,
+        "l": 55,
+        "h": 80.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        41
+      ],
+      "cadrage_css": "54% 41%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "gauche",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "bas",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0.33
+        }
+      ],
+      "qualite": {
+        "nettete": 17.9,
+        "bruit": 2.38,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1212 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "8599d86d4959d0b0",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "diffusion-j-m-distexhe-3.jpg",
+      "nom": "diffusion-j-m-distexhe-3",
+      "drapeau": "autre",
+      "largeur": 1817,
+      "hauteur": 1212,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 1691556,
+      "transparence": false,
+      "sujet": {
+        "x": 25.8,
+        "y": 0,
+        "l": 58.7,
+        "h": 88.5,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        55,
+        33
+      ],
+      "cadrage_css": "55% 33%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "sombre",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "sombre",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 0.59
+        }
+      ],
+      "qualite": {
+        "nettete": 27.6,
+        "bruit": 2.74,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "941818c8b4f4ecdc",
+      "drapeaux": [
+        "autre",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "diffusion-j-m-distexhe-4.jpg",
+      "nom": "diffusion-j-m-distexhe-4",
+      "drapeau": "autre",
+      "largeur": 1817,
+      "hauteur": 1212,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 1768449,
+      "transparence": false,
+      "sujet": {
+        "x": 8.8,
+        "y": 25,
+        "l": 16.2,
+        "h": 17.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        17,
+        34
+      ],
+      "cadrage_css": "17% 34%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.63,
+          "ton": "sombre",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "haut",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "bas",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.45,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 29.8,
+        "bruit": 2.32,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "3c3c383c9d963db1",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "diffusion-j-m-distexhe-5.jpg",
+      "nom": "diffusion-j-m-distexhe-5",
+      "drapeau": "autre",
+      "largeur": 1212,
+      "hauteur": 1817,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 909275,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 93,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        34,
+        39
+      ],
+      "cadrage_css": "34% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0.93
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.03,
+          "ton": "sombre",
+          "recouvre_sujet": 0.93
+        }
+      ],
+      "qualite": {
+        "nettete": 7.8,
+        "bruit": 0.75,
+        "compression": 0.98,
+        "faible": true,
+        "raisons": [
+          "1212 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "70b2fa5c0e8c67c7",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "diffusion-j-m-distexhe-6.jpg",
+      "nom": "diffusion-j-m-distexhe-6",
+      "drapeau": "autre",
+      "largeur": 1212,
+      "hauteur": 1817,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 1278629,
+      "transparence": false,
+      "sujet": {
+        "x": 9.9,
+        "y": 26.1,
+        "l": 55,
+        "h": 72.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        52
+      ],
+      "cadrage_css": "48% 52%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.44,
+          "ton": "sombre",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "gauche",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0.55
+        }
+      ],
+      "qualite": {
+        "nettete": 12.9,
+        "bruit": 2.11,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "1212 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "bfffffffdef97d27",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "diffusion-j-m-distexhe-7.jpg",
+      "nom": "diffusion-j-m-distexhe-7",
+      "drapeau": "autre",
+      "largeur": 1212,
+      "hauteur": 1817,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 1451671,
+      "transparence": false,
+      "sujet": {
+        "x": 7.5,
+        "y": 0,
+        "l": 89.6,
+        "h": 55.4,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        52,
+        17
+      ],
+      "cadrage_css": "52% 17%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.06,
+          "ton": "sombre",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "gauche",
+          "score": 0.05,
+          "ton": "sombre",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.9
+        }
+      ],
+      "qualite": {
+        "nettete": 27.1,
+        "bruit": 1.53,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "1212 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "ccdc526324300adb",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "diffusion-j-m-distexhe-8.jpg",
+      "nom": "diffusion-j-m-distexhe-8",
+      "drapeau": "autre",
+      "largeur": 1212,
+      "hauteur": 1817,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 1975973,
+      "transparence": false,
+      "sujet": {
+        "x": 44.2,
+        "y": 45.5,
+        "l": 26.2,
+        "h": 54.3,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        47,
+        59
+      ],
+      "cadrage_css": "47% 59%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.61,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.47,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 26.3,
+        "bruit": 2.14,
+        "compression": 0.98,
+        "faible": true,
+        "raisons": [
+          "1212 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "edc4e06197b61814",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "maxresdefault-4.jpg",
+      "nom": "maxresdefault-4",
+      "drapeau": "autre",
+      "largeur": 1280,
+      "hauteur": 720,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 43178,
+      "transparence": false,
+      "sujet": {
+        "x": 32.5,
+        "y": 27.5,
+        "l": 34.7,
+        "h": 71.7,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        59,
+        44
+      ],
+      "cadrage_css": "59% 44%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.81,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "haut",
+          "score": 0.7,
+          "ton": "sombre",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "bas",
+          "score": 0.51,
+          "ton": "sombre",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 15.2,
+        "bruit": 0.2,
+        "compression": 1.57,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "c1c5851307cd6fe6",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "compression visible",
+        "calme gauche/haut"
+      ]
+    },
+    {
+      "fichier": "s-z-panoptikum1.jpg",
+      "nom": "s-z-panoptikum1",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1335,
+      "ratio": "3:2",
+      "ratio_valeur": 1.498,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 191734,
+      "transparence": false,
+      "sujet": {
+        "x": 0.2,
+        "y": 6.7,
+        "l": 43.8,
+        "h": 76.1,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        51,
+        34
+      ],
+      "cadrage_css": "51% 34%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.76,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.58,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "bas",
+          "score": 0.57,
+          "ton": "sombre",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "gauche",
+          "score": 0.45,
+          "ton": "sombre",
+          "recouvre_sujet": 0.76
+        }
+      ],
+      "qualite": {
+        "nettete": 12.9,
+        "bruit": 0.5,
+        "compression": 1.49,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "cccc8c84d9717060",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "compression visible",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "s-z-panoptikum1-2.jpg",
+      "nom": "s-z-panoptikum1-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1335,
+      "ratio": "3:2",
+      "ratio_valeur": 1.498,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 183722,
+      "transparence": false,
+      "sujet": {
+        "x": 52.4,
+        "y": 39.1,
+        "l": 35.4,
+        "h": 33.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        62,
+        58
+      ],
+      "cadrage_css": "62% 58%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.88,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.78,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "bas",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 27.8,
+        "bruit": 0.45,
+        "compression": 1.4,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "969a9484b6f0e918",
+      "doublon_de": {
+        "fichier": "s-z-panoptikum1-4.jpg",
+        "type": "doublon",
+        "distance": 6,
+        "ressemblance": 1
+      },
+      "drapeaux": [
+        "autre",
+        "doublon de s-z-panoptikum1-4.jpg",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "s-z-panoptikum1-3.jpg",
+      "nom": "s-z-panoptikum1-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1335,
+      "ratio": "3:2",
+      "ratio_valeur": 1.498,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 250922,
+      "transparence": false,
+      "sujet": {
+        "x": 35.7,
+        "y": 0,
+        "l": 22,
+        "h": 43.5,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        47,
+        13
+      ],
+      "cadrage_css": "47% 13%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.67,
+          "ton": "sombre",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "gauche",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 39.4,
+        "bruit": 0.65,
+        "compression": 1.21,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "b535c9c2b1f0fe37",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "s-z-panoptikum1-4.jpg",
+      "nom": "s-z-panoptikum1-4",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1335,
+      "ratio": "3:2",
+      "ratio_valeur": 1.498,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 190357,
+      "transparence": false,
+      "sujet": {
+        "x": 51.6,
+        "y": 44,
+        "l": 35.4,
+        "h": 28.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        62,
+        59
+      ],
+      "cadrage_css": "62% 59%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.87,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.78,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.57,
+          "ton": "sombre",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "bas",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 29,
+        "bruit": 0.47,
+        "compression": 1.39,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "969adc84b6f0e924",
+      "drapeaux": [
+        "autre",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "s-z-panoptikum1-5.jpg",
+      "nom": "s-z-panoptikum1-5",
+      "drapeau": "autre",
+      "largeur": 1282,
+      "hauteur": 1920,
+      "ratio": "2:3",
+      "ratio_valeur": 0.668,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 1051900,
+      "transparence": false,
+      "sujet": {
+        "x": 32.6,
+        "y": 0,
+        "l": 51.3,
+        "h": 45.2,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        58,
+        16
+      ],
+      "cadrage_css": "58% 16%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.79,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.67,
+          "ton": "sombre",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "haut",
+          "score": 0.66,
+          "ton": "sombre",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "bas",
+          "score": 0.5,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 16.6,
+        "bruit": 1.23,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "113978a6d2dab207",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme gauche/droite/haut"
+      ]
+    },
+    {
+      "fichier": "maxresdefault-5.jpg",
+      "nom": "maxresdefault-5",
+      "drapeau": "autre",
+      "largeur": 1280,
+      "hauteur": 720,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 57652,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 5.3,
+        "l": 100,
+        "h": 88.4,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        49,
+        32
+      ],
+      "cadrage_css": "49% 32%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "haut",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "sombre",
+          "recouvre_sujet": 0.82
+        }
+      ],
+      "qualite": {
+        "nettete": 32,
+        "bruit": 0.43,
+        "compression": 1.39,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "949655b4b5996070",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "s-z-panoptikum1-6.jpg",
+      "nom": "s-z-panoptikum1-6",
+      "drapeau": "autre",
+      "largeur": 1200,
+      "hauteur": 628,
+      "ratio": "1.91",
+      "ratio_valeur": 1.911,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 59949,
+      "transparence": false,
+      "sujet": {
+        "x": 8.8,
+        "y": 25,
+        "l": 54.4,
+        "h": 33.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        40
+      ],
+      "cadrage_css": "37% 40%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.62,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "haut",
+          "score": 0.62,
+          "ton": "sombre",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 45.1,
+        "bruit": 0.57,
+        "compression": 1.46,
+        "faible": true,
+        "raisons": [
+          "1200 px de large",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "b362d29a59f1b222",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "panoptikum-puppets-theatre-diffusion.jpg",
+      "nom": "panoptikum-puppets-theatre-diffusion",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 618211,
+      "transparence": false,
+      "sujet": {
+        "x": 25.8,
+        "y": 16.9,
+        "l": 74.2,
+        "h": 82.6,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        63,
+        42
+      ],
+      "cadrage_css": "63% 42%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "haut",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.73
+        }
+      ],
+      "qualite": {
+        "nettete": 71.7,
+        "bruit": 1.04,
+        "compression": 1.14,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e1e5a5b19592e1eb",
+      "drapeaux": [
+        "autre",
+        "2 visages"
+      ]
+    }
+  ]
+}

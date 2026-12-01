@@ -1,0 +1,8 @@
+{
+  "siteActuel": "www.panoptikumtheatre.com",
+  "pagesTypes": ["/", "/spectacles", "/spectacles/salza", "/compagnie", "/stages", "/contact"],
+  "effets": ["fils", "perche", "ballon", "tournee"],
+  "grille": {
+    "dispenses": {}
+  }
+}
