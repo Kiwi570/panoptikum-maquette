@@ -135,13 +135,25 @@
      "budget": 5,
      "debut": "2026-12-02T01:00:00+01:00",
      "fin": "2026-12-02T01:05:00+01:00"
+    },
+    {
+     "etape": "audit complet après validation",
+     "budget": 10,
+     "debut": "2026-12-02T12:44:00+01:00",
+     "fin": "2026-12-02T13:35:00+01:00"
     }
    ],
-   "attentes": [],
+   "attentes": [
+    {
+     "pour": "mise en ligne et validation de la v2",
+     "debut": "2026-12-02T01:05:00+01:00",
+     "fin": "2026-12-02T12:40:00+01:00"
+    }
+   ],
    "allersRetours": 2,
    "modules": [],
    "audit": {
-    "niveau": "standard",
+    "niveau": "standard + passe des formats, puis complet après validation (0 échec)",
     "echecsPremierPassage": 8,
     "relances": 3,
     "corrections": [
