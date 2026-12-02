@@ -12,7 +12,7 @@
    "Forme hybride et autonome, le spectacle parle de survie, de territoire et d'innocence. Il est né de recherches sur la manipulation de cailloux et de marionnettes, menées par un animateur de cinéma, un marionnettiste et un plasticien : une rêverie inquiétante, drôle et universelle."
   ],
   "ouverture": "salza-creature",
-  "carte": "salza-portrait",
+  "carte": "salza-carte",
   "galerie": [
    "salza-fils",
    "accueil-salza",
@@ -232,7 +232,7 @@
    "Entre humour, poésie, objets et marionnettes, Blauwkus explore l'animation par une écriture visuelle, sensorielle et absurde. Un tableau vivant, étrange et surprenant, né d'une forme courte créée pour un M Cabaret en 2020."
   ],
   "ouverture": "blauwkus-bleu",
-  "carte": "blauwkus-fourrure",
+  "carte": "blauwkus-carte",
   "galerie": [
    "blauwkus-mains",
    "blauwkus-lumiere",

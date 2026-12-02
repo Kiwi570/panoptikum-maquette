@@ -1,7 +1,7 @@
-/* Accueil : plein cadre SALZA et logo suspendu, démarche, mots géants, répertoire sur la perche,
-   SALZA en plein écran, Mr Fragile et son ballon, presse, tournée, stage, appel aux programmateurs. */
+/* Accueil (v2) : ouverture SALZA avec la croix qui tient le logo, répertoire sur la perche, SALZA en plein écran,
+   Mr Fragile et son ballon à gonfler, presse, mots géants, démarche, tournée, appel avec le stage. */
 import { html } from '../../outils/gabarit.mjs';
-import { fils, carteSpectacle, carteBlokus, carteTournee, stats, appel } from '../gabarits/morceaux.mjs';
+import { carteSpectacle, carteBlokus, carteTournee, stats, appel, croix, souligne } from '../gabarits/morceaux.mjs';
 
 export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'accueil-salza-1280.webp' };
 
@@ -12,13 +12,17 @@ export default (c) => {
 <section class="hero ecran" id="debut">
   ${c.media({ nom: 'accueil-salza', alt: 'SALZA : une créature au pelage rose, couchée près d’un rocher, sous une lumière unique', cadrage: '52% 58%', cadrageMobile: '58% 60%', priorite: true, classe: 'hero-media', sizes: '100vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
   <div class="hero-contenu">
-    <div class="suspendu hero-logo" data-effet="fils" data-fils-force="1.3" data-fils-repos="1" data-grille="fil typo">
-      ${fils()}
-      <img src="/assets/images/logo-1000.webp" srcset="/assets/images/logo-480.webp 480w, /assets/images/logo-1000.webp 1000w" sizes="(max-width: 760px) 86vw, 560px" alt="Panoptikum Puppets &amp; Theatre" width="1000" height="101" data-iris-centre>
+    <div class="hero-pantin" data-effet="pantin" data-souris data-grille="manipuler fil typo">
+      ${croix('hero-croix')}
+      <span class="pantin-fil" aria-hidden="true" data-audit-ignorer></span><span class="pantin-fil pantin-fil--d" aria-hidden="true" data-audit-ignorer></span>
+      <div class="hero-logo" data-pantin-logo>
+        <img src="/assets/images/logo-1000.webp" srcset="/assets/images/logo-480.webp 480w, /assets/images/logo-1000.webp 1000w" sizes="(max-width: 760px) 86vw, 560px" alt="Panoptikum Puppets &amp; Theatre" width="1000" height="101" data-iris-centre>
+      </div>
+      <p class="hero-aide" aria-hidden="true">${c.t('accueil.hero.croix')}</p>
     </div>
     <h1 class="hero-titre titre-geant">
       <span class="ligne-masque"><span class="hero-ligne">${c.t('accueil.hero.titre1')}</span></span>
-      <span class="ligne-masque"><span class="hero-ligne mot-rouge">${c.t('accueil.hero.titre2')}</span></span>
+      <span class="ligne-masque"><span class="hero-ligne mot-rouge">${souligne(c.t('accueil.hero.titre2'))}</span></span>
       <span class="ligne-masque"><span class="hero-ligne">${c.t('accueil.hero.titre3')}</span></span>
     </h1>
     <p class="hero-intro masque-ecran-tres-bas" data-anime="gsap">${c.t('accueil.hero.texte')}</p>
@@ -28,29 +32,6 @@ export default (c) => {
       <p class="hero-info" data-info-cle>${c.t('accueil.hero.info')}</p>
     </div>
   </div>
-</section>
-
-<section class="demarche conteneur" id="demarche">
-  <div class="demarche-texte">
-    <p class="surtitre" data-anime>${c.t('accueil.demarche.surtitre')}</p>
-    <h2 class="titre-section" data-anime="lignes">${c.t('accueil.demarche.titre')}</h2>
-    <p class="chapo" data-anime>${c.t('accueil.demarche.texte')}</p>
-    <div class="demarche-points" data-anime="cascade">
-      <div><h3>${c.t('accueil.demarche.p1t')}</h3><p>${c.t('accueil.demarche.p1')}</p></div>
-      <div><h3>${c.t('accueil.demarche.p2t')}</h3><p>${c.t('accueil.demarche.p2')}</p></div>
-    </div>
-    <p data-anime>${c.lien('compagnie', { classe: 'lien-fleche', texte: c.t('accueil.demarche.lien') })}</p>
-  </div>
-  <div class="demarche-visuel">
-    ${c.media({ nom: 'tete-jaune', alt: 'Une tête de marionnette jaune aux yeux fatigués, posée au sol contre un mur de briques', cadrage: '64% 45%', classe: 'demarche-media', sizes: '(max-width: 760px) 100vw, 45vw', attrs: 'data-fx="parallaxe"' })}
-    <div class="suspendu etiquette" data-effet="fils" data-fils-force="1.6">${fils()}<span>${c.t('accueil.demarche.etiquette')}</span></div>
-  </div>
-</section>
-
-<section class="mots" aria-labelledby="mots-titre" data-fx="mots-geants" data-fx-force="22">
-  <h2 id="mots-titre" class="visuellement-cache">${c.t('accueil.mots.titre')}</h2>
-  <p class="mots-rangee" data-fx-rangee aria-hidden="true" data-ruban data-visuel>${c.t('accueil.mots.m1')} <em>·</em> ${c.t('accueil.mots.m2')} <em>·</em> ${c.t('accueil.mots.m3')} <em>·</em> ${c.t('accueil.mots.m4')} <em>·</em> ${c.t('accueil.mots.m1')} <em>·</em> ${c.t('accueil.mots.m2')} <em>·</em></p>
-  <p class="mots-rangee mots-rangee--creux" data-fx-rangee data-sens="-1" aria-hidden="true" data-ruban data-visuel data-audit-ignorer>${c.t('accueil.mots.m3')} · ${c.t('accueil.mots.m4')} · ${c.t('accueil.mots.m1')} · ${c.t('accueil.mots.m2')} · ${c.t('accueil.mots.m3')} · ${c.t('accueil.mots.m4')} ·</p>
 </section>
 
 <section class="repertoire" id="repertoire">
@@ -68,7 +49,7 @@ export default (c) => {
   </div>
 </section>
 
-<section class="salza-plein" id="salza" data-fx="plein-ecran" data-fx-depart="inset(14% 16% 14% 16% round 18px)" data-entete-cache style="--fx-longueur: 190svh">
+<section class="salza-plein" id="salza" data-fx="plein-ecran" data-fx-depart="inset(14% 16% 14% 16% round 18px)" data-entete-cache style="--fx-longueur: 165svh">
   <div data-collant>
     ${c.media({ nom: 'salza-fils', alt: 'SALZA : deux marionnettistes guident au bout de longs fils de petites créatures roses vers un rocher', cadrage: '62% 55%', sizes: '100vw', attrs: 'data-fx-cible' })}
     <p class="plein-mot plein-mot--g titre-geant" data-fx-ecarte="g" aria-hidden="true">${c.t('accueil.salza.g')}</p>
@@ -90,17 +71,24 @@ export default (c) => {
       <p class="note" data-anime>${c.t('accueil.fragile.flandre')}</p>
       <p data-anime>${c.lien('mr-fragile', { classe: 'bouton', texte: c.t('accueil.fragile.lien'), attrs: 'data-survol="magnetique"' })}</p>
     </div>
-    <div class="fragile-visuel">
-      ${c.media({ nom: 'fragile-orange', alt: 'Mr Fragile : le ballon dans une structure de bois, sous une lumière orange', cadrage: '30% 40%', classe: 'fragile-media', sizes: '(max-width: 760px) 100vw, 50vw', attrs: 'data-anime="rideau"' })}
+    <div class="ballon-couloir" data-grille="manipuler">
+      <div class="ballon" data-effet="ballon">
+        <button type="button" class="ballon-bouton" aria-label="${c.s('accueil.fragile.ballon')}" aria-describedby="ballon-aide">
+          <svg class="ballon-svg" viewBox="0 0 120 300" aria-hidden="true"><defs><radialGradient id="ballon-reflet" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#ff7a63"/><stop offset=".45" stop-color="#d63a2c"/><stop offset="1" stop-color="#8d1b14"/></radialGradient></defs>
+            <path class="ballon-ficelle" d="M60 140 C 52 170, 70 200, 58 230 S 62 280, 60 300" fill="none" stroke="#F3EEE7" stroke-opacity=".6" stroke-width="1.6"/>
+            <g class="ballon-corps"><path d="M54 136 L66 136 L62 128 L58 128 Z" fill="#a8261c"/>
+            <ellipse cx="60" cy="72" rx="48" ry="58" fill="url(#ballon-reflet)"/>
+            <ellipse cx="42" cy="46" rx="9" ry="16" fill="#fff" opacity=".35" transform="rotate(-24 42 46)"/></g>
+            <g class="ballon-eclats" opacity="0"><path d="M60 6 v-14 M60 138 v14 M2 72 h-14 M118 72 h14 M19 31 l-10 -10 M101 31 l10 -10 M19 113 l-10 10 M101 113 l10 10" stroke="#E8553F" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+          </svg>
+          <span class="ballon-pop" aria-hidden="true">${c.t('accueil.fragile.pop')}</span>
+        </button>
+        <p class="ballon-aide" id="ballon-aide">${c.t('accueil.fragile.ballonAide')}<span class="visuellement-cache"> ${c.t('accueil.fragile.ballonAideClavier')}</span></p>
+      </div>
     </div>
-  </div>
-  <div class="ballon" data-effet="ballon" aria-hidden="true">
-    <svg class="ballon-svg" viewBox="0 0 120 300"><defs><radialGradient id="ballon-reflet" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#ff7a63"/><stop offset=".45" stop-color="#d63a2c"/><stop offset="1" stop-color="#8d1b14"/></radialGradient></defs>
-      <path class="ballon-ficelle" d="M60 140 C 52 170, 70 200, 58 230 S 62 280, 60 300" fill="none" stroke="#F3EEE7" stroke-opacity=".55" stroke-width="1.4"/>
-      <path d="M54 136 L66 136 L62 128 L58 128 Z" fill="#a8261c"/>
-      <ellipse cx="60" cy="72" rx="48" ry="58" fill="url(#ballon-reflet)"/>
-      <ellipse cx="42" cy="46" rx="9" ry="16" fill="#fff" opacity=".35" transform="rotate(-24 42 46)"/>
-    </svg>
+    <div class="fragile-visuel">
+      ${c.media({ nom: 'fragile-orange', alt: 'Mr Fragile : le ballon dans une structure de bois, sous une lumière orange', cadrage: '30% 40%', classe: 'fragile-media', sizes: '(max-width: 760px) 100vw, 40vw', attrs: 'data-anime="rideau"' })}
+    </div>
   </div>
 </section>
 
@@ -108,8 +96,8 @@ export default (c) => {
   <div class="conteneur">
     <h2 class="titre-section" data-anime="lignes">${c.t('accueil.presse.titre')}</h2>
     <div class="presse-grille">
-      <figure class="citation citation--grande" data-fx="vitesse" data-fx-force="2">
-        ${c.media({ nom: 'king-tete', alt: 'The King : tête de marionnette aux yeux bleus écarquillés', cadrage: '50% 42%', classe: 'citation-media', sizes: '(max-width: 760px) 40vw, 18vw', ratio: '3 / 4' })}
+      <figure class="citation" data-fx="vitesse" data-fx-force="2">
+        ${c.media({ nom: 'king-tete', alt: 'The King : tête de marionnette aux yeux bleus écarquillés', cadrage: '50% 42%', classe: 'citation-media', sizes: '(max-width: 760px) 40vw, 14vw', ratio: '3 / 4' })}
         <div>
           <p class="etoiles" aria-label="${c.s('fiche.etoiles')}">★★★</p>
           <blockquote><p>«&nbsp;${king.presse[0].citation}&nbsp;»</p></blockquote>
@@ -117,12 +105,35 @@ export default (c) => {
         </div>
       </figure>
       <figure class="citation" data-fx="vitesse" data-fx-force="3">
+        ${c.media({ nom: 'hamlet-rouge', alt: 'Hamlet Froid : image de la vidéo, une marionnette dans une lumière rouge', cadrage: '50% 45%', classe: 'citation-media', sizes: '(max-width: 760px) 40vw, 14vw', ratio: '3 / 4' })}
         <div>
+          <p class="etoiles etoiles--vide" aria-hidden="true">RTBF</p>
           <blockquote><p>«&nbsp;${hamlet.presse[0].citation}&nbsp;»</p></blockquote>
           <figcaption>${hamlet.presse[0].source} · ${c.lien('hamlet-froid', { texte: 'Hamlet Froid' })}</figcaption>
         </div>
       </figure>
     </div>
+  </div>
+</section>
+
+<section class="mots" aria-labelledby="mots-titre" data-fx="mots-geants" data-fx-force="22">
+  <h2 id="mots-titre" class="visuellement-cache">${c.t('accueil.mots.titre')}</h2>
+  <p class="mots-rangee" data-fx-rangee aria-hidden="true" data-ruban data-visuel>${c.t('accueil.mots.m1')} <em>·</em> ${c.t('accueil.mots.m2')} <em>·</em> ${c.t('accueil.mots.m3')} <em>·</em> ${c.t('accueil.mots.m4')} <em>·</em> ${c.t('accueil.mots.m1')} <em>·</em> ${c.t('accueil.mots.m2')} <em>·</em></p>
+</section>
+
+<section class="demarche conteneur" id="demarche">
+  <div class="demarche-texte">
+    <p class="surtitre" data-anime>${c.t('accueil.demarche.surtitre')}</p>
+    <h2 class="titre-section" data-anime="lignes">${c.t('accueil.demarche.titre')}</h2>
+    <p class="chapo" data-anime>${c.t('accueil.demarche.texte')}</p>
+    <div class="demarche-points" data-anime="cascade">
+      <div><h3>${c.t('accueil.demarche.p1t')}</h3><p>${c.t('accueil.demarche.p1')}</p></div>
+      <div><h3>${c.t('accueil.demarche.p2t')}</h3><p>${c.t('accueil.demarche.p2')}</p></div>
+    </div>
+    <p data-anime>${c.lien('compagnie', { classe: 'lien-fleche', texte: c.t('accueil.demarche.lien') })}</p>
+  </div>
+  <div class="demarche-visuel">
+    ${c.media({ nom: 'tete-jaune', alt: 'Une tête de marionnette jaune aux yeux fatigués, posée au sol contre un mur de briques', cadrage: '64% 45%', classe: 'demarche-media', sizes: '(max-width: 760px) 100vw, 40vw', attrs: 'data-fx="parallaxe"' })}
   </div>
 </section>
 
@@ -143,18 +154,6 @@ export default (c) => {
   </div>
 </section>
 
-<section class="stages-teaser papier" id="stages">
-  <div class="conteneur stages-grille">
-    ${c.media({ nom: 'stage-trio', alt: 'Stage : trois participants manipulent ensemble une marionnette en veste', cadrage: '45% 45%', classe: 'stages-media', sizes: '(max-width: 760px) 100vw, 50vw', attrs: 'data-anime="rideau"' })}
-    <div>
-      <p class="surtitre" data-anime>${c.t('accueil.stages.surtitre')}</p>
-      <h2 class="titre-section" data-anime="lignes">${c.t('accueil.stages.titre')}</h2>
-      <p data-anime>${c.t('accueil.stages.texte')}</p>
-      <p data-anime>${c.lien('stages', { classe: 'bouton', texte: c.t('accueil.stages.lien'), attrs: 'data-survol="magnetique"' })}</p>
-    </div>
-  </div>
-</section>
-
-${appel(c, { titre: c.s('accueil.appel.titre'), texte: c.s('accueil.appel.texte'), action: c.s('accueil.appel.action'), image: 'king-couronne', alt: 'The King : une couronne dorée posée sur un velours rouge', cadrage: '50% 62%' })}
+${appel(c, { titre: c.s('accueil.appel.titre'), texte: c.s('accueil.appel.texte'), action: c.s('accueil.appel.action'), image: 'king-couronne', alt: 'The King : une couronne dorée posée sur un velours rouge', cadrage: '50% 62%', stage: true })}
 `;
 };

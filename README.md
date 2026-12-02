@@ -3,7 +3,7 @@
 Maquette du futur site de la compagnie Panoptikum Puppets & Theatre (Bruxelles), d'après le site actuel www.panoptikumtheatre.com.
 Adresse de la maquette : https://panoptikum-maquette.vercel.app
 
-Direction « Les fils » : noir de scène, papier et rouge ; titres en Bricolage Grotesque étroite, texte en Instrument Sans, lettrage dessiné du logo comme signature. Les éléments suspendus (logo, titres, cartes du répertoire, étiquettes) se balancent au bout de leurs fils selon la vitesse du défilement.
+Direction « Les fils » : noir de scène, papier et rouge ; titres en Bricolage Grotesque étroite, texte en Instrument Sans, lettrage dessiné du logo comme signature. Les éléments suspendus (titres, cartes du répertoire, étiquettes) se balancent au bout de leurs fils selon la vitesse du défilement et penchent vers la souris. À l'ouverture de l'accueil, le logo pend à une croix de bois que la souris mène ; le ballon de Mr Fragile se gonfle tant qu'on appuie dessus.
 
 ## Pages
 
@@ -35,7 +35,11 @@ Retiré ou remplacé faute d'information :
 - Date de septembre 2025 au Festival mondial de Charleville-Mézières (Balai Bourbon) : le site ne dit pas quel spectacle y était. Affichée « Annoncé par la compagnie » (Spectacles, tournée).
 - Aucune date à venir n'est publiée : toutes les dates sont présentées comme passées.
 
+À confirmer :
+- « 6 éditions du Festival mondial de Charleville depuis 2011 » (premier écran de l'accueil) est compté dans les dates publiées : 2011 et 2013 (Hamlet Froid), 2017 (Ainsi parla Münchausen), 2019 (GDOGD), 2023 (SALZA), 2025 (Balai Bourbon).
+
 Incohérences du site actuel à signaler :
+- Hamlet Froid est créé en septembre 2011 à Charleville-Mézières, alors que la compagnie se présente « depuis 2012 ».
 - Deux numéros : +32 496 46 84 44 affiché, mais le lien téléphone de la page Mr Fragile appelle le +32 497 43 51 26. La maquette utilise le premier.
 - Le lien « STAGE » de l'accueil mène à la page SALZA ; la page Blokus (rue) est vide ; le pied de page est vide ; « Une nuit sans sommeil » est à l'adresse /mais-aussi et « Collaborations » à /video.
 - Les dates de Mr Fragile sont mélangées (avril 2024 au milieu d'octobre 2024).

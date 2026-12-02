@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#121010">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -108,7 +108,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <img class="menu-logo" src="/assets/images/logo-480.webp" alt="" width="480" height="49">
 </div>
 <main id="contenu" tabindex="-1">
-<section class="fiche-tete" id="debut">
+<section class="fiche-tete" id="debut" style="--lignes:1">
   <div class="fiche-tete-texte">
     <p class="surtitre"><a href="/spectacles" class="fil-ariane" data-libelle="Spectacles">Tous les spectacles</a></p>
     <div class="suspendu fiche-titre-pendu" data-effet="fils" data-fils-force="1.2" data-grille="fil typo">
@@ -135,6 +135,19 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div data-anime="cascade"><p>Trois histoires en une : celle du dernier chien au monde, celle de son maître, et celle d&#39;une consolation.</p><p>La première est déprimante, la deuxième agaçante, la troisième grinçante. Un court drame avec marionnettes, de Jean-Michel Distexhe, joué avec Carl Roosens.</p></div>
   </div>
 </section>
+<section class="fiche-infos" id="pratique">
+  <div class="conteneur fiche-infos-grille fiche-infos-grille--seule">
+    <div class="fiche-infos-texte">
+      <h2 class="titre-section" data-anime="lignes">En pratique</h2>
+      <dl class="fiche-infos-liste" data-anime="cascade">
+        <div><dt>Public</dt><dd>Public : nous consulter</dd></div>
+        <div><dt>Durée</dt><dd>31 min</dd></div>
+        <div class="fiche-infos-large"><dt>Documents sur demande</dt><dd><ul class="fiche-docs"><li>Fiche technique</li></ul><p class="note">Envoyés par la diffusion avec votre demande.</p>
+          <a href="/contact?spectacle=gdogd&amp;demande=dossier#programmer" class="bouton bouton--contour" data-libelle="Contact">Recevoir le dossier</a></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
 <section class="fiche-images conteneur" id="images">
   <h2 class="visuellement-cache">En images</h2>
   <div class="fiche-mosaique fiche-mosaique--2">
@@ -157,16 +170,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </dl>
   </div>
 </section>
-<section class="fiche-pratique conteneur" id="dates">
-  <div class="fiche-dates">
+<section class="fiche-dates conteneur" id="dates">
+  <div class="fiche-dates-tete">
     <h2 class="titre-section" data-anime="lignes">Dates jouées</h2>
     <p class="note" data-anime>Toutes passées. Pour une prochaine date, contactez la diffusion.</p>
+  </div>
+  <div class="fiche-dates-liste">
     <ol class="liste-dates" data-anime="cascade"><li><span class="date-quand">Août 2024</span><span class="date-ou">Buskers Bern<small>Berne</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">26 septembre 2021</span><span class="date-ou">Centre de la Marionnette<small>Tournai</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">2019</span><span class="date-ou">Festival mondial des théâtres de marionnettes<small>Charleville-Mézières</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">2019</span><span class="date-ou">Insifon<small>Bruxelles</small></span><span class="date-etat">Joué</span></li></ol>
   </div>
-  <aside class="fiche-cote">
-    <div class="encart"><h3>Documents sur demande</h3><ul><li>Fiche technique</li></ul><p class="note">Envoyés par la diffusion avec votre demande.</p>
-      <a href="/contact?spectacle=gdogd&amp;demande=dossier#programmer" class="bouton bouton--contour" data-libelle="Contact">Recevoir le dossier</a></div>
-  </aside>
 </section>
 <section class="fiche-suivant" id="suivant">
   <a class="suivant-lien" href="/spectacles/the-king" data-libelle="The King">

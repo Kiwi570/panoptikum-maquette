@@ -1,15 +1,15 @@
 {
- "id": "20261201-181910-complet-cible-partiel",
- "date": "2026-12-01T18:20:57.335Z",
+ "id": "20261201-235056-complet-cible-partiel",
+ "date": "2026-12-01T23:52:03.555Z",
  "niveau": "complet",
- "pages": "/spectacles/hamlet-froid,/spectacles/une-nuit-sans-sommeil",
+ "pages": "/",
  "etapes": [
   "fichiers",
   "mesures"
  ],
- "version": "1",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 8,
+ "aRegarder": 3,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

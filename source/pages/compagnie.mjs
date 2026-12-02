@@ -1,16 +1,20 @@
 /* La compagnie : grand titre puis bandeau photo, démarche, Jean-Michel Distexhe, complices, collaborations, appel. */
-import { html } from '../../outils/gabarit.mjs';
+import { html, brut } from '../../outils/gabarit.mjs';
 import { fils, appel } from '../gabarits/morceaux.mjs';
 
 export const page = { cle: 'compagnie', fichier: 'compagnie', imagePartage: 'compagnie-flipper-1280.webp' };
 
 export default (c) => {
-  const noms = new Set();
-  for (const s of c.donnees.spectacles) for (const e of s.equipe) for (const n of e.noms.split(/,\s*/)) {
-    const propre = n.replace(/\s*\(.*?\)\s*/g, '').trim();
-    if (propre && !/^collective$/i.test(propre) && propre !== 'Jean-Michel Distexhe') noms.add(propre);
+  const noms = new Map();
+  for (const s of c.donnees.spectacles) {
+    const ici = new Set();
+    for (const e of s.equipe) for (const n of e.noms.split(/,\s*/)) {
+      const propre = n.replace(/\s*\(.*?\)\s*/g, '').trim();
+      if (propre && !/^collective$/i.test(propre) && propre !== 'Jean-Michel Distexhe') ici.add(propre);
+    }
+    for (const n of ici) noms.set(n, (noms.get(n) || 0) + 1);
   }
-  const complices = [...noms].sort((a, b) => a.split(' ').slice(-1)[0].localeCompare(b.split(' ').slice(-1)[0], 'fr'));
+  const complices = [...noms.keys()].sort((a, b) => a.split(' ').slice(-1)[0].localeCompare(b.split(' ').slice(-1)[0], 'fr'));
   return html`
 <section class="compagnie-tete" id="debut">
   <div class="conteneur compagnie-tete-texte">
@@ -45,7 +49,8 @@ export default (c) => {
 <section class="complices conteneur" id="complices">
   <h2 class="titre-section" data-anime="lignes">${c.t('compagnie.complices.titre')}</h2>
   <p data-anime>${c.t('compagnie.complices.texte')}</p>
-  <ul class="complices-liste" data-anime="cascade" data-visuel>${complices.map((n) => html`<li>${n}</li>`)}</ul>
+  <ul class="complices-liste" data-anime="cascade" data-visuel>${complices.map((n) => html`<li${noms.get(n) > 1 ? brut(' class="fidele"') : ''}>${n}</li>`)}</ul>
+  <p class="note complices-legende" data-anime>${c.t('compagnie.complices.legende')}</p>
 </section>
 
 <section class="collaborations conteneur" id="collaborations">

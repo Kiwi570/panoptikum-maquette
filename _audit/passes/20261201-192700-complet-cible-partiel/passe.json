@@ -1,0 +1,17 @@
+{
+ "id": "20261201-192700-complet-cible-partiel",
+ "date": "2026-12-01T19:29:44.583Z",
+ "niveau": "complet",
+ "pages": "/,/spectacles/salza",
+ "etapes": [
+  "fichiers",
+  "parcours",
+  "films"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 4,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

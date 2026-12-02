@@ -1,5 +1,5 @@
 /* Spectacles : grand titre, cartes suspendues filtrables par public, tournée année par année, appel. */
-import { html } from '../../outils/gabarit.mjs';
+import { html, brut } from '../../outils/gabarit.mjs';
 import { fils, carteSpectacle, carteBlokus, carteTournee, toutesDates, appel } from '../gabarits/morceaux.mjs';
 
 export const page = { cle: 'spectacles', fichier: 'spectacles', imagePartage: 'salza-creature-1280.webp' };
@@ -40,7 +40,7 @@ export default (c) => {
     <div class="tournee-visuel">${carteTournee(c, { titre: c.s('accueil.tournee.region') })}</div>
   </div>
   <div class="conteneur annees" data-anime="cascade">
-    ${annees.map((a) => html`<div class="annee"><h3>${a}</h3><ol class="liste-dates">${parAnnee[a].map((d) => html`<li><span class="date-quand">${d.texte}</span><span class="date-ou">${d.cle ? c.lien(d.cle, { texte: d.spectacle }) : d.spectacle}<small>${d.lieu}, ${d.ville}</small></span><span class="date-etat">${c.t('commun.joue')}</span></li>`)}</ol></div>`)}
+    ${annees.map((a, k) => html`<details class="annee"${k === 0 ? brut(' open') : ''}><summary><h3>${a}</h3><span class="annee-nb">${parAnnee[a].length} ${parAnnee[a].length > 1 ? 'dates' : 'date'}</span><span class="annee-villes">${[...new Set(parAnnee[a].map((d) => d.ville))].slice(0, 4).join(' · ')}</span></summary><ol class="liste-dates">${parAnnee[a].map((d) => html`<li><span class="date-quand">${d.texte}</span><span class="date-ou">${d.cle ? c.lien(d.cle, { texte: d.spectacle }) : d.spectacle}<small>${d.lieu}, ${d.ville}</small></span><span class="date-etat">${c.t('commun.joue')}</span></li>`)}</ol></details>`)}
   </div>
 </section>
 

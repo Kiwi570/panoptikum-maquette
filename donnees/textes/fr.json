@@ -134,7 +134,8 @@
    "titre2": "grinçantes",
    "titre3": "et poétiques",
    "texte": "Compagnie bruxelloise de marionnettes et de théâtre d'objet, depuis 2012. Pour les adultes, les adolescents et les familles.",
-   "info": "9 spectacles au répertoire"
+   "info": "6 éditions du Festival mondial de Charleville depuis 2011",
+   "croix": "Bougez la souris : la croix mène le logo"
   },
   "demarche": {
    "surtitre": "Depuis 2012",
@@ -172,7 +173,11 @@
    "titre": "Mr Fragile, un ballon gonflé à bloc",
    "texte": "Deux marionnettistes, de la musique live et un ballon coloré, très vulnérable. Son parcours est semé de dangers, et le cœur et la tête n'y vont pas toujours dans la même direction.",
    "flandre": "En Flandre, le spectacle tourne sous le nom de Mr Broos.",
-   "lien": "Découvrir Mr Fragile"
+   "lien": "Découvrir Mr Fragile",
+   "ballon": "Gonfler le ballon de Mr Fragile",
+   "ballonAide": "Maintenez appuyé pour le gonfler",
+   "ballonAideClavier": "(au clavier : Entrée, plusieurs fois)",
+   "pop": "Pop"
   },
   "presse": {
    "titre": "Ils en ont dit"
@@ -184,7 +189,8 @@
    "villes": "villes",
    "pays": "pays",
    "lien": "Voir toutes les dates",
-   "region": "Carte des lieux où la compagnie a joué, en Belgique, en France et en Suisse"
+   "region": "Carte des lieux où la compagnie a joué, en Belgique, en France et en Suisse",
+   "infobulle": "{n} dates"
   },
   "stages": {
    "surtitre": "Stage",
@@ -195,7 +201,9 @@
   "appel": {
    "titre": "Une scène, une salle, un festival ?",
    "texte": "Pour programmer un spectacle, recevoir un dossier ou une fiche technique, parlez directement à Jean-Michel Distexhe.",
-   "action": "Programmer un spectacle"
+   "action": "Programmer un spectacle",
+   "stageSurtitre": "Comédien, pédagogue, fabricant ?",
+   "stage": "Le stage L'Acteur et la Marionnette"
   }
  },
  "spectacles": {
@@ -213,7 +221,8 @@
   "tournee": {
    "titre": "La tournée, année par année",
    "texte": "Toutes les dates publiées par la compagnie. Elles sont passées et marquées comme telles.",
-   "annee": "Année"
+   "annee": "Année",
+   "ouvrir": "Ouvrir l'année"
   },
   "appel": {
    "titre": "Un spectacle vous fait de l'œil ?",
@@ -245,7 +254,14 @@
   "suivant": "Spectacle suivant",
   "retour": "Tous les spectacles",
   "etoiles": "trois étoiles",
-  "programmerCourt": "Programmer ce spectacle"
+  "programmerCourt": "Programmer ce spectacle",
+  "pratique": "En pratique",
+  "autresDates": "Voir les {n} dates plus anciennes",
+  "teaserBouton": "Voir le teaser",
+  "espace": "Espace de jeu",
+  "espaceInconnu": "Fiche technique sur demande",
+  "plusDates": "Les {n} dates plus anciennes",
+  "nouvelOnglet": "nouvel onglet"
  },
  "compagnie": {
   "titre": "La compagnie",
@@ -262,7 +278,8 @@
   },
   "complices": {
    "titre": "Les complices",
-   "texte": "Chaque création réunit des artistes d'horizons différents : jazz, cinéma d'animation, art contemporain, sculpture. Les voici, tels qu'ils figurent dans les distributions."
+   "texte": "Chaque création réunit des artistes d'horizons différents : jazz, cinéma d'animation, art contemporain, sculpture. Les voici, tels qu'ils figurent dans les distributions.",
+   "legende": "En rouge : les complices de plusieurs créations."
   },
   "collaborations": {
    "titre": "Collaborations",

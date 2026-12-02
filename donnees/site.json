@@ -1,20 +1,56 @@
 {
-  "nom": "Panoptikum Puppets & Theatre",
-  "adresse": "https://panoptikum-maquette.vercel.app",
-  "siteActuel": "www.panoptikumtheatre.com",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "spectacles", "compagnie", "stages", "contact"],
-  "actionEntete": { "page": "contact", "ancre": "programmer" },
-  "couleurs": { "fond": "#121010", "texte": "#F3EEE7", "voile": "#140f0f", "theme": "#121010", "ouverture": "#0b0a0a", "menu": "#121010" },
-  "formeVoile": "rideau",
-  "contact": { "telephone": "+32 496 46 84 44", "telephoneLien": "+32496468444", "email": "jeanmidi@hotmail.com", "adresse": "13 rue Alfred Orban, 1190 Bruxelles", "contact": "Jean-Michel Distexhe" },
-  "reseaux": [
-    { "nom": "Facebook", "url": "https://www.facebook.com/PanoptikumPuppetsTheatre/" },
-    { "nom": "Instagram", "url": "https://www.instagram.com/panoptikumpuppets_and_theatre/" },
-    { "nom": "YouTube", "url": "https://www.youtube.com/playlist?list=PL2Ft5nMq7mQnL71eNokTddwcQ9IGL8Ip_" }
-  ],
-  "polices": ["/assets/polices/bricolage.woff2", "/assets/polices/instrument-sans.woff2"],
-  "imagePartage": "accueil-salza-1280.webp",
-  "curseur": false
+ "nom": "Panoptikum Puppets & Theatre",
+ "adresse": "https://panoptikum-maquette.vercel.app",
+ "siteActuel": "www.panoptikumtheatre.com",
+ "version": 2,
+ "langues": [
+  "fr"
+ ],
+ "navigation": [
+  "accueil",
+  "spectacles",
+  "compagnie",
+  "stages",
+  "contact"
+ ],
+ "actionEntete": {
+  "page": "contact",
+  "ancre": "programmer"
+ },
+ "couleurs": {
+  "fond": "#121010",
+  "texte": "#F3EEE7",
+  "voile": "#140f0f",
+  "theme": "#121010",
+  "ouverture": "#0b0a0a",
+  "menu": "#121010"
+ },
+ "formeVoile": "rideau",
+ "contact": {
+  "telephone": "+32 496 46 84 44",
+  "telephoneLien": "+32496468444",
+  "email": "jeanmidi@hotmail.com",
+  "adresse": "13 rue Alfred Orban, 1190 Bruxelles",
+  "contact": "Jean-Michel Distexhe"
+ },
+ "reseaux": [
+  {
+   "nom": "Facebook",
+   "url": "https://www.facebook.com/PanoptikumPuppetsTheatre/"
+  },
+  {
+   "nom": "Instagram",
+   "url": "https://www.instagram.com/panoptikumpuppets_and_theatre/"
+  },
+  {
+   "nom": "YouTube",
+   "url": "https://www.youtube.com/playlist?list=PL2Ft5nMq7mQnL71eNokTddwcQ9IGL8Ip_"
+  }
+ ],
+ "polices": [
+  "/assets/polices/bricolage.woff2",
+  "/assets/polices/instrument-sans.woff2"
+ ],
+ "imagePartage": "accueil-salza-1280.webp",
+ "curseur": false
 }

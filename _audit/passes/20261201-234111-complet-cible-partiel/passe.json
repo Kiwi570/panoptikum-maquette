@@ -1,0 +1,16 @@
+{
+ "id": "20261201-234111-complet-cible-partiel",
+ "date": "2026-12-01T23:49:20.289Z",
+ "niveau": "complet",
+ "pages": "/,/spectacles,/spectacles/salza,/spectacles/hamlet-froid,/spectacles/une-nuit-sans-sommeil,/spectacles/munchausen,/compagnie,/stages",
+ "etapes": [
+  "mesures",
+  "ecran"
+ ],
+ "version": "2",
+ "echecs": 2,
+ "aRegarder": 21,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

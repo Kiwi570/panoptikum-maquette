@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#121010">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -108,7 +108,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <img class="menu-logo" src="/assets/images/logo-480.webp" alt="" width="480" height="49">
 </div>
 <main id="contenu" tabindex="-1">
-<section class="fiche-tete" id="debut">
+<section class="fiche-tete" id="debut" style="--lignes:1">
   <div class="fiche-tete-texte">
     <p class="surtitre"><a href="/spectacles" class="fil-ariane" data-libelle="Spectacles">Tous les spectacles</a></p>
     <div class="suspendu fiche-titre-pendu" data-effet="fils" data-fils-force="1.2" data-grille="fil typo">
@@ -120,7 +120,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <div><dt>Public</dt><dd>Tout public, dès 8 ans</dd></div>
       <div><dt>Durée</dt><dd>40 min</dd></div>
     </dl>
-    <p class="fiche-actions" data-anime="gsap"><a href="/contact?spectacle=salza#programmer" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Programmer SALZA</a></p>
+    <p class="fiche-actions" data-anime="gsap"><a href="/contact?spectacle=salza#programmer" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Programmer SALZA</a><a class="bouton bouton--contour bouton--teaser" href="https://www.youtube.com/watch?v=CupHCVU2Dqk" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4 L16 10 L6 16 Z" fill="currentColor"/></svg>Voir le teaser<span class="visuellement-cache"> (nouvel onglet)</span></a></p>
   </div>
   <figure class="media fiche-tete-media" data-fx="parallaxe" data-fx-force="6" data-iris-centre style="--cadrage:50% 50%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/salza-creature-mobile-640.webp 640w, /assets/images/salza-creature-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 58vw">
@@ -133,6 +133,28 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="fiche-resume-grille">
     <h2 class="surtitre" data-anime>Le spectacle</h2>
     <div data-anime="cascade"><p>SALZA plonge le public dans une atmosphère de cinéma étrange, faite de souffles, de bruitages, de roches et de créatures au bord de leur perte.</p><p>Forme hybride et autonome, le spectacle parle de survie, de territoire et d&#39;innocence. Il est né de recherches sur la manipulation de cailloux et de marionnettes, menées par un animateur de cinéma, un marionnettiste et un plasticien : une rêverie inquiétante, drôle et universelle.</p></div>
+  </div>
+</section>
+<section class="fiche-infos" id="pratique">
+  <div class="conteneur fiche-infos-grille">
+    <div class="fiche-infos-texte">
+      <h2 class="titre-section" data-anime="lignes">En pratique</h2>
+      <dl class="fiche-infos-liste" data-anime="cascade">
+        <div><dt>Public</dt><dd>Tout public, dès 8 ans</dd></div>
+        <div><dt>Durée</dt><dd>40 min</dd></div>
+        <div class="fiche-infos-large"><dt>Documents sur demande</dt><dd><ul class="fiche-docs"><li>Fiche technique</li><li>Affiche</li><li>Dossier du spectacle</li></ul><p class="note">Envoyés par la diffusion avec votre demande.</p>
+          <a href="/contact?spectacle=salza&amp;demande=dossier#programmer" class="bouton bouton--contour" data-libelle="Contact">Recevoir le dossier</a></dd></div>
+      </dl>
+    </div>
+    <a class="video-vignette" href="https://www.youtube.com/watch?v=CupHCVU2Dqk" target="_blank" rel="noopener" data-anime="rideau">
+      <figure class="media video-media" style="--cadrage:50% 50%;aspect-ratio:16 / 10">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/salza-fils-mobile-640.webp 640w, /assets/images/salza-fils-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 45vw">
+    <img src="/assets/images/salza-fils-1280.webp" srcset="/assets/images/salza-fils-640.webp 640w, /assets/images/salza-fils-1280.webp 1280w, /assets/images/salza-fils-1920.webp 1920w, /assets/images/salza-fils-2560.webp 2560w" sizes="(max-width: 760px) 100vw, 45vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <span class="video-bouton" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M15 11 L30 20 L15 29 Z" fill="currentColor"/></svg></span>
+      <span class="video-texte"><strong>Voir le teaser</strong><span>La vidéo s&#39;ouvre sur YouTube, dans un nouvel onglet.</span></span>
+    </a>
   </div>
 </section>
 <section class="fiche-images conteneur" id="images">
@@ -163,25 +185,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="note" data-anime>Spectacle au catalogue Art et Vie de la Fédération Wallonie-Bruxelles (saison 2023-2024).</p>
   </div>
 </section>
-<section class="fiche-pratique conteneur" id="dates">
-  <div class="fiche-dates">
+<section class="fiche-dates conteneur" id="dates">
+  <div class="fiche-dates-tete">
     <h2 class="titre-section" data-anime="lignes">Dates jouées</h2>
     <p class="note" data-anime>Toutes passées. Pour une prochaine date, contactez la diffusion.</p>
-    <ol class="liste-dates" data-anime="cascade"><li><span class="date-quand">7 avril 2024</span><span class="date-ou">Festival BienVenus sur Mars<small>Le Mans</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">15 mars 2024</span><span class="date-ou">Le Ventre de la Baleine<small>Liège</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">16 décembre 2023</span><span class="date-ou">CC Jacques Franck (Print Print Market)<small>Bruxelles</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">19 au 23 septembre 2023</span><span class="date-ou">Festival mondial des théâtres de marionnettes<small>Charleville-Mézières</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">18 septembre 2023</span><span class="date-ou">Off du Festival mondial des théâtres de marionnettes<small>Charleville-Mézières</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">24 et 25 juin 2023</span><span class="date-ou">PLOEF (Jette)<small>Bruxelles</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">17 juin 2023</span><span class="date-ou">La Roseraie<small>Bruxelles</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">8 juin 2023</span><span class="date-ou">asbl Defo<small>Liège</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">1er juillet 2022</span><span class="date-ou">Festival Théâtre à Ittre<small>Ittre</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">30 juin 2022</span><span class="date-ou">De Maan<small>Malines</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">16 au 21 novembre 2021</span><span class="date-ou">CC Bruegel<small>Bruxelles</small></span><span class="date-etat">Joué</span></li></ol>
   </div>
-  <aside class="fiche-cote">
-    <a class="video-vignette" href="https://www.youtube.com/watch?v=CupHCVU2Dqk" target="_blank" rel="noopener">
-      <figure class="media video-media" style="--cadrage:50% 50%;aspect-ratio:16 / 10">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/salza-fils-mobile-640.webp 640w, /assets/images/salza-fils-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 30vw">
-    <img src="/assets/images/salza-fils-1280.webp" srcset="/assets/images/salza-fils-640.webp 640w, /assets/images/salza-fils-1280.webp 1280w, /assets/images/salza-fils-1920.webp 1920w, /assets/images/salza-fils-2560.webp 2560w" sizes="(max-width: 760px) 100vw, 30vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
-  </picture>
-</figure>
-      <span class="video-bouton" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M15 11 L30 20 L15 29 Z" fill="currentColor"/></svg></span>
-      <span class="video-texte"><strong>Voir le teaser</strong><span>La vidéo s&#39;ouvre sur YouTube, dans un nouvel onglet.</span></span>
-    </a>
-    <div class="encart"><h3>Documents sur demande</h3><ul><li>Fiche technique</li><li>Affiche</li><li>Dossier du spectacle</li></ul><p class="note">Envoyés par la diffusion avec votre demande.</p>
-      <a href="/contact?spectacle=salza&amp;demande=dossier#programmer" class="bouton bouton--contour" data-libelle="Contact">Recevoir le dossier</a></div>
-  </aside>
+  <div class="fiche-dates-liste">
+    <ol class="liste-dates" data-anime="cascade"><li><span class="date-quand">7 avril 2024</span><span class="date-ou">Festival BienVenus sur Mars<small>Le Mans</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">15 mars 2024</span><span class="date-ou">Le Ventre de la Baleine<small>Liège</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">16 décembre 2023</span><span class="date-ou">CC Jacques Franck (Print Print Market)<small>Bruxelles</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">19 au 23 septembre 2023</span><span class="date-ou">Festival mondial des théâtres de marionnettes<small>Charleville-Mézières</small></span><span class="date-etat">Joué</span></li></ol>
+    <details class="plus-dates"><summary>Les 7 dates plus anciennes</summary><ol class="liste-dates"><li><span class="date-quand">18 septembre 2023</span><span class="date-ou">Off du Festival mondial des théâtres de marionnettes<small>Charleville-Mézières</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">24 et 25 juin 2023</span><span class="date-ou">PLOEF (Jette)<small>Bruxelles</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">17 juin 2023</span><span class="date-ou">La Roseraie<small>Bruxelles</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">8 juin 2023</span><span class="date-ou">asbl Defo<small>Liège</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">1er juillet 2022</span><span class="date-ou">Festival Théâtre à Ittre<small>Ittre</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">30 juin 2022</span><span class="date-ou">De Maan<small>Malines</small></span><span class="date-etat">Joué</span></li><li><span class="date-quand">16 au 21 novembre 2021</span><span class="date-ou">CC Bruegel<small>Bruxelles</small></span><span class="date-etat">Joué</span></li></ol></details>
+  </div>
 </section>
 <section class="fiche-suivant" id="suivant">
   <a class="suivant-lien" href="/spectacles/mr-fragile" data-libelle="Mr Fragile">

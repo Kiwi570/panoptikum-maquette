@@ -1,6 +1,6 @@
 /* Stages : écran scindé, pour qui, axes suspendus, méthode, intervenant, formulaire « être prévenu ». */
 import { html } from '../../outils/gabarit.mjs';
-import { fils } from '../gabarits/morceaux.mjs';
+import { fils, souligne } from '../gabarits/morceaux.mjs';
 
 export const page = { cle: 'stages', fichier: 'stages', imagePartage: 'stage-geste-1280.webp' };
 
@@ -8,7 +8,7 @@ export default (c) => html`
 <section class="scinde" id="debut">
   <div class="scinde-texte">
     <p class="surtitre" data-anime="gsap">${c.t('stages.surtitre')}</p>
-    <h1 class="titre-geant scinde-titre"><span class="ligne-masque"><span class="hero-ligne">${c.t('stages.titre1')}</span></span><span class="ligne-masque"><span class="hero-ligne mot-rouge">${c.t('stages.titre2')}</span></span></h1>
+    <h1 class="titre-geant scinde-titre"><span class="ligne-masque"><span class="hero-ligne">${c.t('stages.titre1')}</span></span><span class="ligne-masque"><span class="hero-ligne mot-rouge">${souligne(c.t('stages.titre2'))}</span></span></h1>
     <p class="chapo masque-ecran-bas" data-anime="gsap">${c.t('stages.texte')}</p>
     <p class="scinde-actions" data-anime="gsap"><a class="bouton" href="#prevenu" data-action-principale data-survol="magnetique">${c.t('stages.action')}</a><span class="hero-info" data-info-cle>${c.t('stages.info')}</span></p>
   </div>

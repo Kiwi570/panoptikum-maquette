@@ -100,6 +100,62 @@
    "effetsRetires": [],
    "grilleDispenses": {},
    "notes": "Pages intérieures construites en même temps que l'accueil (un seul système) ; 8 fiches sur un modèle commun. Audits longs : 14 pages (8 fiches), standard deux fois, puis passe des formats et vérifications ciblées."
+  },
+  {
+   "version": 2,
+   "skill": "v11.1.1",
+   "perimetre": [
+    "accueil",
+    "spectacles",
+    "fiches spectacles (8)",
+    "compagnie",
+    "stages"
+   ],
+   "etapes": [
+    {
+     "etape": "audit UX et design (Claude Doc)",
+     "budget": 20,
+     "debut": "2026-12-01T21:40:00+01:00",
+     "fin": "2026-12-01T23:25:00+01:00"
+    },
+    {
+     "etape": "construction v2 : corrections rapides, jeu, accueil, fiches",
+     "budget": 45,
+     "debut": "2026-12-01T23:31:00+01:00",
+     "fin": "2026-12-02T00:00:00+01:00"
+    },
+    {
+     "etape": "audit et corrections",
+     "budget": 30,
+     "debut": "2026-12-02T00:00:00+01:00",
+     "fin": "2026-12-02T01:00:00+01:00"
+    },
+    {
+     "etape": "livraison",
+     "budget": 5,
+     "debut": "2026-12-02T01:00:00+01:00",
+     "fin": "2026-12-02T01:05:00+01:00"
+    }
+   ],
+   "attentes": [],
+   "allersRetours": 2,
+   "modules": [],
+   "audit": {
+    "niveau": "standard",
+    "echecsPremierPassage": 8,
+    "relances": 3,
+    "corrections": [
+     "contraste du mot rouge de l'ouverture (dégradé renforcé)",
+     "aide du ballon coupée pendant la montée (seul le ballon monte)",
+     "étoiles sur le charbon",
+     "intro plus courte à la molette (salut hors de la ligne de temps)",
+     "cartes de la perche ramenées dans l'écran au clavier",
+     "ouverture compacte sur ordinateurs bas (1000 × 560)"
+    ]
+   },
+   "effetsRetires": [],
+   "grilleDispenses": {},
+   "notes": "v2 issue de l'audit UX : pantin à croix sur l'accueil, ballon à gonfler, fils lisibles et attirés par la souris, fiches dans l'ordre d'un programmateur, tournée repliée par année, palette charbon chaud et moins de rouge."
   }
  ]
 }

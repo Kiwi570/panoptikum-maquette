@@ -44,8 +44,7 @@
    45,
    62
   ],
-  "mobile": true,
-  "source_mobile": "recu/s-z-panoptikum1-5.jpg",
+  "mobile": "1:1",
   "beaute": 5,
   "page": "salza"
  },
@@ -91,8 +90,7 @@
    55,
    40
   ],
-  "mobile": true,
-  "source_mobile": "recu/diffusion-j-m-distexhe-6.jpg",
+  "mobile": "1:1",
   "beaute": 4,
   "page": "mr-fragile"
  },
@@ -179,8 +177,7 @@
    50,
    50
   ],
-  "mobile": true,
-  "source_mobile": "recu/seule-scene-alex-geraci-5.png",
+  "mobile": "1:1",
   "beaute": 5,
   "page": "blauwkus"
  },
@@ -259,8 +256,7 @@
    50,
    40
   ],
-  "mobile": true,
-  "source_mobile": "recu/g-o-g-2.jpg",
+  "mobile": "1:1",
   "beaute": 4,
   "page": "gdogd"
  },
@@ -323,8 +319,7 @@
    70,
    45
   ],
-  "mobile": true,
-  "source_mobile": "recu/king.jpg",
+  "mobile": "1:1",
   "beaute": 5,
   "page": "the-king"
  },
@@ -436,7 +431,7 @@
    45,
    35
   ],
-  "mobile": true,
+  "mobile": "1:1",
   "beaute": 4,
   "page": "munchausen"
  },
@@ -731,5 +726,53 @@
   "alt": "",
   "ratio": "2:3",
   "beaute": 4
+ },
+ {
+  "source": "recu/s-z-panoptikum1-3.jpg",
+  "nom": "salza-carte",
+  "role": "portrait",
+  "ratio": "3:4",
+  "cadrage": [
+   38,
+   66
+  ],
+  "largeurs": [
+   480,
+   800
+  ],
+  "alt": "SALZA : la créature rose étendue sur le sol noir",
+  "beaute": 5
+ },
+ {
+  "source": "recu/seule-scene-alex-geraci.jpg",
+  "nom": "blauwkus-carte",
+  "role": "portrait",
+  "ratio": "3:4",
+  "cadrage": [
+   50,
+   46
+  ],
+  "largeurs": [
+   480,
+   800,
+   1100
+  ],
+  "alt": "Blauwkus : Alexandra Geraci sous un pull bleu",
+  "beaute": 5
+ },
+ {
+  "source": "recu/hamlet-froid-panoptikum1.jpg",
+  "nom": "hamlet-rouge",
+  "role": "vignette",
+  "ratio": "3:4",
+  "cadrage": [
+   50,
+   45
+  ],
+  "largeurs": [
+   480
+  ],
+  "alt": "Hamlet Froid : image de la vidéo, une marionnette dans une lumière rouge",
+  "beaute": 2
  }
 ]
